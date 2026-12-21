@@ -1,6 +1,6 @@
 {
-  "frozen_at_hkt": "2026-12-21T07:56:21.771259+08:00",
-  "frozen_at_utc": "2026-12-20T23:56:21.771259+00:00",
+  "frozen_at_hkt": "2026-12-21T11:18:10.505317+08:00",
+  "frozen_at_utc": "2026-12-21T03:18:10.505317+00:00",
   "independence_contract": {
     "contains_betting_selections": false,
     "contains_c2": false,
@@ -9,7 +9,7 @@
     "contains_model_predictions": false,
     "contains_pps": false
   },
-  "market_payload_sha256": "21ae48a4ffe4f1039aab346acf0320c38f8d57f449c6791b06f84973ce6f5466",
+  "market_payload_sha256": "24463d0dba00a15166bbe55431c59461e6fd29199075ab734d97fb39154cfdbf",
   "match_count": 11,
   "matches": [
     {
@@ -33,8 +33,8 @@
             "condition": "-0.5/-1.0",
             "main": true,
             "odds": {
-              "A": 1.88,
-              "H": 1.88
+              "A": 1.93,
+              "H": 1.83
             }
           }
         ],
@@ -59,7 +59,7 @@
         "name_ch": "澳洲職業聯賽",
         "name_en": "A-League Men"
       },
-      "updated_at": "2026-12-17T09:49:08.325+08:00"
+      "updated_at": "2026-12-17T19:30:01.081+08:00"
     },
     {
       "available_markets": [
@@ -108,7 +108,7 @@
         "name_ch": "沙特職業聯賽",
         "name_en": "Saudi Pro League"
       },
-      "updated_at": "2026-12-17T10:14:47.747+08:00"
+      "updated_at": "2026-12-20T19:30:04.782+08:00"
     },
     {
       "available_markets": [
@@ -157,7 +157,7 @@
         "name_ch": "女子德國甲組聯賽",
         "name_en": "Women German Division 1"
       },
-      "updated_at": "2026-12-17T11:36:37.131+08:00"
+      "updated_at": "2026-12-20T19:30:04.782+08:00"
     },
     {
       "available_markets": [
@@ -206,35 +206,22 @@
         "name_ch": "沙特職業聯賽",
         "name_en": "Saudi Pro League"
       },
-      "updated_at": "2026-12-18T14:01:19.337+08:00"
+      "updated_at": "2026-12-20T19:30:04.782+08:00"
     },
     {
       "available_markets": [
-        "CRS",
-        "HAD",
-        "HDC",
-        "HIL"
+        "HDC"
       ],
       "away": {
         "id": "50001798",
         "name_ch": "干斯雲加",
         "name_en": "Kongsvinger"
       },
-      "crs_available": true,
+      "crs_available": false,
       "front_end_id": "FB0846",
       "had": {
-        "no_vig_prob": {
-          "away": 0.20468912,
-          "draw": 0.2200408,
-          "home": 0.57527008
-        },
-        "odds": {
-          "away": 4.3,
-          "draw": 4.0,
-          "home": 1.53
-        },
-        "overround": 1.13615291,
-        "updated_at": "2026-12-19T11:11:28.048+08:00"
+        "odds": {},
+        "updated_at": null
       },
       "hdc": {
         "lines": [
@@ -250,36 +237,7 @@
         "status": "SELLINGSTARTED",
         "updated_at": "2026-12-19T11:11:28.048+08:00"
       },
-      "hil": {
-        "lines": [
-          {
-            "condition": "3.5",
-            "main": true,
-            "odds": {
-              "H": 2.2,
-              "L": 1.59
-            }
-          },
-          {
-            "condition": "3.0/3.5",
-            "main": false,
-            "odds": {
-              "H": 1.95,
-              "L": 1.75
-            }
-          },
-          {
-            "condition": "4.5",
-            "main": false,
-            "odds": {
-              "H": 3.7,
-              "L": 1.22
-            }
-          }
-        ],
-        "status": "SELLINGSTARTED",
-        "updated_at": "2026-12-19T11:11:28.048+08:00"
-      },
+      "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082718",
       "home": {
         "id": "50001510",
@@ -288,6 +246,62 @@
       },
       "id": "50082718",
       "kickoff": "2026-12-22T01:00:00.000+08:00",
+      "last_seen_markets": {
+        "HAD": {
+          "age_minutes_at_freeze": 201.8,
+          "observed_at_hkt": "2026-12-21T07:56:21.771259+08:00",
+          "payload": {
+            "no_vig_prob": {
+              "away": 0.20468912,
+              "draw": 0.2200408,
+              "home": 0.57527008
+            },
+            "odds": {
+              "away": 4.3,
+              "draw": 4.0,
+              "home": 1.53
+            },
+            "overround": 1.13615291,
+            "updated_at": "2026-12-19T11:11:28.048+08:00"
+          },
+          "status": "STALE_LAST_SEEN"
+        },
+        "HIL": {
+          "age_minutes_at_freeze": 201.8,
+          "observed_at_hkt": "2026-12-21T07:56:21.771259+08:00",
+          "payload": {
+            "lines": [
+              {
+                "condition": "3.5",
+                "main": true,
+                "odds": {
+                  "H": 2.2,
+                  "L": 1.59
+                }
+              },
+              {
+                "condition": "3.0/3.5",
+                "main": false,
+                "odds": {
+                  "H": 1.95,
+                  "L": 1.75
+                }
+              },
+              {
+                "condition": "4.5",
+                "main": false,
+                "odds": {
+                  "H": 3.7,
+                  "L": 1.22
+                }
+              }
+            ],
+            "status": "SELLINGSTARTED",
+            "updated_at": "2026-12-19T11:11:28.048+08:00"
+          },
+          "status": "STALE_LAST_SEEN"
+        }
+      },
       "match_date": "2026-12-22+08:00",
       "status": "PREEVENT",
       "tournament": {
@@ -297,7 +311,7 @@
         "name_ch": "挪威超級聯賽",
         "name_en": "Norwegian Division 1"
       },
-      "updated_at": "2026-12-17T14:32:17.101+08:00"
+      "updated_at": "2026-12-21T10:18:44.637+08:00"
     },
     {
       "available_markets": [
@@ -346,7 +360,7 @@
         "name_ch": "葡萄牙超級聯賽",
         "name_en": "Portuguese Premier"
       },
-      "updated_at": "2026-12-17T11:32:18.423+08:00"
+      "updated_at": "2026-12-18T19:31:44.861+08:00"
     },
     {
       "available_markets": [
@@ -395,7 +409,7 @@
         "name_ch": "西班牙乙組聯賽",
         "name_en": "Spanish Division 2"
       },
-      "updated_at": "2026-12-17T11:37:31.541+08:00"
+      "updated_at": "2026-12-18T19:30:01.113+08:00"
     },
     {
       "available_markets": [
@@ -444,7 +458,7 @@
         "name_ch": "英格蘭超級聯賽",
         "name_en": "English Premier League"
       },
-      "updated_at": "2026-12-17T09:49:07.614+08:00"
+      "updated_at": "2026-12-17T19:30:01.081+08:00"
     },
     {
       "available_markets": [
@@ -493,7 +507,7 @@
         "name_ch": "西班牙甲組聯賽",
         "name_en": "Spanish Division 1"
       },
-      "updated_at": "2026-12-17T09:49:07.426+08:00"
+      "updated_at": "2026-12-18T19:30:01.113+08:00"
     },
     {
       "available_markets": [
@@ -546,31 +560,18 @@
     },
     {
       "available_markets": [
-        "CRS",
-        "HAD",
-        "HDC",
-        "HIL"
+        "HDC"
       ],
       "away": {
         "id": "50001877",
         "name_ch": "拉素",
         "name_en": "Lazio"
       },
-      "crs_available": true,
+      "crs_available": false,
       "front_end_id": "FB0868",
       "had": {
-        "no_vig_prob": {
-          "away": 0.20981655,
-          "draw": 0.22889078,
-          "home": 0.56129267
-        },
-        "odds": {
-          "away": 4.2,
-          "draw": 3.85,
-          "home": 1.57
-        },
-        "overround": 1.13477817,
-        "updated_at": "2026-12-20T19:32:34.662+08:00"
+        "odds": {},
+        "updated_at": null
       },
       "hdc": {
         "lines": [
@@ -586,36 +587,7 @@
         "status": "SELLINGSTARTED",
         "updated_at": "2026-12-20T19:32:34.662+08:00"
       },
-      "hil": {
-        "lines": [
-          {
-            "condition": "3.5",
-            "main": true,
-            "odds": {
-              "H": 2.29,
-              "L": 1.55
-            }
-          },
-          {
-            "condition": "3.0/3.5",
-            "main": false,
-            "odds": {
-              "H": 2.02,
-              "L": 1.7
-            }
-          },
-          {
-            "condition": "4.5",
-            "main": false,
-            "odds": {
-              "H": 3.9,
-              "L": 1.2
-            }
-          }
-        ],
-        "status": "SELLINGSTARTED",
-        "updated_at": "2026-12-20T19:32:34.662+08:00"
-      },
+      "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082720",
       "home": {
         "id": "50001610",
@@ -624,6 +596,62 @@
       },
       "id": "50082720",
       "kickoff": "2026-12-23T04:00:00.000+08:00",
+      "last_seen_markets": {
+        "HAD": {
+          "age_minutes_at_freeze": 201.8,
+          "observed_at_hkt": "2026-12-21T07:56:21.771259+08:00",
+          "payload": {
+            "no_vig_prob": {
+              "away": 0.20981655,
+              "draw": 0.22889078,
+              "home": 0.56129267
+            },
+            "odds": {
+              "away": 4.2,
+              "draw": 3.85,
+              "home": 1.57
+            },
+            "overround": 1.13477817,
+            "updated_at": "2026-12-20T19:32:34.662+08:00"
+          },
+          "status": "STALE_LAST_SEEN"
+        },
+        "HIL": {
+          "age_minutes_at_freeze": 201.8,
+          "observed_at_hkt": "2026-12-21T07:56:21.771259+08:00",
+          "payload": {
+            "lines": [
+              {
+                "condition": "3.5",
+                "main": true,
+                "odds": {
+                  "H": 2.29,
+                  "L": 1.55
+                }
+              },
+              {
+                "condition": "3.0/3.5",
+                "main": false,
+                "odds": {
+                  "H": 2.02,
+                  "L": 1.7
+                }
+              },
+              {
+                "condition": "4.5",
+                "main": false,
+                "odds": {
+                  "H": 3.9,
+                  "L": 1.2
+                }
+              }
+            ],
+            "status": "SELLINGSTARTED",
+            "updated_at": "2026-12-20T19:32:34.662+08:00"
+          },
+          "status": "STALE_LAST_SEEN"
+        }
+      },
       "match_date": "2026-12-23+08:00",
       "status": "PREEVENT",
       "tournament": {
@@ -633,7 +661,7 @@
         "name_ch": "意大利超級盃",
         "name_en": "Italian Super Cup"
       },
-      "updated_at": "2026-12-16T12:07:22.793+08:00"
+      "updated_at": "2026-12-21T10:53:27.216+08:00"
     }
   ],
   "odds_types": [
