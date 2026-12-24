@@ -1,6 +1,6 @@
 {
-  "frozen_at_hkt": "2026-12-24T08:43:17.238859+08:00",
-  "frozen_at_utc": "2026-12-24T00:43:17.238859+00:00",
+  "frozen_at_hkt": "2026-12-24T14:44:29.502679+08:00",
+  "frozen_at_utc": "2026-12-24T06:44:29.502679+00:00",
   "independence_contract": {
     "contains_betting_selections": false,
     "contains_c2": false,
@@ -9,8 +9,8 @@
     "contains_model_predictions": false,
     "contains_pps": false
   },
-  "market_payload_sha256": "8d19106f990443bd437c948e16c50cf722ef25a1b72fc5d2bee0832c551ded9c",
-  "match_count": 53,
+  "market_payload_sha256": "9dcd4f2d40429d3954737c08ba747d401677892a1aa8a36fa8419794627b050d",
+  "match_count": 59,
   "matches": [
     {
       "available_markets": [
@@ -90,8 +90,8 @@
             "condition": "+0.5/+1.0",
             "main": true,
             "odds": {
-              "A": 1.91,
-              "H": 1.85
+              "A": 2.0,
+              "H": 1.77
             }
           }
         ],
@@ -139,8 +139,8 @@
             "condition": "-0.5/-1.0",
             "main": true,
             "odds": {
-              "A": 2.02,
-              "H": 1.76
+              "A": 2.07,
+              "H": 1.72
             }
           }
         ],
@@ -188,8 +188,8 @@
             "condition": "0.0/+0.5",
             "main": true,
             "odds": {
-              "A": 2.0,
-              "H": 1.77
+              "A": 1.97,
+              "H": 1.8
             }
           }
         ],
@@ -237,8 +237,8 @@
             "condition": "+0.5/+1.0",
             "main": true,
             "odds": {
-              "A": 1.92,
-              "H": 1.84
+              "A": 1.98,
+              "H": 1.79
             }
           }
         ],
@@ -384,8 +384,8 @@
             "condition": "-2.0",
             "main": true,
             "odds": {
-              "A": 1.89,
-              "H": 1.87
+              "A": 1.84,
+              "H": 1.92
             }
           }
         ],
@@ -509,6 +509,230 @@
         "name_en": "A-League Men"
       },
       "updated_at": "2026-12-23T03:41:06.168+08:00"
+    },
+    {
+      "available_markets": [
+        "HDC"
+      ],
+      "away": {
+        "id": "50000360",
+        "name_ch": "曼谷聯",
+        "name_en": "Bangkok Utd"
+      },
+      "crs_available": false,
+      "front_end_id": "FB0945",
+      "had": {
+        "odds": {},
+        "updated_at": null
+      },
+      "hdc": {
+        "lines": [
+          {
+            "condition": "-0.5/-1.0",
+            "main": true,
+            "odds": {
+              "A": 2.03,
+              "H": 1.75
+            }
+          }
+        ],
+        "status": "SELLINGSTARTED",
+        "updated_at": "2026-12-24T12:00:04.716+08:00"
+      },
+      "hil": null,
+      "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082486",
+      "home": {
+        "id": "50000598",
+        "name_ch": "武里南聯",
+        "name_en": "Buriram Utd"
+      },
+      "id": "50082486",
+      "kickoff": "2026-12-26T19:00:00.000+08:00",
+      "match_date": "2026-12-26+08:00",
+      "status": "PREEVENT",
+      "tournament": {
+        "code": "TL1",
+        "front_end_id": "",
+        "id": "50075052",
+        "name_ch": "泰國甲組聯賽",
+        "name_en": "Thai League 1"
+      },
+      "updated_at": "2026-12-24T12:00:04.716+08:00"
+    },
+    {
+      "available_markets": [
+        "HDC"
+      ],
+      "away": {
+        "id": "50558124",
+        "name_ch": "大城聯",
+        "name_en": "Ayutthaya Utd"
+      },
+      "crs_available": false,
+      "front_end_id": "FB0946",
+      "had": {
+        "odds": {},
+        "updated_at": null
+      },
+      "hdc": {
+        "lines": [
+          {
+            "condition": "-0.5/-1.0",
+            "main": true,
+            "odds": {
+              "A": 1.92,
+              "H": 1.84
+            }
+          }
+        ],
+        "status": "SELLINGSTARTED",
+        "updated_at": "2026-12-24T12:00:04.716+08:00"
+      },
+      "hil": null,
+      "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082487",
+      "home": {
+        "id": "50558128",
+        "name_ch": "巴蜀",
+        "name_en": "Prachuap"
+      },
+      "id": "50082487",
+      "kickoff": "2026-12-26T19:30:00.000+08:00",
+      "match_date": "2026-12-26+08:00",
+      "status": "PREEVENT",
+      "tournament": {
+        "code": "TL1",
+        "front_end_id": "",
+        "id": "50075052",
+        "name_ch": "泰國甲組聯賽",
+        "name_en": "Thai League 1"
+      },
+      "updated_at": "2026-12-24T12:00:04.716+08:00"
+    },
+    {
+      "available_markets": [
+        "HDC"
+      ],
+      "away": {
+        "id": "50558130",
+        "name_ch": "烏泰他尼",
+        "name_en": "Uthai Thani"
+      },
+      "crs_available": false,
+      "front_end_id": "FB0947",
+      "had": {
+        "odds": {},
+        "updated_at": null
+      },
+      "hdc": {
+        "lines": [
+          {
+            "condition": "-1.0/-1.5",
+            "main": true,
+            "odds": {
+              "A": 2.14,
+              "H": 1.67
+            }
+          }
+        ],
+        "status": "SELLINGSTARTED",
+        "updated_at": "2026-12-24T12:00:04.716+08:00"
+      },
+      "hil": null,
+      "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082488",
+      "home": {
+        "id": "50002483",
+        "name_ch": "泰港",
+        "name_en": "Port FC"
+      },
+      "id": "50082488",
+      "kickoff": "2026-12-26T20:00:00.000+08:00",
+      "match_date": "2026-12-26+08:00",
+      "status": "PREEVENT",
+      "tournament": {
+        "code": "TL1",
+        "front_end_id": "",
+        "id": "50075052",
+        "name_ch": "泰國甲組聯賽",
+        "name_en": "Thai League 1"
+      },
+      "updated_at": "2026-12-24T12:00:04.716+08:00"
+    },
+    {
+      "available_markets": [
+        "CRS",
+        "HAD",
+        "HIL"
+      ],
+      "away": {
+        "id": "50558129",
+        "name_ch": "羅勇",
+        "name_en": "Rayong"
+      },
+      "crs_available": true,
+      "front_end_id": "FB0948",
+      "had": {
+        "no_vig_prob": {
+          "away": 0.21485848,
+          "draw": 0.24469994,
+          "home": 0.54044158
+        },
+        "odds": {
+          "away": 4.1,
+          "draw": 3.6,
+          "home": 1.63
+        },
+        "overround": 1.13517715,
+        "updated_at": "2026-12-24T12:00:04.716+08:00"
+      },
+      "hdc": null,
+      "hil": {
+        "lines": [
+          {
+            "condition": "2.5",
+            "main": true,
+            "odds": {
+              "H": 1.63,
+              "L": 2.13
+            }
+          },
+          {
+            "condition": "2.5/3.0",
+            "main": false,
+            "odds": {
+              "H": 1.8,
+              "L": 1.9
+            }
+          },
+          {
+            "condition": "3.5",
+            "main": false,
+            "odds": {
+              "H": 2.65,
+              "L": 1.41
+            }
+          }
+        ],
+        "status": "SELLINGSTARTED",
+        "updated_at": "2026-12-24T12:00:04.716+08:00"
+      },
+      "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082489",
+      "home": {
+        "id": "50000739",
+        "name_ch": "清萊聯",
+        "name_en": "Chiangrai Utd"
+      },
+      "id": "50082489",
+      "kickoff": "2026-12-26T20:30:00.000+08:00",
+      "match_date": "2026-12-26+08:00",
+      "status": "PREEVENT",
+      "tournament": {
+        "code": "TL1",
+        "front_end_id": "",
+        "id": "50075052",
+        "name_ch": "泰國甲組聯賽",
+        "name_en": "Thai League 1"
+      },
+      "updated_at": "2026-12-24T12:00:04.716+08:00"
     },
     {
       "available_markets": [
@@ -1984,6 +2208,7 @@
       "available_markets": [
         "CRS",
         "HAD",
+        "HDC",
         "HIL"
       ],
       "away": {
@@ -2007,7 +2232,20 @@
         "overround": 1.13399053,
         "updated_at": "2026-12-24T07:07:19.358+08:00"
       },
-      "hdc": null,
+      "hdc": {
+        "lines": [
+          {
+            "condition": "0.0/+0.5",
+            "main": true,
+            "odds": {
+              "A": 1.79,
+              "H": 1.98
+            }
+          }
+        ],
+        "status": "SELLINGSTARTED",
+        "updated_at": "2026-12-24T12:16:20.035+08:00"
+      },
       "hil": {
         "lines": [
           {
@@ -2110,6 +2348,7 @@
       "available_markets": [
         "CRS",
         "HAD",
+        "HDC",
         "HIL"
       ],
       "away": {
@@ -2133,7 +2372,20 @@
         "overround": 1.13375635,
         "updated_at": "2026-12-24T07:07:19.358+08:00"
       },
-      "hdc": null,
+      "hdc": {
+        "lines": [
+          {
+            "condition": "0.0/-0.5",
+            "main": true,
+            "odds": {
+              "A": 2.02,
+              "H": 1.76
+            }
+          }
+        ],
+        "status": "SELLINGSTARTED",
+        "updated_at": "2026-12-24T12:16:20.035+08:00"
+      },
       "hil": {
         "lines": [
           {
@@ -2264,6 +2516,7 @@
       "available_markets": [
         "CRS",
         "HAD",
+        "HDC",
         "HIL"
       ],
       "away": {
@@ -2287,7 +2540,20 @@
         "overround": 1.13235525,
         "updated_at": "2026-12-24T07:07:19.358+08:00"
       },
-      "hdc": null,
+      "hdc": {
+        "lines": [
+          {
+            "condition": "+0.5/+1.0",
+            "main": true,
+            "odds": {
+              "A": 2.02,
+              "H": 1.76
+            }
+          }
+        ],
+        "status": "SELLINGSTARTED",
+        "updated_at": "2026-12-24T12:12:57.960+08:00"
+      },
       "hil": {
         "lines": [
           {
@@ -2467,6 +2733,7 @@
       "available_markets": [
         "CRS",
         "HAD",
+        "HDC",
         "HIL"
       ],
       "away": {
@@ -2490,7 +2757,20 @@
         "overround": 1.13326526,
         "updated_at": "2026-12-24T07:07:19.358+08:00"
       },
-      "hdc": null,
+      "hdc": {
+        "lines": [
+          {
+            "condition": "0.0/-0.5",
+            "main": true,
+            "odds": {
+              "A": 1.9,
+              "H": 1.86
+            }
+          }
+        ],
+        "status": "SELLINGSTARTED",
+        "updated_at": "2026-12-24T12:12:57.960+08:00"
+      },
       "hil": {
         "lines": [
           {
@@ -2923,6 +3203,104 @@
         "HDC"
       ],
       "away": {
+        "id": "50001338",
+        "name_ch": "大阪飛腳",
+        "name_en": "Gamba Osaka"
+      },
+      "crs_available": false,
+      "front_end_id": "FB0949",
+      "had": {
+        "odds": {},
+        "updated_at": null
+      },
+      "hdc": {
+        "lines": [
+          {
+            "condition": "0.0/-0.5",
+            "main": true,
+            "odds": {
+              "A": 2.12,
+              "H": 1.68
+            }
+          }
+        ],
+        "status": "SELLINGSTARTED",
+        "updated_at": "2026-12-24T12:00:04.716+08:00"
+      },
+      "hil": null,
+      "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50083038",
+      "home": {
+        "id": "50001775",
+        "name_ch": "柏雷素爾",
+        "name_en": "Kashiwa Reysol"
+      },
+      "id": "50083038",
+      "kickoff": "2026-12-27T12:10:00.000+08:00",
+      "match_date": "2026-12-27+08:00",
+      "status": "PREEVENT",
+      "tournament": {
+        "code": "JEC",
+        "front_end_id": "FB3225",
+        "id": "50073507",
+        "name_ch": "日本天皇盃",
+        "name_en": "Emperor's Cup"
+      },
+      "updated_at": "2026-12-24T12:00:04.716+08:00"
+    },
+    {
+      "available_markets": [
+        "HDC"
+      ],
+      "away": {
+        "id": "50001196",
+        "name_ch": "FC橫濱",
+        "name_en": "FC Yokohama"
+      },
+      "crs_available": false,
+      "front_end_id": "FB0950",
+      "had": {
+        "odds": {},
+        "updated_at": null
+      },
+      "hdc": {
+        "lines": [
+          {
+            "condition": "-0.5/-1.0",
+            "main": true,
+            "odds": {
+              "A": 1.97,
+              "H": 1.8
+            }
+          }
+        ],
+        "status": "SELLINGSTARTED",
+        "updated_at": "2026-12-24T12:00:04.716+08:00"
+      },
+      "hil": null,
+      "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50083039",
+      "home": {
+        "id": "50001774",
+        "name_ch": "鹿島鹿角",
+        "name_en": "Kashima Antlers"
+      },
+      "id": "50083039",
+      "kickoff": "2026-12-27T14:05:00.000+08:00",
+      "match_date": "2026-12-27+08:00",
+      "status": "PREEVENT",
+      "tournament": {
+        "code": "JEC",
+        "front_end_id": "FB3225",
+        "id": "50073507",
+        "name_ch": "日本天皇盃",
+        "name_en": "Emperor's Cup"
+      },
+      "updated_at": "2026-12-24T12:00:04.716+08:00"
+    },
+    {
+      "available_markets": [
+        "HDC"
+      ],
+      "away": {
         "id": "50331714",
         "name_ch": "奧克蘭FC",
         "name_en": "Auckland FC"
@@ -3135,8 +3513,8 @@
             "condition": "0.0/-0.5",
             "main": true,
             "odds": {
-              "A": 2.0,
-              "H": 1.77
+              "A": 2.07,
+              "H": 1.72
             }
           }
         ],
