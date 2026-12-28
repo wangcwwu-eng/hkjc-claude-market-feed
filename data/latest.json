@@ -1,6 +1,6 @@
 {
-  "frozen_at_hkt": "2026-12-28T08:11:33.684531+08:00",
-  "frozen_at_utc": "2026-12-28T00:11:33.684531+00:00",
+  "frozen_at_hkt": "2026-12-28T14:16:18.178968+08:00",
+  "frozen_at_utc": "2026-12-28T06:16:18.178968+00:00",
   "independence_contract": {
     "contains_betting_selections": false,
     "contains_c2": false,
@@ -9,58 +9,9 @@
     "contains_model_predictions": false,
     "contains_pps": false
   },
-  "market_payload_sha256": "2561fcfb45adf42ca63be3fe19c229372a9519792c20a0008c831ed63edec196",
-  "match_count": 41,
+  "market_payload_sha256": "2a65b7953be8dee9eb79e4bcbcbca8a7da4b745479908bd82dd4cc2d1216e395",
+  "match_count": 61,
   "matches": [
-    {
-      "available_markets": [
-        "HDC"
-      ],
-      "away": {
-        "id": "50377157",
-        "name_ch": "坎培拉聯女足",
-        "name_en": "Canberra Utd Women"
-      },
-      "crs_available": false,
-      "front_end_id": "FB0952",
-      "had": {
-        "odds": {},
-        "updated_at": null
-      },
-      "hdc": {
-        "lines": [
-          {
-            "condition": "+0.5/+1.0",
-            "main": true,
-            "odds": {
-              "A": 2.0,
-              "H": 1.72
-            }
-          }
-        ],
-        "status": "SELLINGSTARTED",
-        "updated_at": "2026-12-28T07:30:02.778+08:00"
-      },
-      "hil": null,
-      "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082778",
-      "home": {
-        "id": "50377165",
-        "name_ch": "西悉尼流浪者女足",
-        "name_en": "Western Sydney Wanderers Women"
-      },
-      "id": "50082778",
-      "kickoff": "2026-12-28T14:00:00.000+08:00",
-      "match_date": "2026-12-28+08:00",
-      "status": "PREEVENT",
-      "tournament": {
-        "code": "AD1W",
-        "front_end_id": "",
-        "id": "50078340",
-        "name_ch": "女子澳洲職業聯賽",
-        "name_en": "A-League Women"
-      },
-      "updated_at": "2026-12-24T15:44:36.498+08:00"
-    },
     {
       "available_markets": [
         "HDC"
@@ -82,8 +33,8 @@
             "condition": "-0.5/-1.0",
             "main": true,
             "odds": {
-              "A": 1.76,
-              "H": 2.02
+              "A": 1.92,
+              "H": 1.84
             }
           }
         ],
@@ -109,6 +60,97 @@
         "name_en": "A-League Men"
       },
       "updated_at": "2026-12-23T03:41:12.509+08:00"
+    },
+    {
+      "available_markets": [
+        "CRS",
+        "HAD",
+        "HDC",
+        "HIL"
+      ],
+      "away": {
+        "id": "50456852",
+        "name_ch": "盧沙爾SC",
+        "name_en": "Lusail SC"
+      },
+      "crs_available": true,
+      "front_end_id": "FB1019",
+      "had": {
+        "no_vig_prob": {
+          "away": 0.28194684,
+          "draw": 0.22702213,
+          "home": 0.49103102
+        },
+        "odds": {
+          "away": 3.1,
+          "draw": 3.85,
+          "home": 1.78
+        },
+        "overround": 1.14411866,
+        "updated_at": "2026-12-28T12:00:03.843+08:00"
+      },
+      "hdc": {
+        "lines": [
+          {
+            "condition": "0.0/-0.5",
+            "main": true,
+            "odds": {
+              "A": 2.1,
+              "H": 1.67
+            }
+          }
+        ],
+        "status": "SELLINGSTARTED",
+        "updated_at": "2026-12-28T12:00:03.843+08:00"
+      },
+      "hil": {
+        "lines": [
+          {
+            "condition": "3.5",
+            "main": true,
+            "odds": {
+              "H": 2.15,
+              "L": 1.62
+            }
+          },
+          {
+            "condition": "3.5/4.0",
+            "main": false,
+            "odds": {
+              "H": 2.4,
+              "L": 1.5
+            }
+          },
+          {
+            "condition": "4.5",
+            "main": false,
+            "odds": {
+              "H": 3.35,
+              "L": 1.27
+            }
+          }
+        ],
+        "status": "SELLINGSTARTED",
+        "updated_at": "2026-12-28T12:00:03.843+08:00"
+      },
+      "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082932",
+      "home": {
+        "id": "50000086",
+        "name_ch": "多哈艾阿拉比",
+        "name_en": "Al Arabi Doha"
+      },
+      "id": "50082932",
+      "kickoff": "2026-12-28T21:00:00.000+08:00",
+      "match_date": "2026-12-28+08:00",
+      "status": "PREEVENT",
+      "tournament": {
+        "code": "QSC",
+        "front_end_id": "",
+        "id": "50076130",
+        "name_ch": "卡塔爾星盃",
+        "name_en": "Qatar Stars Cup"
+      },
+      "updated_at": "2026-12-28T12:00:03.843+08:00"
     },
     {
       "available_markets": [
@@ -180,8 +222,8 @@
             "condition": "0.0",
             "main": true,
             "odds": {
-              "A": 1.73,
-              "H": 2.06
+              "A": 1.71,
+              "H": 2.08
             }
           }
         ],
@@ -210,6 +252,188 @@
     },
     {
       "available_markets": [
+        "CRS",
+        "HAD",
+        "HDC",
+        "HIL"
+      ],
+      "away": {
+        "id": "50456851",
+        "name_ch": "梅沙美",
+        "name_en": "Mesaimeer"
+      },
+      "crs_available": true,
+      "front_end_id": "FB1020",
+      "had": {
+        "no_vig_prob": {
+          "away": 0.22314747,
+          "draw": 0.22604549,
+          "home": 0.55080704
+        },
+        "odds": {
+          "away": 3.9,
+          "draw": 3.85,
+          "home": 1.58
+        },
+        "overround": 1.14906191,
+        "updated_at": "2026-12-28T12:00:03.843+08:00"
+      },
+      "hdc": {
+        "lines": [
+          {
+            "condition": "-0.5/-1.0",
+            "main": true,
+            "odds": {
+              "A": 1.89,
+              "H": 1.83
+            }
+          }
+        ],
+        "status": "SELLINGSTARTED",
+        "updated_at": "2026-12-28T12:00:03.843+08:00"
+      },
+      "hil": {
+        "lines": [
+          {
+            "condition": "2.5",
+            "main": true,
+            "odds": {
+              "H": 1.52,
+              "L": 2.35
+            }
+          },
+          {
+            "condition": "3.0/3.5",
+            "main": false,
+            "odds": {
+              "H": 2.08,
+              "L": 1.66
+            }
+          },
+          {
+            "condition": "3.5",
+            "main": false,
+            "odds": {
+              "H": 2.4,
+              "L": 1.5
+            }
+          }
+        ],
+        "status": "SELLINGSTARTED",
+        "updated_at": "2026-12-28T12:00:03.843+08:00"
+      },
+      "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082933",
+      "home": {
+        "id": "50334372",
+        "name_ch": "艾沙哈尼亞",
+        "name_en": "Al Shahania"
+      },
+      "id": "50082933",
+      "kickoff": "2026-12-28T23:30:00.000+08:00",
+      "match_date": "2026-12-28+08:00",
+      "status": "PREEVENT",
+      "tournament": {
+        "code": "QSC",
+        "front_end_id": "",
+        "id": "50076130",
+        "name_ch": "卡塔爾星盃",
+        "name_en": "Qatar Stars Cup"
+      },
+      "updated_at": "2026-12-28T12:00:03.843+08:00"
+    },
+    {
+      "available_markets": [
+        "CRS",
+        "HAD",
+        "HDC",
+        "HIL"
+      ],
+      "away": {
+        "id": "50538600",
+        "name_ch": "艾比達",
+        "name_en": "Al Bidda"
+      },
+      "crs_available": true,
+      "front_end_id": "FB1021",
+      "had": {
+        "no_vig_prob": {
+          "away": 0.32032989,
+          "draw": 0.25720606,
+          "home": 0.42246406
+        },
+        "odds": {
+          "away": 2.73,
+          "draw": 3.4,
+          "home": 2.07
+        },
+        "overround": 1.1435098,
+        "updated_at": "2026-12-28T12:00:03.843+08:00"
+      },
+      "hdc": {
+        "lines": [
+          {
+            "condition": "0.0/-0.5",
+            "main": true,
+            "odds": {
+              "A": 1.82,
+              "H": 1.91
+            }
+          }
+        ],
+        "status": "SELLINGSTARTED",
+        "updated_at": "2026-12-28T12:00:03.843+08:00"
+      },
+      "hil": {
+        "lines": [
+          {
+            "condition": "2.5",
+            "main": true,
+            "odds": {
+              "H": 1.7,
+              "L": 2.02
+            }
+          },
+          {
+            "condition": "3.0/3.5",
+            "main": false,
+            "odds": {
+              "H": 2.45,
+              "L": 1.48
+            }
+          },
+          {
+            "condition": "3.5",
+            "main": false,
+            "odds": {
+              "H": 2.75,
+              "L": 1.38
+            }
+          }
+        ],
+        "status": "SELLINGSTARTED",
+        "updated_at": "2026-12-28T12:00:03.843+08:00"
+      },
+      "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082934",
+      "home": {
+        "id": "50456853",
+        "name_ch": "艾卡列迪耶夫",
+        "name_en": "Al Kharaitiyat"
+      },
+      "id": "50082934",
+      "kickoff": "2026-12-28T23:30:00.000+08:00",
+      "match_date": "2026-12-28+08:00",
+      "status": "PREEVENT",
+      "tournament": {
+        "code": "QSC",
+        "front_end_id": "",
+        "id": "50076130",
+        "name_ch": "卡塔爾星盃",
+        "name_en": "Qatar Stars Cup"
+      },
+      "updated_at": "2026-12-28T12:00:03.843+08:00"
+    },
+    {
+      "available_markets": [
         "HDC"
       ],
       "away": {
@@ -229,8 +453,8 @@
             "condition": "+0.5/+1.0",
             "main": true,
             "odds": {
-              "A": 1.82,
-              "H": 1.95
+              "A": 1.8,
+              "H": 1.99
             }
           }
         ],
@@ -376,8 +600,8 @@
             "condition": "0.0/-0.5",
             "main": true,
             "odds": {
-              "A": 2.09,
-              "H": 1.7
+              "A": 2.03,
+              "H": 1.77
             }
           }
         ],
@@ -425,7 +649,7 @@
             "condition": "-2.0/-2.5",
             "main": true,
             "odds": {
-              "A": 2.03,
+              "A": 2.05,
               "H": 1.75
             }
           }
@@ -798,6 +1022,55 @@
     },
     {
       "available_markets": [
+        "HDC"
+      ],
+      "away": {
+        "id": "50000470",
+        "name_ch": "布力般流浪",
+        "name_en": "Blackburn"
+      },
+      "crs_available": false,
+      "front_end_id": "FB1036",
+      "had": {
+        "odds": {},
+        "updated_at": null
+      },
+      "hdc": {
+        "lines": [
+          {
+            "condition": "-0.5/-1.0",
+            "main": true,
+            "odds": {
+              "A": 1.78,
+              "H": 1.99
+            }
+          }
+        ],
+        "status": "SELLINGSTARTED",
+        "updated_at": "2026-12-28T12:02:02.426+08:00"
+      },
+      "hil": null,
+      "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50083014",
+      "home": {
+        "id": "50003382",
+        "name_ch": "域斯咸",
+        "name_en": "Wrexham"
+      },
+      "id": "50083014",
+      "kickoff": "2026-12-30T02:00:00.000+08:00",
+      "match_date": "2026-12-30+08:00",
+      "status": "PREEVENT",
+      "tournament": {
+        "code": "ED1",
+        "front_end_id": "",
+        "id": "50073224",
+        "name_ch": "英格蘭冠軍聯賽",
+        "name_en": "English Championship"
+      },
+      "updated_at": "2026-12-28T12:02:02.426+08:00"
+    },
+    {
+      "available_markets": [
         "CRS",
         "HAD",
         "HDC",
@@ -1006,8 +1279,8 @@
             "condition": "0.0",
             "main": true,
             "odds": {
-              "A": 1.83,
-              "H": 1.93
+              "A": 1.78,
+              "H": 1.99
             }
           }
         ],
@@ -1033,6 +1306,608 @@
         "name_en": "English Premier League"
       },
       "updated_at": "2026-12-27T19:30:00.494+08:00"
+    },
+    {
+      "available_markets": [
+        "CRS",
+        "HAD",
+        "HIL"
+      ],
+      "away": {
+        "id": "50002986",
+        "name_ch": "史篤城",
+        "name_en": "Stoke"
+      },
+      "crs_available": true,
+      "front_end_id": "FB1026",
+      "had": {
+        "no_vig_prob": {
+          "away": 0.40322581,
+          "draw": 0.29435484,
+          "home": 0.30241935
+        },
+        "odds": {
+          "away": 2.19,
+          "draw": 3.0,
+          "home": 2.92
+        },
+        "overround": 1.13242009,
+        "updated_at": "2026-12-28T12:02:02.426+08:00"
+      },
+      "hdc": null,
+      "hil": {
+        "lines": [
+          {
+            "condition": "2.5",
+            "main": true,
+            "odds": {
+              "H": 2.05,
+              "L": 1.68
+            }
+          },
+          {
+            "condition": "2.0/2.5",
+            "main": false,
+            "odds": {
+              "H": 1.8,
+              "L": 1.9
+            }
+          },
+          {
+            "condition": "3.5",
+            "main": false,
+            "odds": {
+              "H": 3.45,
+              "L": 1.25
+            }
+          }
+        ],
+        "status": "SELLINGSTARTED",
+        "updated_at": "2026-12-28T12:02:02.426+08:00"
+      },
+      "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082991",
+      "home": {
+        "id": "50000577",
+        "name_ch": "布里斯托城",
+        "name_en": "Bristol City"
+      },
+      "id": "50082991",
+      "kickoff": "2026-12-30T03:45:00.000+08:00",
+      "match_date": "2026-12-30+08:00",
+      "status": "PREEVENT",
+      "tournament": {
+        "code": "ED1",
+        "front_end_id": "",
+        "id": "50073224",
+        "name_ch": "英格蘭冠軍聯賽",
+        "name_en": "English Championship"
+      },
+      "updated_at": "2026-12-28T12:02:02.426+08:00"
+    },
+    {
+      "available_markets": [
+        "CRS",
+        "HAD",
+        "HIL"
+      ],
+      "away": {
+        "id": "50002500",
+        "name_ch": "樸茨茅夫",
+        "name_en": "Portsmouth"
+      },
+      "crs_available": true,
+      "front_end_id": "FB1027",
+      "had": {
+        "no_vig_prob": {
+          "away": 0.25960717,
+          "draw": 0.27583262,
+          "home": 0.4645602
+        },
+        "odds": {
+          "away": 3.4,
+          "draw": 3.2,
+          "home": 1.9
+        },
+        "overround": 1.13293344,
+        "updated_at": "2026-12-28T12:02:02.426+08:00"
+      },
+      "hdc": null,
+      "hil": {
+        "lines": [
+          {
+            "condition": "2.5",
+            "main": true,
+            "odds": {
+              "H": 1.97,
+              "L": 1.74
+            }
+          },
+          {
+            "condition": "2.5/3.0",
+            "main": false,
+            "odds": {
+              "H": 2.25,
+              "L": 1.57
+            }
+          },
+          {
+            "condition": "3.5",
+            "main": false,
+            "odds": {
+              "H": 3.35,
+              "L": 1.27
+            }
+          }
+        ],
+        "status": "SELLINGSTARTED",
+        "updated_at": "2026-12-28T12:02:02.426+08:00"
+      },
+      "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082992",
+      "home": {
+        "id": "50002118",
+        "name_ch": "米禾爾",
+        "name_en": "Millwall"
+      },
+      "id": "50082992",
+      "kickoff": "2026-12-30T03:45:00.000+08:00",
+      "match_date": "2026-12-30+08:00",
+      "status": "PREEVENT",
+      "tournament": {
+        "code": "ED1",
+        "front_end_id": "",
+        "id": "50073224",
+        "name_ch": "英格蘭冠軍聯賽",
+        "name_en": "English Championship"
+      },
+      "updated_at": "2026-12-28T12:02:02.426+08:00"
+    },
+    {
+      "available_markets": [
+        "HDC"
+      ],
+      "away": {
+        "id": "50000490",
+        "name_ch": "保頓",
+        "name_en": "Bolton"
+      },
+      "crs_available": false,
+      "front_end_id": "FB1028",
+      "had": {
+        "odds": {},
+        "updated_at": null
+      },
+      "hdc": {
+        "lines": [
+          {
+            "condition": "-1.0/-1.5",
+            "main": true,
+            "odds": {
+              "A": 1.99,
+              "H": 1.78
+            }
+          }
+        ],
+        "status": "SELLINGSTARTED",
+        "updated_at": "2026-12-28T12:02:02.426+08:00"
+      },
+      "hil": null,
+      "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082993",
+      "home": {
+        "id": "50002114",
+        "name_ch": "米杜士堡",
+        "name_en": "Middlesbrough"
+      },
+      "id": "50082993",
+      "kickoff": "2026-12-30T03:45:00.000+08:00",
+      "match_date": "2026-12-30+08:00",
+      "status": "PREEVENT",
+      "tournament": {
+        "code": "ED1",
+        "front_end_id": "",
+        "id": "50073224",
+        "name_ch": "英格蘭冠軍聯賽",
+        "name_en": "English Championship"
+      },
+      "updated_at": "2026-12-28T12:02:02.426+08:00"
+    },
+    {
+      "available_markets": [
+        "CRS",
+        "HAD",
+        "HDC",
+        "HIL"
+      ],
+      "away": {
+        "id": "50003380",
+        "name_ch": "狼隊",
+        "name_en": "Wolves"
+      },
+      "crs_available": true,
+      "front_end_id": "FB1029",
+      "had": {
+        "no_vig_prob": {
+          "away": 0.6194766,
+          "draw": 0.21455043,
+          "home": 0.16597297
+        },
+        "odds": {
+          "away": 1.42,
+          "draw": 4.1,
+          "home": 5.3
+        },
+        "overround": 1.13680704,
+        "updated_at": "2026-12-28T12:02:02.426+08:00"
+      },
+      "hdc": {
+        "lines": [
+          {
+            "condition": "+1.0/+1.5",
+            "main": true,
+            "odds": {
+              "A": 2.11,
+              "H": 1.69
+            }
+          }
+        ],
+        "status": "SELLINGSTARTED",
+        "updated_at": "2026-12-28T12:02:02.426+08:00"
+      },
+      "hil": {
+        "lines": [
+          {
+            "condition": "2.5",
+            "main": true,
+            "odds": {
+              "H": 1.58,
+              "L": 2.22
+            }
+          },
+          {
+            "condition": "3.0/3.5",
+            "main": false,
+            "odds": {
+              "H": 2.25,
+              "L": 1.57
+            }
+          },
+          {
+            "condition": "3.5",
+            "main": false,
+            "odds": {
+              "H": 2.5,
+              "L": 1.46
+            }
+          }
+        ],
+        "status": "SELLINGSTARTED",
+        "updated_at": "2026-12-28T12:02:02.426+08:00"
+      },
+      "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082994",
+      "home": {
+        "id": "50003353",
+        "name_ch": "屈福特",
+        "name_en": "Watford"
+      },
+      "id": "50082994",
+      "kickoff": "2026-12-30T03:45:00.000+08:00",
+      "match_date": "2026-12-30+08:00",
+      "status": "PREEVENT",
+      "tournament": {
+        "code": "ED1",
+        "front_end_id": "",
+        "id": "50073224",
+        "name_ch": "英格蘭冠軍聯賽",
+        "name_en": "English Championship"
+      },
+      "updated_at": "2026-12-28T12:02:02.426+08:00"
+    },
+    {
+      "available_markets": [
+        "CRS",
+        "HAD",
+        "HIL"
+      ],
+      "away": {
+        "id": "50002818",
+        "name_ch": "錫菲聯",
+        "name_en": "Sheff Utd"
+      },
+      "crs_available": true,
+      "front_end_id": "FB1030",
+      "had": {
+        "no_vig_prob": {
+          "away": 0.41636331,
+          "draw": 0.28940663,
+          "home": 0.29423007
+        },
+        "odds": {
+          "away": 2.12,
+          "draw": 3.05,
+          "home": 3.0
+        },
+        "overround": 1.1329003,
+        "updated_at": "2026-12-28T12:02:02.426+08:00"
+      },
+      "hdc": null,
+      "hil": {
+        "lines": [
+          {
+            "condition": "2.5",
+            "main": true,
+            "odds": {
+              "H": 2.0,
+              "L": 1.72
+            }
+          },
+          {
+            "condition": "2.5/3.0",
+            "main": false,
+            "odds": {
+              "H": 2.28,
+              "L": 1.55
+            }
+          },
+          {
+            "condition": "3.5",
+            "main": false,
+            "odds": {
+              "H": 3.35,
+              "L": 1.27
+            }
+          }
+        ],
+        "status": "SELLINGSTARTED",
+        "updated_at": "2026-12-28T12:02:02.426+08:00"
+      },
+      "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082995",
+      "home": {
+        "id": "50000982",
+        "name_ch": "打比郡",
+        "name_en": "Derby"
+      },
+      "id": "50082995",
+      "kickoff": "2026-12-30T03:45:00.000+08:00",
+      "match_date": "2026-12-30+08:00",
+      "status": "PREEVENT",
+      "tournament": {
+        "code": "ED1",
+        "front_end_id": "",
+        "id": "50073224",
+        "name_ch": "英格蘭冠軍聯賽",
+        "name_en": "English Championship"
+      },
+      "updated_at": "2026-12-28T12:02:02.426+08:00"
+    },
+    {
+      "available_markets": [
+        "CRS",
+        "HAD",
+        "HIL"
+      ],
+      "away": {
+        "id": "50002543",
+        "name_ch": "昆士柏流浪",
+        "name_en": "QPR"
+      },
+      "crs_available": true,
+      "front_end_id": "FB1031",
+      "had": {
+        "no_vig_prob": {
+          "away": 0.294039,
+          "draw": 0.27142061,
+          "home": 0.43454039
+        },
+        "odds": {
+          "away": 3.0,
+          "draw": 3.25,
+          "home": 2.03
+        },
+        "overround": 1.13363648,
+        "updated_at": "2026-12-28T12:02:02.426+08:00"
+      },
+      "hdc": null,
+      "hil": {
+        "lines": [
+          {
+            "condition": "2.5",
+            "main": true,
+            "odds": {
+              "H": 1.78,
+              "L": 1.92
+            }
+          },
+          {
+            "condition": "2.5/3.0",
+            "main": false,
+            "odds": {
+              "H": 1.98,
+              "L": 1.73
+            }
+          },
+          {
+            "condition": "3.5",
+            "main": false,
+            "odds": {
+              "H": 2.88,
+              "L": 1.35
+            }
+          }
+        ],
+        "status": "SELLINGSTARTED",
+        "updated_at": "2026-12-28T12:02:02.426+08:00"
+      },
+      "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082996",
+      "home": {
+        "id": "50003009",
+        "name_ch": "史雲斯",
+        "name_en": "Swansea"
+      },
+      "id": "50082996",
+      "kickoff": "2026-12-30T03:45:00.000+08:00",
+      "match_date": "2026-12-30+08:00",
+      "status": "PREEVENT",
+      "tournament": {
+        "code": "ED1",
+        "front_end_id": "",
+        "id": "50073224",
+        "name_ch": "英格蘭冠軍聯賽",
+        "name_en": "English Championship"
+      },
+      "updated_at": "2026-12-28T12:02:02.426+08:00"
+    },
+    {
+      "available_markets": [
+        "CRS",
+        "HAD",
+        "HIL"
+      ],
+      "away": {
+        "id": "50000716",
+        "name_ch": "查爾頓",
+        "name_en": "Charlton"
+      },
+      "crs_available": true,
+      "front_end_id": "FB1032",
+      "had": {
+        "no_vig_prob": {
+          "away": 0.178417,
+          "draw": 0.22079104,
+          "home": 0.60079195
+        },
+        "odds": {
+          "away": 4.95,
+          "draw": 4.0,
+          "home": 1.47
+        },
+        "overround": 1.13229231,
+        "updated_at": "2026-12-28T12:02:02.426+08:00"
+      },
+      "hdc": null,
+      "hil": {
+        "lines": [
+          {
+            "condition": "2.5",
+            "main": true,
+            "odds": {
+              "H": 1.6,
+              "L": 2.19
+            }
+          },
+          {
+            "condition": "3.0/3.5",
+            "main": false,
+            "odds": {
+              "H": 2.25,
+              "L": 1.57
+            }
+          },
+          {
+            "condition": "3.5",
+            "main": false,
+            "odds": {
+              "H": 2.55,
+              "L": 1.45
+            }
+          }
+        ],
+        "status": "SELLINGSTARTED",
+        "updated_at": "2026-12-28T12:02:02.426+08:00"
+      },
+      "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082998",
+      "home": {
+        "id": "50002299",
+        "name_ch": "諾域治",
+        "name_en": "Norwich"
+      },
+      "id": "50082998",
+      "kickoff": "2026-12-30T03:45:00.000+08:00",
+      "match_date": "2026-12-30+08:00",
+      "status": "PREEVENT",
+      "tournament": {
+        "code": "ED1",
+        "front_end_id": "",
+        "id": "50073224",
+        "name_ch": "英格蘭冠軍聯賽",
+        "name_en": "English Championship"
+      },
+      "updated_at": "2026-12-28T12:02:02.426+08:00"
+    },
+    {
+      "available_markets": [
+        "CRS",
+        "HAD",
+        "HIL"
+      ],
+      "away": {
+        "id": "50002532",
+        "name_ch": "普雷斯頓",
+        "name_en": "Preston"
+      },
+      "crs_available": true,
+      "front_end_id": "FB1033",
+      "had": {
+        "no_vig_prob": {
+          "away": 0.13335743,
+          "draw": 0.21467293,
+          "home": 0.65196964
+        },
+        "odds": {
+          "away": 6.6,
+          "draw": 4.1,
+          "home": 1.35
+        },
+        "overround": 1.13615833,
+        "updated_at": "2026-12-28T12:02:02.426+08:00"
+      },
+      "hdc": null,
+      "hil": {
+        "lines": [
+          {
+            "condition": "2.5",
+            "main": true,
+            "odds": {
+              "H": 1.74,
+              "L": 1.97
+            }
+          },
+          {
+            "condition": "2.5/3.0",
+            "main": false,
+            "odds": {
+              "H": 1.95,
+              "L": 1.75
+            }
+          },
+          {
+            "condition": "3.5",
+            "main": false,
+            "odds": {
+              "H": 2.85,
+              "L": 1.36
+            }
+          }
+        ],
+        "status": "SELLINGSTARTED",
+        "updated_at": "2026-12-28T12:02:02.426+08:00"
+      },
+      "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50083001",
+      "home": {
+        "id": "50003361",
+        "name_ch": "西布朗",
+        "name_en": "West Bromwich"
+      },
+      "id": "50083001",
+      "kickoff": "2026-12-30T03:45:00.000+08:00",
+      "match_date": "2026-12-30+08:00",
+      "status": "PREEVENT",
+      "tournament": {
+        "code": "ED1",
+        "front_end_id": "",
+        "id": "50073224",
+        "name_ch": "英格蘭冠軍聯賽",
+        "name_en": "English Championship"
+      },
+      "updated_at": "2026-12-28T12:02:02.426+08:00"
     },
     {
       "available_markets": [
@@ -1341,6 +2216,83 @@
         "name_en": "English League 1"
       },
       "updated_at": "2026-12-27T19:30:00.494+08:00"
+    },
+    {
+      "available_markets": [
+        "CRS",
+        "HAD",
+        "HIL"
+      ],
+      "away": {
+        "id": "50001919",
+        "name_ch": "林肯城",
+        "name_en": "Lincoln City"
+      },
+      "crs_available": true,
+      "front_end_id": "FB1035",
+      "had": {
+        "no_vig_prob": {
+          "away": 0.29641815,
+          "draw": 0.2849439,
+          "home": 0.41863795
+        },
+        "odds": {
+          "away": 2.98,
+          "draw": 3.1,
+          "home": 2.11
+        },
+        "overround": 1.13208476,
+        "updated_at": "2026-12-28T12:02:02.426+08:00"
+      },
+      "hdc": null,
+      "hil": {
+        "lines": [
+          {
+            "condition": "2.5",
+            "main": true,
+            "odds": {
+              "H": 1.91,
+              "L": 1.79
+            }
+          },
+          {
+            "condition": "2.5/3.0",
+            "main": false,
+            "odds": {
+              "H": 2.15,
+              "L": 1.62
+            }
+          },
+          {
+            "condition": "3.5",
+            "main": false,
+            "odds": {
+              "H": 3.2,
+              "L": 1.29
+            }
+          }
+        ],
+        "status": "SELLINGSTARTED",
+        "updated_at": "2026-12-28T12:02:02.426+08:00"
+      },
+      "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50083012",
+      "home": {
+        "id": "50000601",
+        "name_ch": "般尼",
+        "name_en": "Burnley"
+      },
+      "id": "50083012",
+      "kickoff": "2026-12-30T03:45:00.000+08:00",
+      "match_date": "2026-12-30+08:00",
+      "status": "PREEVENT",
+      "tournament": {
+        "code": "ED1",
+        "front_end_id": "",
+        "id": "50073224",
+        "name_ch": "英格蘭冠軍聯賽",
+        "name_en": "English Championship"
+      },
+      "updated_at": "2026-12-28T12:02:02.426+08:00"
     },
     {
       "available_markets": [
@@ -1885,6 +2837,97 @@
       "available_markets": [
         "CRS",
         "HAD",
+        "HDC",
+        "HIL"
+      ],
+      "away": {
+        "id": "50000677",
+        "name_ch": "卡迪夫城",
+        "name_en": "Cardiff"
+      },
+      "crs_available": true,
+      "front_end_id": "FB1025",
+      "had": {
+        "no_vig_prob": {
+          "away": 0.267065,
+          "draw": 0.2350172,
+          "home": 0.4979178
+        },
+        "odds": {
+          "away": 3.3,
+          "draw": 3.75,
+          "home": 1.77
+        },
+        "overround": 1.13466872,
+        "updated_at": "2026-12-28T12:02:02.426+08:00"
+      },
+      "hdc": {
+        "lines": [
+          {
+            "condition": "-0.5/-1.0",
+            "main": true,
+            "odds": {
+              "A": 1.7,
+              "H": 2.09
+            }
+          }
+        ],
+        "status": "SELLINGSTARTED",
+        "updated_at": "2026-12-28T12:02:02.426+08:00"
+      },
+      "hil": {
+        "lines": [
+          {
+            "condition": "3.5",
+            "main": true,
+            "odds": {
+              "H": 2.08,
+              "L": 1.66
+            }
+          },
+          {
+            "condition": "3.0/3.5",
+            "main": false,
+            "odds": {
+              "H": 1.86,
+              "L": 1.84
+            }
+          },
+          {
+            "condition": "4.5",
+            "main": false,
+            "odds": {
+              "H": 3.35,
+              "L": 1.27
+            }
+          }
+        ],
+        "status": "SELLINGSTARTED",
+        "updated_at": "2026-12-28T12:02:02.426+08:00"
+      },
+      "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082990",
+      "home": {
+        "id": "50000468",
+        "name_ch": "伯明翰",
+        "name_en": "Birmingham"
+      },
+      "id": "50082990",
+      "kickoff": "2026-12-30T04:00:00.000+08:00",
+      "match_date": "2026-12-30+08:00",
+      "status": "PREEVENT",
+      "tournament": {
+        "code": "ED1",
+        "front_end_id": "",
+        "id": "50073224",
+        "name_ch": "英格蘭冠軍聯賽",
+        "name_en": "English Championship"
+      },
+      "updated_at": "2026-12-28T12:02:02.426+08:00"
+    },
+    {
+      "available_markets": [
+        "CRS",
+        "HAD",
         "HIL"
       ],
       "away": {
@@ -2012,6 +3055,55 @@
         "HDC"
       ],
       "away": {
+        "id": "50003362",
+        "name_ch": "韋斯咸",
+        "name_en": "West Ham"
+      },
+      "crs_available": false,
+      "front_end_id": "FB1034",
+      "had": {
+        "odds": {},
+        "updated_at": null
+      },
+      "hdc": {
+        "lines": [
+          {
+            "condition": "0.0",
+            "main": true,
+            "odds": {
+              "A": 1.9,
+              "H": 1.86
+            }
+          }
+        ],
+        "status": "SELLINGSTARTED",
+        "updated_at": "2026-12-28T12:02:02.426+08:00"
+      },
+      "hil": null,
+      "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50083009",
+      "home": {
+        "id": "50002891",
+        "name_ch": "修咸頓",
+        "name_en": "Southampton"
+      },
+      "id": "50083009",
+      "kickoff": "2026-12-30T04:15:00.000+08:00",
+      "match_date": "2026-12-30+08:00",
+      "status": "PREEVENT",
+      "tournament": {
+        "code": "ED1",
+        "front_end_id": "",
+        "id": "50073224",
+        "name_ch": "英格蘭冠軍聯賽",
+        "name_en": "English Championship"
+      },
+      "updated_at": "2026-12-28T12:02:02.426+08:00"
+    },
+    {
+      "available_markets": [
+        "HDC"
+      ],
+      "away": {
         "id": "50002951",
         "name_ch": "士砵亭",
         "name_en": "Sporting"
@@ -2055,6 +3147,55 @@
         "name_en": "Portuguese Premier"
       },
       "updated_at": "2026-12-27T11:29:31.893+08:00"
+    },
+    {
+      "available_markets": [
+        "HDC"
+      ],
+      "away": {
+        "id": "50377162",
+        "name_ch": "珀斯光輝女足",
+        "name_en": "Perth Glory Women"
+      },
+      "crs_available": false,
+      "front_end_id": "FB1018",
+      "had": {
+        "odds": {},
+        "updated_at": null
+      },
+      "hdc": {
+        "lines": [
+          {
+            "condition": "0.0/+0.5",
+            "main": true,
+            "odds": {
+              "A": 1.79,
+              "H": 1.91
+            }
+          }
+        ],
+        "status": "SELLINGSTARTED",
+        "updated_at": "2026-12-28T12:00:03.843+08:00"
+      },
+      "hil": null,
+      "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082776",
+      "home": {
+        "id": "50377156",
+        "name_ch": "布里斯班獅吼女足",
+        "name_en": "Brisbane Roar Women"
+      },
+      "id": "50082776",
+      "kickoff": "2026-12-30T13:50:00.000+08:00",
+      "match_date": "2026-12-30+08:00",
+      "status": "PREEVENT",
+      "tournament": {
+        "code": "AD1W",
+        "front_end_id": "",
+        "id": "50078340",
+        "name_ch": "女子澳洲職業聯賽",
+        "name_en": "A-League Women"
+      },
+      "updated_at": "2026-12-28T10:07:04.626+08:00"
     },
     {
       "available_markets": [
@@ -2110,6 +3251,104 @@
         "HDC"
       ],
       "away": {
+        "id": "50002483",
+        "name_ch": "泰港",
+        "name_en": "Port FC"
+      },
+      "crs_available": false,
+      "front_end_id": "FB1016",
+      "had": {
+        "odds": {},
+        "updated_at": null
+      },
+      "hdc": {
+        "lines": [
+          {
+            "condition": "0.0/+0.5",
+            "main": true,
+            "odds": {
+              "A": 1.78,
+              "H": 1.99
+            }
+          }
+        ],
+        "status": "SELLINGSTARTED",
+        "updated_at": "2026-12-28T12:00:03.843+08:00"
+      },
+      "hil": null,
+      "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082723",
+      "home": {
+        "id": "50000739",
+        "name_ch": "清萊聯",
+        "name_en": "Chiangrai Utd"
+      },
+      "id": "50082723",
+      "kickoff": "2026-12-30T19:00:00.000+08:00",
+      "match_date": "2026-12-30+08:00",
+      "status": "PREEVENT",
+      "tournament": {
+        "code": "TL1",
+        "front_end_id": "",
+        "id": "50075052",
+        "name_ch": "泰國甲組聯賽",
+        "name_en": "Thai League 1"
+      },
+      "updated_at": "2026-12-28T12:00:03.843+08:00"
+    },
+    {
+      "available_markets": [
+        "HDC"
+      ],
+      "away": {
+        "id": "50000342",
+        "name_ch": "巴吞聯",
+        "name_en": "BG Pathum Utd"
+      },
+      "crs_available": false,
+      "front_end_id": "FB1017",
+      "had": {
+        "odds": {},
+        "updated_at": null
+      },
+      "hdc": {
+        "lines": [
+          {
+            "condition": "-1.0/-1.5",
+            "main": true,
+            "odds": {
+              "A": 2.03,
+              "H": 1.75
+            }
+          }
+        ],
+        "status": "SELLINGSTARTED",
+        "updated_at": "2026-12-28T12:00:03.843+08:00"
+      },
+      "hil": null,
+      "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082724",
+      "home": {
+        "id": "50000598",
+        "name_ch": "武里南聯",
+        "name_en": "Buriram Utd"
+      },
+      "id": "50082724",
+      "kickoff": "2026-12-30T19:00:00.000+08:00",
+      "match_date": "2026-12-30+08:00",
+      "status": "PREEVENT",
+      "tournament": {
+        "code": "TL1",
+        "front_end_id": "",
+        "id": "50075052",
+        "name_ch": "泰國甲組聯賽",
+        "name_en": "Thai League 1"
+      },
+      "updated_at": "2026-12-28T12:00:03.843+08:00"
+    },
+    {
+      "available_markets": [
+        "HDC"
+      ],
+      "away": {
         "id": "50482779",
         "name_ch": "卡爾巴FC",
         "name_en": "Kalba FC"
@@ -2152,7 +3391,7 @@
         "name_ch": "阿聯酋職業聯賽",
         "name_en": "UAE Pro League"
       },
-      "updated_at": "2026-12-27T22:46:01.315+08:00"
+      "updated_at": "2026-12-28T10:15:57.196+08:00"
     },
     {
       "available_markets": [
@@ -2254,31 +3493,18 @@
     },
     {
       "available_markets": [
-        "CRS",
-        "HAD",
-        "HDC",
-        "HIL"
+        "HDC"
       ],
       "away": {
         "id": "50000160",
         "name_ch": "艾華卡",
         "name_en": "Alverca"
       },
-      "crs_available": true,
+      "crs_available": false,
       "front_end_id": "FB0995",
       "had": {
-        "no_vig_prob": {
-          "away": 0.36,
-          "draw": 0.28,
-          "home": 0.36
-        },
-        "odds": {
-          "away": 2.45,
-          "draw": 3.15,
-          "home": 2.45
-        },
-        "overround": 1.13378685,
-        "updated_at": "2026-12-28T07:30:02.778+08:00"
+        "odds": {},
+        "updated_at": null
       },
       "hdc": {
         "lines": [
@@ -2294,36 +3520,7 @@
         "status": "SELLINGSTARTED",
         "updated_at": "2026-12-28T07:30:02.778+08:00"
       },
-      "hil": {
-        "lines": [
-          {
-            "condition": "2.5",
-            "main": true,
-            "odds": {
-              "H": 1.85,
-              "L": 1.85
-            }
-          },
-          {
-            "condition": "2.5/3.0",
-            "main": false,
-            "odds": {
-              "H": 2.05,
-              "L": 1.68
-            }
-          },
-          {
-            "condition": "3.5",
-            "main": false,
-            "odds": {
-              "H": 3.05,
-              "L": 1.32
-            }
-          }
-        ],
-        "status": "SELLINGSTARTED",
-        "updated_at": "2026-12-28T07:30:02.778+08:00"
-      },
+      "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082790",
       "home": {
         "id": "50001125",
@@ -2341,7 +3538,7 @@
         "name_ch": "葡萄牙超級聯賽",
         "name_en": "Portuguese Premier"
       },
-      "updated_at": "2026-12-27T19:30:00.494+08:00"
+      "updated_at": "2026-12-28T10:17:57.216+08:00"
     },
     {
       "available_markets": [
@@ -2394,31 +3591,18 @@
     },
     {
       "available_markets": [
-        "CRS",
-        "HAD",
-        "HDC",
-        "HIL"
+        "HDC"
       ],
       "away": {
         "id": "50002068",
         "name_ch": "墨爾本城",
         "name_en": "Melbourne City"
       },
-      "crs_available": true,
+      "crs_available": false,
       "front_end_id": "FB1015",
       "had": {
-        "no_vig_prob": {
-          "away": 0.55101678,
-          "draw": 0.2415416,
-          "home": 0.20744161
-        },
-        "odds": {
-          "away": 1.6,
-          "draw": 3.65,
-          "home": 4.25
-        },
-        "overround": 1.13426672,
-        "updated_at": "2026-12-28T07:30:02.778+08:00"
+        "odds": {},
+        "updated_at": null
       },
       "hdc": {
         "lines": [
@@ -2434,36 +3618,7 @@
         "status": "SELLINGSTARTED",
         "updated_at": "2026-12-28T07:30:02.778+08:00"
       },
-      "hil": {
-        "lines": [
-          {
-            "condition": "2.5",
-            "main": true,
-            "odds": {
-              "H": 1.65,
-              "L": 2.1
-            }
-          },
-          {
-            "condition": "2.5/3.0",
-            "main": false,
-            "odds": {
-              "H": 1.83,
-              "L": 1.87
-            }
-          },
-          {
-            "condition": "3.5",
-            "main": false,
-            "odds": {
-              "H": 2.62,
-              "L": 1.42
-            }
-          }
-        ],
-        "status": "SELLINGSTARTED",
-        "updated_at": "2026-12-28T07:30:02.778+08:00"
-      },
+      "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082780",
       "home": {
         "id": "50000697",
@@ -2481,7 +3636,154 @@
         "name_ch": "澳洲職業聯賽",
         "name_en": "A-League Men"
       },
-      "updated_at": "2026-12-27T23:12:41.222+08:00"
+      "updated_at": "2026-12-28T10:19:32.712+08:00"
+    },
+    {
+      "available_markets": [
+        "HDC"
+      ],
+      "away": {
+        "id": "50289793",
+        "name_ch": "艾費哈",
+        "name_en": "Al Fayha"
+      },
+      "crs_available": false,
+      "front_end_id": "FB1023",
+      "had": {
+        "odds": {},
+        "updated_at": null
+      },
+      "hdc": {
+        "lines": [
+          {
+            "condition": "-0.5/-1.0",
+            "main": true,
+            "odds": {
+              "A": 1.81,
+              "H": 1.96
+            }
+          }
+        ],
+        "status": "SELLINGSTARTED",
+        "updated_at": "2026-12-28T12:00:03.843+08:00"
+      },
+      "hil": null,
+      "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082953",
+      "home": {
+        "id": "50000088",
+        "name_ch": "伊蒂法克",
+        "name_en": "Al Ettifaq"
+      },
+      "id": "50082953",
+      "kickoff": "2026-12-31T21:10:00.000+08:00",
+      "match_date": "2026-12-31+08:00",
+      "status": "PREEVENT",
+      "tournament": {
+        "code": "SDL",
+        "front_end_id": "",
+        "id": "50072976",
+        "name_ch": "沙特職業聯賽",
+        "name_en": "Saudi Pro League"
+      },
+      "updated_at": "2026-12-28T12:00:03.843+08:00"
+    },
+    {
+      "available_markets": [
+        "HDC"
+      ],
+      "away": {
+        "id": "50357011",
+        "name_ch": "艾哈森",
+        "name_en": "Al Hazem"
+      },
+      "crs_available": false,
+      "front_end_id": "FB1022",
+      "had": {
+        "odds": {},
+        "updated_at": null
+      },
+      "hdc": {
+        "lines": [
+          {
+            "condition": "0.0/-0.5",
+            "main": true,
+            "odds": {
+              "A": 2.05,
+              "H": 1.74
+            }
+          }
+        ],
+        "status": "SELLINGSTARTED",
+        "updated_at": "2026-12-28T12:00:03.843+08:00"
+      },
+      "hil": null,
+      "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082952",
+      "home": {
+        "id": "50334374",
+        "name_ch": "艾科魯特",
+        "name_en": "Al Kholood"
+      },
+      "id": "50082952",
+      "kickoff": "2026-12-31T23:10:00.000+08:00",
+      "match_date": "2026-12-31+08:00",
+      "status": "PREEVENT",
+      "tournament": {
+        "code": "SDL",
+        "front_end_id": "",
+        "id": "50072976",
+        "name_ch": "沙特職業聯賽",
+        "name_en": "Saudi Pro League"
+      },
+      "updated_at": "2026-12-28T12:29:31.638+08:00"
+    },
+    {
+      "available_markets": [
+        "HDC"
+      ],
+      "away": {
+        "id": "50000110",
+        "name_ch": "艾塔亞文",
+        "name_en": "Al Taawoun"
+      },
+      "crs_available": false,
+      "front_end_id": "FB1024",
+      "had": {
+        "odds": {},
+        "updated_at": null
+      },
+      "hdc": {
+        "lines": [
+          {
+            "condition": "-1.0",
+            "main": true,
+            "odds": {
+              "A": 1.92,
+              "H": 1.84
+            }
+          }
+        ],
+        "status": "SELLINGSTARTED",
+        "updated_at": "2026-12-28T12:00:03.843+08:00"
+      },
+      "hil": null,
+      "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50083040",
+      "home": {
+        "id": "50000095",
+        "name_ch": "伊蒂哈德",
+        "name_en": "Al Ittihad"
+      },
+      "id": "50083040",
+      "kickoff": "2027-01-01T01:00:00.000+08:00",
+      "match_date": "2027-01-01+08:00",
+      "status": "PREEVENT",
+      "tournament": {
+        "code": "SDL",
+        "front_end_id": "",
+        "id": "50072976",
+        "name_ch": "沙特職業聯賽",
+        "name_en": "Saudi Pro League"
+      },
+      "updated_at": "2026-12-28T12:29:31.707+08:00"
     }
   ],
   "odds_types": [
