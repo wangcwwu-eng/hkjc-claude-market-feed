@@ -1,6 +1,6 @@
 {
-  "frozen_at_hkt": "2026-12-30T05:59:56.839318+08:00",
-  "frozen_at_utc": "2026-12-29T21:59:56.839318+00:00",
+  "frozen_at_hkt": "2026-12-30T10:29:56.754523+08:00",
+  "frozen_at_utc": "2026-12-30T02:29:56.754523+00:00",
   "independence_contract": {
     "contains_betting_selections": false,
     "contains_c2": false,
@@ -9,8 +9,8 @@
     "contains_model_predictions": false,
     "contains_pps": false
   },
-  "market_payload_sha256": "8cea8cad9f20f301cd925ffbb7c2c29262352a9adcfa99ec3decdd0005e8699d",
-  "match_count": 32,
+  "market_payload_sha256": "c68da93158f91ffd95c2086e741031ba63604a29c2e20a0354ca4c79ff694055",
+  "match_count": 33,
   "matches": [
     {
       "available_markets": [
@@ -33,13 +33,13 @@
             "condition": "0.0/+0.5",
             "main": true,
             "odds": {
-              "A": 1.79,
-              "H": 1.91
+              "A": 1.75,
+              "H": 1.95
             }
           }
         ],
         "status": "SELLINGSTARTED",
-        "updated_at": "2026-12-28T12:00:03.843+08:00"
+        "updated_at": "2026-12-30T07:30:02.419+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082776",
@@ -59,7 +59,98 @@
         "name_ch": "女子澳洲職業聯賽",
         "name_en": "A-League Women"
       },
-      "updated_at": "2026-12-28T10:07:04.626+08:00"
+      "updated_at": "2026-12-28T12:00:03.843+08:00"
+    },
+    {
+      "available_markets": [
+        "CRS",
+        "HAD",
+        "HDC",
+        "HIL"
+      ],
+      "away": {
+        "id": "50357027",
+        "name_ch": "黎巴嫩U20",
+        "name_en": "Lebanon U20"
+      },
+      "crs_available": true,
+      "front_end_id": "FB1056",
+      "had": {
+        "no_vig_prob": {
+          "away": 0.1766789,
+          "draw": 0.23636772,
+          "home": 0.58695339
+        },
+        "odds": {
+          "away": 4.95,
+          "draw": 3.7,
+          "home": 1.49
+        },
+        "overround": 1.14343141,
+        "updated_at": "2026-12-30T08:14:21.200+08:00"
+      },
+      "hdc": {
+        "lines": [
+          {
+            "condition": "-0.5/-1.0",
+            "main": true,
+            "odds": {
+              "A": 2.01,
+              "H": 1.73
+            }
+          }
+        ],
+        "status": "SELLINGSTARTED",
+        "updated_at": "2026-12-30T08:14:21.200+08:00"
+      },
+      "hil": {
+        "lines": [
+          {
+            "condition": "2.5",
+            "main": true,
+            "odds": {
+              "H": 1.78,
+              "L": 1.92
+            }
+          },
+          {
+            "condition": "2.5/3.0",
+            "main": false,
+            "odds": {
+              "H": 2.01,
+              "L": 1.71
+            }
+          },
+          {
+            "condition": "3.5",
+            "main": false,
+            "odds": {
+              "H": 3.05,
+              "L": 1.32
+            }
+          }
+        ],
+        "status": "SELLINGSTARTED",
+        "updated_at": "2026-12-30T08:14:21.200+08:00"
+      },
+      "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50083196",
+      "home": {
+        "id": "50271420",
+        "name_ch": "約旦U20",
+        "name_en": "Jordan U20"
+      },
+      "id": "50083196",
+      "kickoff": "2026-12-30T16:30:00.000+08:00",
+      "match_date": "2026-12-30+08:00",
+      "status": "PREEVENT",
+      "tournament": {
+        "code": "INT",
+        "front_end_id": "",
+        "id": "50071381",
+        "name_ch": "國際賽",
+        "name_en": "International Matches"
+      },
+      "updated_at": "2026-12-30T08:14:21.200+08:00"
     },
     {
       "available_markets": [
@@ -82,13 +173,13 @@
             "condition": "-0.5/-1.0",
             "main": true,
             "odds": {
-              "A": 1.75,
-              "H": 2.03
+              "A": 1.79,
+              "H": 1.98
             }
           }
         ],
         "status": "SELLINGSTARTED",
-        "updated_at": "2026-12-28T07:30:02.778+08:00"
+        "updated_at": "2026-12-30T07:30:02.419+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082781",
@@ -108,7 +199,7 @@
         "name_ch": "澳洲職業聯賽",
         "name_en": "A-League Men"
       },
-      "updated_at": "2026-12-24T12:34:08.013+08:00"
+      "updated_at": "2026-12-27T02:34:51.252+08:00"
     },
     {
       "available_markets": [
@@ -137,7 +228,7 @@
           }
         ],
         "status": "SELLINGSTARTED",
-        "updated_at": "2026-12-28T12:00:03.843+08:00"
+        "updated_at": "2026-12-30T07:30:02.419+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082723",
@@ -157,7 +248,7 @@
         "name_ch": "泰國甲組聯賽",
         "name_en": "Thai League 1"
       },
-      "updated_at": "2026-12-28T10:13:29.177+08:00"
+      "updated_at": "2026-12-28T12:00:03.843+08:00"
     },
     {
       "available_markets": [
@@ -186,7 +277,7 @@
           }
         ],
         "status": "SELLINGSTARTED",
-        "updated_at": "2026-12-28T12:00:03.843+08:00"
+        "updated_at": "2026-12-30T07:30:02.419+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082724",
@@ -206,7 +297,7 @@
         "name_ch": "泰國甲組聯賽",
         "name_en": "Thai League 1"
       },
-      "updated_at": "2026-12-28T10:10:08.392+08:00"
+      "updated_at": "2026-12-28T12:00:03.843+08:00"
     },
     {
       "available_markets": [
@@ -235,7 +326,7 @@
           }
         ],
         "status": "SELLINGSTARTED",
-        "updated_at": "2026-12-28T07:30:02.778+08:00"
+        "updated_at": "2026-12-30T07:30:02.419+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082983",
@@ -255,7 +346,7 @@
         "name_ch": "阿聯酋職業聯賽",
         "name_en": "UAE Pro League"
       },
-      "updated_at": "2026-12-28T07:30:03.772+08:00"
+      "updated_at": "2026-12-28T10:15:57.196+08:00"
     },
     {
       "available_markets": [
@@ -284,7 +375,7 @@
           }
         ],
         "status": "SELLINGSTARTED",
-        "updated_at": "2026-12-28T07:30:02.778+08:00"
+        "updated_at": "2026-12-30T07:30:02.419+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50083037",
@@ -304,7 +395,7 @@
         "name_ch": "阿聯酋職業聯賽",
         "name_en": "UAE Pro League"
       },
-      "updated_at": "2026-12-27T11:19:37.797+08:00"
+      "updated_at": "2026-12-27T22:46:01.315+08:00"
     },
     {
       "available_markets": [
@@ -333,7 +424,7 @@
           }
         ],
         "status": "SELLINGSTARTED",
-        "updated_at": "2026-12-28T07:30:02.778+08:00"
+        "updated_at": "2026-12-30T07:30:02.419+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082985",
@@ -353,7 +444,7 @@
         "name_ch": "阿聯酋職業聯賽",
         "name_en": "UAE Pro League"
       },
-      "updated_at": "2026-12-27T11:18:09.379+08:00"
+      "updated_at": "2026-12-27T22:46:01.315+08:00"
     },
     {
       "available_markets": [
@@ -382,7 +473,7 @@
           }
         ],
         "status": "SELLINGSTARTED",
-        "updated_at": "2026-12-28T19:30:01.550+08:00"
+        "updated_at": "2026-12-30T07:30:02.419+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082816",
@@ -402,7 +493,7 @@
         "name_ch": "英格蘭超級聯賽",
         "name_en": "English Premier League"
       },
-      "updated_at": "2026-12-27T11:22:30.837+08:00"
+      "updated_at": "2026-12-28T19:30:01.550+08:00"
     },
     {
       "available_markets": [
@@ -425,13 +516,13 @@
             "condition": "-1.0",
             "main": true,
             "odds": {
-              "A": 1.89,
-              "H": 1.87
+              "A": 1.91,
+              "H": 1.85
             }
           }
         ],
         "status": "SELLINGSTARTED",
-        "updated_at": "2026-12-28T19:30:01.550+08:00"
+        "updated_at": "2026-12-30T07:30:02.419+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082859",
@@ -451,7 +542,7 @@
         "name_ch": "英格蘭超級聯賽",
         "name_en": "English Premier League"
       },
-      "updated_at": "2026-12-27T11:22:30.760+08:00"
+      "updated_at": "2026-12-28T19:30:01.550+08:00"
     },
     {
       "available_markets": [
@@ -480,7 +571,7 @@
           }
         ],
         "status": "SELLINGSTARTED",
-        "updated_at": "2026-12-28T19:30:01.550+08:00"
+        "updated_at": "2026-12-30T07:30:02.419+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082860",
@@ -500,7 +591,7 @@
         "name_ch": "英格蘭超級聯賽",
         "name_en": "English Premier League"
       },
-      "updated_at": "2026-12-27T11:22:30.586+08:00"
+      "updated_at": "2026-12-28T19:30:01.550+08:00"
     },
     {
       "available_markets": [
@@ -529,7 +620,7 @@
           }
         ],
         "status": "SELLINGSTARTED",
-        "updated_at": "2026-12-28T19:30:01.550+08:00"
+        "updated_at": "2026-12-30T07:30:02.419+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082861",
@@ -549,7 +640,7 @@
         "name_ch": "英格蘭超級聯賽",
         "name_en": "English Premier League"
       },
-      "updated_at": "2026-12-27T11:22:30.629+08:00"
+      "updated_at": "2026-12-30T09:38:21.892+08:00"
     },
     {
       "available_markets": [
@@ -578,7 +669,7 @@
           }
         ],
         "status": "SELLINGSTARTED",
-        "updated_at": "2026-12-28T19:30:01.550+08:00"
+        "updated_at": "2026-12-30T07:30:02.419+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082862",
@@ -598,7 +689,7 @@
         "name_ch": "英格蘭超級聯賽",
         "name_en": "English Premier League"
       },
-      "updated_at": "2026-12-27T11:22:30.667+08:00"
+      "updated_at": "2026-12-30T09:38:12.448+08:00"
     },
     {
       "available_markets": [
@@ -625,7 +716,7 @@
           "home": 2.2
         },
         "overround": 1.13327849,
-        "updated_at": "2026-12-28T19:30:01.550+08:00"
+        "updated_at": "2026-12-30T07:30:02.419+08:00"
       },
       "hdc": null,
       "hil": {
@@ -656,7 +747,7 @@
           }
         ],
         "status": "SELLINGSTARTED",
-        "updated_at": "2026-12-28T19:30:01.550+08:00"
+        "updated_at": "2026-12-30T07:30:02.419+08:00"
       },
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082864",
       "home": {
@@ -675,7 +766,7 @@
         "name_ch": "蘇格蘭超級聯賽",
         "name_en": "Scottish Premier"
       },
-      "updated_at": "2026-12-20T01:44:33.792+08:00"
+      "updated_at": "2026-12-28T19:30:01.550+08:00"
     },
     {
       "available_markets": [
@@ -702,7 +793,7 @@
           "home": 1.57
         },
         "overround": 1.1334944,
-        "updated_at": "2026-12-28T19:30:01.550+08:00"
+        "updated_at": "2026-12-30T07:30:02.419+08:00"
       },
       "hdc": null,
       "hil": {
@@ -733,7 +824,7 @@
           }
         ],
         "status": "SELLINGSTARTED",
-        "updated_at": "2026-12-28T19:30:01.550+08:00"
+        "updated_at": "2026-12-30T07:30:02.419+08:00"
       },
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082869",
       "home": {
@@ -752,7 +843,7 @@
         "name_ch": "蘇格蘭超級聯賽",
         "name_en": "Scottish Premier"
       },
-      "updated_at": "2026-12-20T02:03:10.803+08:00"
+      "updated_at": "2026-12-28T19:30:01.550+08:00"
     },
     {
       "available_markets": [
@@ -779,7 +870,7 @@
           "home": 4.65
         },
         "overround": 1.13371568,
-        "updated_at": "2026-12-28T19:30:01.550+08:00"
+        "updated_at": "2026-12-30T07:30:02.419+08:00"
       },
       "hdc": null,
       "hil": {
@@ -810,7 +901,7 @@
           }
         ],
         "status": "SELLINGSTARTED",
-        "updated_at": "2026-12-28T19:30:01.550+08:00"
+        "updated_at": "2026-12-30T07:30:02.419+08:00"
       },
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082876",
       "home": {
@@ -829,7 +920,7 @@
         "name_ch": "蘇格蘭超級聯賽",
         "name_en": "Scottish Premier"
       },
-      "updated_at": "2026-12-20T02:10:49.821+08:00"
+      "updated_at": "2026-12-28T19:30:01.550+08:00"
     },
     {
       "available_markets": [
@@ -847,17 +938,17 @@
       "front_end_id": "FB1046",
       "had": {
         "no_vig_prob": {
-          "away": 0.6116643,
-          "draw": 0.20483642,
-          "home": 0.18349929
+          "away": 0.625448,
+          "draw": 0.19817566,
+          "home": 0.17637634
         },
         "odds": {
-          "away": 1.44,
-          "draw": 4.3,
-          "home": 4.8
+          "away": 1.41,
+          "draw": 4.45,
+          "home": 5.0
         },
-        "overround": 1.13533592,
-        "updated_at": "2026-12-28T19:30:01.550+08:00"
+        "overround": 1.13393896,
+        "updated_at": "2026-12-30T07:30:02.419+08:00"
       },
       "hdc": {
         "lines": [
@@ -865,13 +956,13 @@
             "condition": "+1.0",
             "main": true,
             "odds": {
-              "A": 1.86,
-              "H": 1.9
+              "A": 1.8,
+              "H": 1.97
             }
           }
         ],
         "status": "SELLINGSTARTED",
-        "updated_at": "2026-12-28T19:30:01.550+08:00"
+        "updated_at": "2026-12-30T07:30:02.419+08:00"
       },
       "hil": {
         "lines": [
@@ -879,29 +970,29 @@
             "condition": "3.5",
             "main": true,
             "odds": {
-              "H": 1.98,
-              "L": 1.73
+              "H": 1.94,
+              "L": 1.76
             }
           },
           {
             "condition": "3.5/4.0",
             "main": false,
             "odds": {
-              "H": 2.25,
-              "L": 1.57
+              "H": 2.19,
+              "L": 1.6
             }
           },
           {
             "condition": "4.5",
             "main": false,
             "odds": {
-              "H": 3.15,
-              "L": 1.3
+              "H": 3.05,
+              "L": 1.32
             }
           }
         ],
         "status": "SELLINGSTARTED",
-        "updated_at": "2026-12-28T19:30:01.550+08:00"
+        "updated_at": "2026-12-30T07:30:02.419+08:00"
       },
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082877",
       "home": {
@@ -920,7 +1011,7 @@
         "name_ch": "蘇格蘭超級聯賽",
         "name_en": "Scottish Premier"
       },
-      "updated_at": "2026-12-20T02:11:31.430+08:00"
+      "updated_at": "2026-12-28T19:30:01.550+08:00"
     },
     {
       "available_markets": [
@@ -947,7 +1038,7 @@
           "home": 1.06
         },
         "overround": 1.12506006,
-        "updated_at": "2026-12-28T19:30:01.550+08:00"
+        "updated_at": "2026-12-30T07:30:02.419+08:00"
       },
       "hdc": null,
       "hil": {
@@ -978,7 +1069,7 @@
           }
         ],
         "status": "SELLINGSTARTED",
-        "updated_at": "2026-12-28T19:30:01.550+08:00"
+        "updated_at": "2026-12-30T07:30:02.419+08:00"
       },
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082878",
       "home": {
@@ -997,7 +1088,7 @@
         "name_ch": "蘇格蘭超級聯賽",
         "name_en": "Scottish Premier"
       },
-      "updated_at": "2026-12-20T02:12:13.687+08:00"
+      "updated_at": "2026-12-28T19:30:01.550+08:00"
     },
     {
       "available_markets": [
@@ -1024,7 +1115,7 @@
           "home": 2.09
         },
         "overround": 1.13411922,
-        "updated_at": "2026-12-28T19:30:01.550+08:00"
+        "updated_at": "2026-12-30T07:30:02.419+08:00"
       },
       "hdc": null,
       "hil": {
@@ -1055,7 +1146,7 @@
           }
         ],
         "status": "SELLINGSTARTED",
-        "updated_at": "2026-12-28T19:30:01.550+08:00"
+        "updated_at": "2026-12-30T07:30:02.419+08:00"
       },
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082879",
       "home": {
@@ -1074,7 +1165,7 @@
         "name_ch": "蘇格蘭超級聯賽",
         "name_en": "Scottish Premier"
       },
-      "updated_at": "2026-12-20T02:16:48.226+08:00"
+      "updated_at": "2026-12-28T19:30:01.550+08:00"
     },
     {
       "available_markets": [
@@ -1103,7 +1194,7 @@
           }
         ],
         "status": "SELLINGSTARTED",
-        "updated_at": "2026-12-28T19:30:01.550+08:00"
+        "updated_at": "2026-12-30T07:30:02.419+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082725",
@@ -1123,7 +1214,7 @@
         "name_ch": "英格蘭超級聯賽",
         "name_en": "English Premier League"
       },
-      "updated_at": "2026-12-27T11:22:30.798+08:00"
+      "updated_at": "2026-12-28T19:30:01.550+08:00"
     },
     {
       "available_markets": [
@@ -1152,7 +1243,7 @@
           }
         ],
         "status": "SELLINGSTARTED",
-        "updated_at": "2026-12-28T07:30:02.778+08:00"
+        "updated_at": "2026-12-30T07:30:02.419+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082790",
@@ -1172,7 +1263,7 @@
         "name_ch": "葡萄牙超級聯賽",
         "name_en": "Portuguese Premier"
       },
-      "updated_at": "2026-12-28T10:17:57.185+08:00"
+      "updated_at": "2026-12-28T10:17:57.216+08:00"
     },
     {
       "available_markets": [
@@ -1201,7 +1292,7 @@
           }
         ],
         "status": "SELLINGSTARTED",
-        "updated_at": "2026-12-28T07:30:02.778+08:00"
+        "updated_at": "2026-12-30T07:30:02.419+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082815",
@@ -1221,7 +1312,7 @@
         "name_ch": "英格蘭超級聯賽",
         "name_en": "English Premier League"
       },
-      "updated_at": "2026-12-27T11:22:30.713+08:00"
+      "updated_at": "2026-12-27T19:30:00.494+08:00"
     },
     {
       "available_markets": [
@@ -1250,7 +1341,7 @@
           }
         ],
         "status": "SELLINGSTARTED",
-        "updated_at": "2026-12-29T12:00:10.658+08:00"
+        "updated_at": "2026-12-30T07:30:02.419+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082777",
@@ -1270,7 +1361,7 @@
         "name_ch": "女子澳洲職業聯賽",
         "name_en": "A-League Women"
       },
-      "updated_at": "2026-12-28T10:18:54.362+08:00"
+      "updated_at": "2026-12-29T12:00:10.658+08:00"
     },
     {
       "available_markets": [
@@ -1299,7 +1390,7 @@
           }
         ],
         "status": "SELLINGSTARTED",
-        "updated_at": "2026-12-28T07:30:02.778+08:00"
+        "updated_at": "2026-12-30T07:30:02.419+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082780",
@@ -1319,7 +1410,7 @@
         "name_ch": "澳洲職業聯賽",
         "name_en": "A-League Men"
       },
-      "updated_at": "2026-12-28T10:19:32.677+08:00"
+      "updated_at": "2026-12-28T10:19:32.712+08:00"
     },
     {
       "available_markets": [
@@ -1348,7 +1439,7 @@
           }
         ],
         "status": "SELLINGSTARTED",
-        "updated_at": "2026-12-29T19:30:02.067+08:00"
+        "updated_at": "2026-12-30T07:30:02.419+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50083161",
@@ -1368,7 +1459,7 @@
         "name_ch": "盃賽",
         "name_en": "Cup Competition"
       },
-      "updated_at": "2026-12-28T18:08:23.561+08:00"
+      "updated_at": "2026-12-29T19:30:02.067+08:00"
     },
     {
       "available_markets": [
@@ -1397,7 +1488,7 @@
           }
         ],
         "status": "SELLINGSTARTED",
-        "updated_at": "2026-12-29T19:30:02.067+08:00"
+        "updated_at": "2026-12-30T07:30:02.419+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50083193",
@@ -1417,7 +1508,7 @@
         "name_ch": "盃賽",
         "name_en": "Cup Competition"
       },
-      "updated_at": "2026-12-28T18:06:52.016+08:00"
+      "updated_at": "2026-12-29T19:30:02.067+08:00"
     },
     {
       "available_markets": [
@@ -1446,7 +1537,7 @@
           }
         ],
         "status": "SELLINGSTARTED",
-        "updated_at": "2026-12-28T12:00:03.843+08:00"
+        "updated_at": "2026-12-30T07:30:02.419+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082953",
@@ -1466,7 +1557,7 @@
         "name_ch": "沙特職業聯賽",
         "name_en": "Saudi Pro League"
       },
-      "updated_at": "2026-12-28T10:51:25.886+08:00"
+      "updated_at": "2026-12-28T12:00:03.843+08:00"
     },
     {
       "available_markets": [
@@ -1495,7 +1586,7 @@
           }
         ],
         "status": "SELLINGSTARTED",
-        "updated_at": "2026-12-28T12:00:03.843+08:00"
+        "updated_at": "2026-12-30T07:30:02.419+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082952",
@@ -1515,7 +1606,7 @@
         "name_ch": "沙特職業聯賽",
         "name_en": "Saudi Pro League"
       },
-      "updated_at": "2026-12-28T12:29:31.573+08:00"
+      "updated_at": "2026-12-28T12:29:31.638+08:00"
     },
     {
       "available_markets": [
@@ -1544,7 +1635,7 @@
           }
         ],
         "status": "SELLINGSTARTED",
-        "updated_at": "2026-12-28T12:00:03.843+08:00"
+        "updated_at": "2026-12-30T07:30:02.419+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50083040",
@@ -1564,7 +1655,7 @@
         "name_ch": "沙特職業聯賽",
         "name_en": "Saudi Pro League"
       },
-      "updated_at": "2026-12-28T12:29:31.615+08:00"
+      "updated_at": "2026-12-28T12:29:31.707+08:00"
     },
     {
       "available_markets": [
@@ -1593,7 +1684,7 @@
           }
         ],
         "status": "SELLINGSTARTED",
-        "updated_at": "2026-12-29T12:00:10.658+08:00"
+        "updated_at": "2026-12-30T07:30:02.419+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50083195",
@@ -1613,7 +1704,7 @@
         "name_ch": "日本天皇盃",
         "name_en": "Emperor's Cup"
       },
-      "updated_at": "2026-12-28T18:09:18.339+08:00"
+      "updated_at": "2026-12-29T12:00:10.658+08:00"
     },
     {
       "available_markets": [
@@ -1642,7 +1733,7 @@
           }
         ],
         "status": "SELLINGSTARTED",
-        "updated_at": "2026-12-29T12:00:10.658+08:00"
+        "updated_at": "2026-12-30T07:30:02.419+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082977",
@@ -1662,7 +1753,7 @@
         "name_ch": "沙特職業聯賽",
         "name_en": "Saudi Pro League"
       },
-      "updated_at": "2026-12-29T12:02:10.255+08:00"
+      "updated_at": "2026-12-29T12:02:10.286+08:00"
     },
     {
       "available_markets": [
@@ -1691,7 +1782,7 @@
           }
         ],
         "status": "SELLINGSTARTED",
-        "updated_at": "2026-12-29T12:00:10.658+08:00"
+        "updated_at": "2026-12-30T07:30:02.419+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082976",
@@ -1711,7 +1802,7 @@
         "name_ch": "沙特職業聯賽",
         "name_en": "Saudi Pro League"
       },
-      "updated_at": "2026-12-29T12:02:29.188+08:00"
+      "updated_at": "2026-12-29T12:02:29.218+08:00"
     },
     {
       "available_markets": [
@@ -1740,7 +1831,7 @@
           }
         ],
         "status": "SELLINGSTARTED",
-        "updated_at": "2026-12-29T12:00:10.658+08:00"
+        "updated_at": "2026-12-30T07:30:02.419+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082980",
@@ -1760,7 +1851,7 @@
         "name_ch": "沙特職業聯賽",
         "name_en": "Saudi Pro League"
       },
-      "updated_at": "2026-12-29T12:02:39.217+08:00"
+      "updated_at": "2026-12-29T12:02:39.249+08:00"
     }
   ],
   "odds_types": [
