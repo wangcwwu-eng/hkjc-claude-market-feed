@@ -1,6 +1,6 @@
 {
-  "frozen_at_hkt": "2026-12-31T06:48:08.298757+08:00",
-  "frozen_at_utc": "2026-12-30T22:48:08.298757+00:00",
+  "frozen_at_hkt": "2026-12-31T11:08:00.143684+08:00",
+  "frozen_at_utc": "2026-12-31T03:08:00.143684+00:00",
   "independence_contract": {
     "contains_betting_selections": false,
     "contains_c2": false,
@@ -9,8 +9,8 @@
     "contains_model_predictions": false,
     "contains_pps": false
   },
-  "market_payload_sha256": "e630a9a21d56b0027174fbf42cab148e380a9c6202f531cce8eda5c85ba838f5",
-  "match_count": 23,
+  "market_payload_sha256": "1f7d0fb6a62773db50962ceb500e48d31a82c80e2b73bddb52f24ee2c5fbd9bc",
+  "match_count": 24,
   "matches": [
     {
       "available_markets": [
@@ -33,13 +33,13 @@
             "condition": "+0.5/+1.0",
             "main": true,
             "odds": {
-              "A": 2.08,
-              "H": 1.66
+              "A": 1.9,
+              "H": 1.8
             }
           }
         ],
         "status": "SELLINGSTARTED",
-        "updated_at": "2026-12-30T07:30:02.419+08:00"
+        "updated_at": "2026-12-31T07:30:02.310+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082777",
@@ -82,13 +82,13 @@
             "condition": "+0.5/+1.0",
             "main": true,
             "odds": {
-              "A": 1.88,
-              "H": 1.88
+              "A": 1.8,
+              "H": 1.97
             }
           }
         ],
         "status": "SELLINGSTARTED",
-        "updated_at": "2026-12-30T07:30:02.419+08:00"
+        "updated_at": "2026-12-31T07:30:02.310+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082780",
@@ -137,7 +137,7 @@
           }
         ],
         "status": "SELLINGSTARTED",
-        "updated_at": "2026-12-30T19:30:00.767+08:00"
+        "updated_at": "2026-12-31T07:30:02.310+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50083042",
@@ -158,6 +158,97 @@
         "name_en": "Portuguese Cup"
       },
       "updated_at": "2026-12-30T19:30:00.767+08:00"
+    },
+    {
+      "available_markets": [
+        "CRS",
+        "HAD",
+        "HDC",
+        "HIL"
+      ],
+      "away": {
+        "id": "50001625",
+        "name_ch": "伊朗U20",
+        "name_en": "Iran U20"
+      },
+      "crs_available": true,
+      "front_end_id": "FB1069",
+      "had": {
+        "no_vig_prob": {
+          "away": 0.42793413,
+          "draw": 0.27713829,
+          "home": 0.29492758
+        },
+        "odds": {
+          "away": 2.04,
+          "draw": 3.15,
+          "home": 2.96
+        },
+        "overround": 1.14549423,
+        "updated_at": "2026-12-31T09:19:52.964+08:00"
+      },
+      "hdc": {
+        "lines": [
+          {
+            "condition": "0.0/+0.5",
+            "main": true,
+            "odds": {
+              "A": 1.85,
+              "H": 1.86
+            }
+          }
+        ],
+        "status": "SELLINGSTARTED",
+        "updated_at": "2026-12-31T09:19:52.964+08:00"
+      },
+      "hil": {
+        "lines": [
+          {
+            "condition": "2.5",
+            "main": true,
+            "odds": {
+              "H": 1.93,
+              "L": 1.77
+            }
+          },
+          {
+            "condition": "2.5/3.0",
+            "main": false,
+            "odds": {
+              "H": 2.22,
+              "L": 1.58
+            }
+          },
+          {
+            "condition": "3.5",
+            "main": false,
+            "odds": {
+              "H": 3.4,
+              "L": 1.26
+            }
+          }
+        ],
+        "status": "SELLINGSTARTED",
+        "updated_at": "2026-12-31T09:19:52.964+08:00"
+      },
+      "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50083225",
+      "home": {
+        "id": "50001642",
+        "name_ch": "伊拉克U20",
+        "name_en": "Iraq U20"
+      },
+      "id": "50083225",
+      "kickoff": "2026-12-31T20:00:00.000+08:00",
+      "match_date": "2026-12-31+08:00",
+      "status": "PREEVENT",
+      "tournament": {
+        "code": "INT",
+        "front_end_id": "",
+        "id": "50071381",
+        "name_ch": "國際賽",
+        "name_en": "International Matches"
+      },
+      "updated_at": "2026-12-31T09:19:52.964+08:00"
     },
     {
       "available_markets": [
@@ -186,7 +277,7 @@
           }
         ],
         "status": "SELLINGSTARTED",
-        "updated_at": "2026-12-30T07:30:02.419+08:00"
+        "updated_at": "2026-12-31T07:30:02.310+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50083161",
@@ -206,7 +297,7 @@
         "name_ch": "盃賽",
         "name_en": "Cup Competition"
       },
-      "updated_at": "2026-12-29T19:30:02.067+08:00"
+      "updated_at": "2026-12-31T09:24:42.759+08:00"
     },
     {
       "available_markets": [
@@ -243,7 +334,7 @@
           }
         ],
         "status": "SELLINGSTARTED",
-        "updated_at": "2026-12-30T07:30:02.419+08:00"
+        "updated_at": "2026-12-31T07:30:02.310+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50083193",
@@ -292,7 +383,7 @@
           }
         ],
         "status": "SELLINGSTARTED",
-        "updated_at": "2026-12-30T07:30:02.419+08:00"
+        "updated_at": "2026-12-31T07:30:02.310+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082953",
@@ -341,7 +432,7 @@
           }
         ],
         "status": "SELLINGSTARTED",
-        "updated_at": "2026-12-30T07:30:02.419+08:00"
+        "updated_at": "2026-12-31T07:30:02.310+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082952",
@@ -390,7 +481,7 @@
           }
         ],
         "status": "SELLINGSTARTED",
-        "updated_at": "2026-12-30T07:30:02.419+08:00"
+        "updated_at": "2026-12-31T07:30:02.310+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50083040",
@@ -439,7 +530,7 @@
           }
         ],
         "status": "SELLINGSTARTED",
-        "updated_at": "2026-12-30T12:00:06.244+08:00"
+        "updated_at": "2026-12-31T07:30:02.310+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50083031",
@@ -488,7 +579,7 @@
           }
         ],
         "status": "SELLINGSTARTED",
-        "updated_at": "2026-12-30T12:00:06.244+08:00"
+        "updated_at": "2026-12-31T07:30:02.310+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082802",
@@ -537,7 +628,7 @@
           }
         ],
         "status": "SELLINGSTARTED",
-        "updated_at": "2026-12-30T07:30:02.419+08:00"
+        "updated_at": "2026-12-31T07:30:02.310+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50083195",
@@ -586,7 +677,7 @@
           }
         ],
         "status": "SELLINGSTARTED",
-        "updated_at": "2026-12-30T14:54:32.367+08:00"
+        "updated_at": "2026-12-31T07:30:02.310+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082803",
@@ -635,7 +726,7 @@
           }
         ],
         "status": "SELLINGSTARTED",
-        "updated_at": "2026-12-30T12:00:06.244+08:00"
+        "updated_at": "2026-12-31T07:30:02.310+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082806",
@@ -684,7 +775,7 @@
           }
         ],
         "status": "SELLINGSTARTED",
-        "updated_at": "2026-12-30T07:30:02.419+08:00"
+        "updated_at": "2026-12-31T07:30:02.310+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082977",
@@ -733,7 +824,7 @@
           }
         ],
         "status": "SELLINGSTARTED",
-        "updated_at": "2026-12-30T07:30:02.419+08:00"
+        "updated_at": "2026-12-31T07:30:02.310+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082976",
@@ -756,63 +847,20 @@
       "updated_at": "2026-12-29T12:02:29.218+08:00"
     },
     {
-      "available_markets": [
-        "CRS",
-        "HAD",
-        "HIL"
-      ],
+      "available_markets": [],
       "away": {
         "id": "50645197",
         "name_ch": "彼特捷德FC",
         "name_en": "Petrojet FC"
       },
-      "crs_available": true,
+      "crs_available": false,
       "front_end_id": "FB1065",
       "had": {
-        "no_vig_prob": {
-          "away": 0.11008484,
-          "draw": 0.20721851,
-          "home": 0.68269665
-        },
-        "odds": {
-          "away": 8.0,
-          "draw": 4.25,
-          "home": 1.29
-        },
-        "overround": 1.13548792,
-        "updated_at": "2026-12-30T19:30:00.767+08:00"
+        "odds": {},
+        "updated_at": null
       },
       "hdc": null,
-      "hil": {
-        "lines": [
-          {
-            "condition": "2.5",
-            "main": true,
-            "odds": {
-              "H": 1.85,
-              "L": 1.85
-            }
-          },
-          {
-            "condition": "2.5/3.0",
-            "main": false,
-            "odds": {
-              "H": 2.05,
-              "L": 1.68
-            }
-          },
-          {
-            "condition": "3.5",
-            "main": false,
-            "odds": {
-              "H": 3.1,
-              "L": 1.31
-            }
-          }
-        ],
-        "status": "SELLINGSTARTED",
-        "updated_at": "2026-12-30T19:30:00.767+08:00"
-      },
+      "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50083194",
       "home": {
         "id": "50000084",
@@ -821,6 +869,62 @@
       },
       "id": "50083194",
       "kickoff": "2027-01-01T23:00:00.000+08:00",
+      "last_seen_markets": {
+        "HAD": {
+          "age_minutes_at_freeze": 259.9,
+          "observed_at_hkt": "2026-12-31T06:48:08.298757+08:00",
+          "payload": {
+            "no_vig_prob": {
+              "away": 0.11008484,
+              "draw": 0.20721851,
+              "home": 0.68269665
+            },
+            "odds": {
+              "away": 8.0,
+              "draw": 4.25,
+              "home": 1.29
+            },
+            "overround": 1.13548792,
+            "updated_at": "2026-12-30T19:30:00.767+08:00"
+          },
+          "status": "STALE_LAST_SEEN"
+        },
+        "HIL": {
+          "age_minutes_at_freeze": 259.9,
+          "observed_at_hkt": "2026-12-31T06:48:08.298757+08:00",
+          "payload": {
+            "lines": [
+              {
+                "condition": "2.5",
+                "main": true,
+                "odds": {
+                  "H": 1.85,
+                  "L": 1.85
+                }
+              },
+              {
+                "condition": "2.5/3.0",
+                "main": false,
+                "odds": {
+                  "H": 2.05,
+                  "L": 1.68
+                }
+              },
+              {
+                "condition": "3.5",
+                "main": false,
+                "odds": {
+                  "H": 3.1,
+                  "L": 1.31
+                }
+              }
+            ],
+            "status": "SELLINGSTARTED",
+            "updated_at": "2026-12-30T19:30:00.767+08:00"
+          },
+          "status": "STALE_LAST_SEEN"
+        }
+      },
       "match_date": "2027-01-01+08:00",
       "status": "PREEVENT",
       "tournament": {
@@ -830,7 +934,7 @@
         "name_ch": "盃賽",
         "name_en": "Cup Competition"
       },
-      "updated_at": "2026-12-30T19:30:00.767+08:00"
+      "updated_at": "2026-12-31T09:39:44.581+08:00"
     },
     {
       "available_markets": [
@@ -859,7 +963,7 @@
           }
         ],
         "status": "SELLINGSTARTED",
-        "updated_at": "2026-12-30T07:30:02.419+08:00"
+        "updated_at": "2026-12-31T07:30:02.310+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082980",
@@ -908,7 +1012,7 @@
           }
         ],
         "status": "SELLINGSTARTED",
-        "updated_at": "2026-12-30T19:30:00.767+08:00"
+        "updated_at": "2026-12-31T07:30:02.310+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50083123",
@@ -957,7 +1061,7 @@
           }
         ],
         "status": "SELLINGSTARTED",
-        "updated_at": "2026-12-30T12:00:06.244+08:00"
+        "updated_at": "2026-12-31T07:30:02.310+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082820",
@@ -977,7 +1081,7 @@
         "name_ch": "澳洲職業聯賽",
         "name_en": "A-League Men"
       },
-      "updated_at": "2026-12-30T12:03:57.279+08:00"
+      "updated_at": "2026-12-30T12:03:57.209+08:00"
     },
     {
       "available_markets": [
@@ -1006,7 +1110,7 @@
           }
         ],
         "status": "SELLINGSTARTED",
-        "updated_at": "2026-12-30T19:50:35.954+08:00"
+        "updated_at": "2026-12-31T07:30:02.310+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50083136",
@@ -1053,7 +1157,7 @@
           "home": 2.9
         },
         "overround": 1.13305443,
-        "updated_at": "2026-12-30T19:50:35.954+08:00"
+        "updated_at": "2026-12-31T07:30:02.310+08:00"
       },
       "hdc": null,
       "hil": {
@@ -1084,7 +1188,7 @@
           }
         ],
         "status": "SELLINGSTARTED",
-        "updated_at": "2026-12-30T19:50:35.954+08:00"
+        "updated_at": "2026-12-31T07:30:02.310+08:00"
       },
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50083137",
       "home": {
@@ -1132,7 +1236,7 @@
           }
         ],
         "status": "SELLINGSTARTED",
-        "updated_at": "2026-12-30T19:50:35.954+08:00"
+        "updated_at": "2026-12-31T07:30:02.310+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50083145",
@@ -1181,7 +1285,7 @@
           }
         ],
         "status": "SELLINGSTARTED",
-        "updated_at": "2026-12-30T19:30:00.767+08:00"
+        "updated_at": "2026-12-31T07:30:02.310+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50083149",
