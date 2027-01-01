@@ -1,6 +1,6 @@
 {
-  "frozen_at_hkt": "2027-01-01T11:54:41.880540+08:00",
-  "frozen_at_utc": "2027-01-01T03:54:41.880540+00:00",
+  "frozen_at_hkt": "2027-01-01T19:56:34.959044+08:00",
+  "frozen_at_utc": "2027-01-01T11:56:34.959044+00:00",
   "independence_contract": {
     "contains_betting_selections": false,
     "contains_c2": false,
@@ -9,219 +9,9 @@
     "contains_model_predictions": false,
     "contains_pps": false
   },
-  "market_payload_sha256": "bfcd0ec203202c7db47a12f513c9a9ca752202d555a1094017be77ae8d78c339",
-  "match_count": 98,
+  "market_payload_sha256": "596a437e7b8cd3cd58d2619cf7e44b8c6fe7374b522ea97b1c9c972b39b9c25d",
+  "match_count": 120,
   "matches": [
-    {
-      "available_markets": [],
-      "away": {
-        "id": "50000054",
-        "name_ch": "阿德萊德聯",
-        "name_en": "Adelaide Utd"
-      },
-      "crs_available": false,
-      "front_end_id": "FB1057",
-      "had": {
-        "odds": {},
-        "updated_at": null
-      },
-      "hdc": null,
-      "hil": null,
-      "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082802",
-      "home": {
-        "id": "50331714",
-        "name_ch": "奧克蘭FC",
-        "name_en": "Auckland FC"
-      },
-      "id": "50082802",
-      "kickoff": "2027-01-01T12:00:00.000+08:00",
-      "last_seen_markets": {
-        "HDC": {
-          "age_minutes_at_freeze": 266.6,
-          "observed_at_hkt": "2027-01-01T07:28:06.838299+08:00",
-          "payload": {
-            "lines": [
-              {
-                "condition": "0.0/-0.5",
-                "main": true,
-                "odds": {
-                  "A": 1.95,
-                  "H": 1.82
-                }
-              }
-            ],
-            "status": "SELLINGSTOPPED",
-            "updated_at": "2027-01-01T04:00:02.148+08:00"
-          },
-          "status": "STALE_LAST_SEEN"
-        }
-      },
-      "match_date": "2027-01-01+08:00",
-      "status": "PREEVENT",
-      "tournament": {
-        "code": "AD1",
-        "front_end_id": "",
-        "id": "50077785",
-        "name_ch": "澳洲職業聯賽",
-        "name_en": "A-League Men"
-      },
-      "updated_at": "2026-12-30T18:16:21.882+08:00"
-    },
-    {
-      "available_markets": [
-        "HDC"
-      ],
-      "away": {
-        "id": "50001338",
-        "name_ch": "大阪飛腳",
-        "name_en": "Gamba Osaka"
-      },
-      "crs_available": false,
-      "front_end_id": "FB1053",
-      "had": {
-        "odds": {},
-        "updated_at": null
-      },
-      "hdc": {
-        "lines": [
-          {
-            "condition": "0.0/-0.5",
-            "main": true,
-            "odds": {
-              "A": 1.9,
-              "H": 1.88
-            }
-          }
-        ],
-        "status": "SELLINGSTARTED",
-        "updated_at": "2027-01-01T08:00:02.637+08:00"
-      },
-      "hil": null,
-      "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50083195",
-      "home": {
-        "id": "50001774",
-        "name_ch": "鹿島鹿角",
-        "name_en": "Kashima Antlers"
-      },
-      "id": "50083195",
-      "kickoff": "2027-01-01T12:45:00.000+08:00",
-      "match_date": "2027-01-01+08:00",
-      "status": "PREEVENT",
-      "tournament": {
-        "code": "JEC",
-        "front_end_id": "FB3225",
-        "id": "50073507",
-        "name_ch": "日本天皇盃",
-        "name_en": "Emperor's Cup"
-      },
-      "updated_at": "2026-12-30T18:23:50.854+08:00"
-    },
-    {
-      "available_markets": [
-        "HDC"
-      ],
-      "away": {
-        "id": "50377164",
-        "name_ch": "威靈頓鳳凰女足",
-        "name_en": "Wellington Phoenix Women"
-      },
-      "crs_available": false,
-      "front_end_id": "FB1061",
-      "had": {
-        "odds": {},
-        "updated_at": null
-      },
-      "hdc": {
-        "lines": [
-          {
-            "condition": "+1.0/+1.5",
-            "main": true,
-            "odds": {
-              "A": 2.02,
-              "H": 1.7
-            }
-          },
-          {
-            "condition": "+1.0",
-            "main": false,
-            "odds": {
-              "A": 1.78,
-              "H": 1.92
-            }
-          }
-        ],
-        "status": "SELLINGSTARTED",
-        "updated_at": "2027-01-01T08:00:02.637+08:00"
-      },
-      "hil": null,
-      "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082803",
-      "home": {
-        "id": "50377161",
-        "name_ch": "紐卡素噴射機女足",
-        "name_en": "Newcastle Jets Women"
-      },
-      "id": "50082803",
-      "kickoff": "2027-01-01T14:00:00.000+08:00",
-      "match_date": "2027-01-01+08:00",
-      "status": "PREEVENT",
-      "tournament": {
-        "code": "AD1W",
-        "front_end_id": "",
-        "id": "50078340",
-        "name_ch": "女子澳洲職業聯賽",
-        "name_en": "A-League Women"
-      },
-      "updated_at": "2026-12-30T18:33:06.266+08:00"
-    },
-    {
-      "available_markets": [
-        "HDC"
-      ],
-      "away": {
-        "id": "50001986",
-        "name_ch": "FC麥克阿瑟",
-        "name_en": "Macarthur FC"
-      },
-      "crs_available": false,
-      "front_end_id": "FB1058",
-      "had": {
-        "odds": {},
-        "updated_at": null
-      },
-      "hdc": {
-        "lines": [
-          {
-            "condition": "-1.0",
-            "main": true,
-            "odds": {
-              "A": 1.86,
-              "H": 1.9
-            }
-          }
-        ],
-        "status": "SELLINGSTARTED",
-        "updated_at": "2027-01-01T08:00:02.637+08:00"
-      },
-      "hil": null,
-      "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082806",
-      "home": {
-        "id": "50003364",
-        "name_ch": "西悉尼流浪者",
-        "name_en": "Western Sydney Wanderers"
-      },
-      "id": "50082806",
-      "kickoff": "2027-01-01T16:00:00.000+08:00",
-      "match_date": "2027-01-01+08:00",
-      "status": "PREEVENT",
-      "tournament": {
-        "code": "AD1",
-        "front_end_id": "",
-        "id": "50077785",
-        "name_ch": "澳洲職業聯賽",
-        "name_en": "A-League Men"
-      },
-      "updated_at": "2026-12-30T18:30:06.937+08:00"
-    },
     {
       "available_markets": [
         "HDC"
@@ -243,8 +33,8 @@
             "condition": "0.0/+0.5",
             "main": true,
             "odds": {
-              "A": 1.83,
-              "H": 1.93
+              "A": 1.87,
+              "H": 1.91
             }
           }
         ],
@@ -292,8 +82,8 @@
             "condition": "0.0/-0.5",
             "main": true,
             "odds": {
-              "A": 1.78,
-              "H": 1.99
+              "A": 1.95,
+              "H": 1.82
             }
           }
         ],
@@ -341,8 +131,8 @@
             "condition": "0.0/-0.5",
             "main": true,
             "odds": {
-              "A": 1.87,
-              "H": 1.89
+              "A": 2.02,
+              "H": 1.76
             }
           }
         ],
@@ -390,8 +180,8 @@
             "condition": "0.0/+0.5",
             "main": true,
             "odds": {
-              "A": 1.83,
-              "H": 1.93
+              "A": 1.86,
+              "H": 1.9
             }
           }
         ],
@@ -434,16 +224,16 @@
       "front_end_id": "FB1071",
       "had": {
         "no_vig_prob": {
-          "away": 0.19203561,
-          "draw": 0.25238966,
-          "home": 0.55557473
+          "away": 0.18577347,
+          "draw": 0.24857013,
+          "home": 0.5656564
         },
         "odds": {
-          "away": 4.6,
-          "draw": 3.5,
-          "home": 1.59
+          "away": 4.75,
+          "draw": 3.55,
+          "home": 1.56
         },
-        "overround": 1.13203641,
+        "overround": 1.1332421,
         "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hdc": {
@@ -452,8 +242,8 @@
             "condition": "-0.5/-1.0",
             "main": true,
             "odds": {
-              "A": 1.88,
-              "H": 1.88
+              "A": 1.93,
+              "H": 1.85
             }
           }
         ],
@@ -530,8 +320,8 @@
             "condition": "+0.5/+1.0",
             "main": true,
             "odds": {
-              "A": 1.84,
-              "H": 1.92
+              "A": 1.77,
+              "H": 2.03
             }
           }
         ],
@@ -573,16 +363,16 @@
       "front_end_id": "FB1073",
       "had": {
         "no_vig_prob": {
-          "away": 0.3021852,
-          "draw": 0.28930518,
-          "home": 0.40850962
+          "away": 0.29978634,
+          "draw": 0.29776076,
+          "home": 0.4024529
         },
         "odds": {
-          "away": 2.92,
-          "draw": 3.05,
-          "home": 2.16
+          "away": 2.94,
+          "draw": 2.96,
+          "home": 2.19
         },
-        "overround": 1.13329757,
+        "overround": 1.1345949,
         "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hdc": null,
@@ -592,16 +382,16 @@
             "condition": "2.5",
             "main": true,
             "odds": {
-              "H": 1.95,
-              "L": 1.75
+              "H": 1.94,
+              "L": 1.76
             }
           },
           {
             "condition": "2.5/3.0",
             "main": false,
             "odds": {
-              "H": 2.2,
-              "L": 1.59
+              "H": 2.19,
+              "L": 1.6
             }
           },
           {
@@ -651,16 +441,16 @@
       "front_end_id": "FB1074",
       "had": {
         "no_vig_prob": {
-          "away": 0.26716841,
-          "draw": 0.22320399,
-          "home": 0.5096276
+          "away": 0.27095859,
+          "draw": 0.22294061,
+          "home": 0.50610081
         },
         "odds": {
-          "away": 3.3,
+          "away": 3.25,
           "draw": 3.95,
-          "home": 1.73
+          "home": 1.74
         },
-        "overround": 1.13422954,
+        "overround": 1.13556951,
         "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hdc": {
@@ -669,8 +459,8 @@
             "condition": "-0.5/-1.0",
             "main": true,
             "odds": {
-              "A": 1.73,
-              "H": 2.06
+              "A": 1.74,
+              "H": 2.07
             }
           }
         ],
@@ -683,24 +473,24 @@
             "condition": "3.5",
             "main": true,
             "odds": {
-              "H": 1.81,
-              "L": 1.89
+              "H": 1.77,
+              "L": 1.93
             }
           },
           {
             "condition": "3.5/4.0",
             "main": false,
             "odds": {
-              "H": 2.01,
-              "L": 1.71
+              "H": 1.95,
+              "L": 1.75
             }
           },
           {
             "condition": "4.5",
             "main": false,
             "odds": {
-              "H": 2.8,
-              "L": 1.37
+              "H": 2.7,
+              "L": 1.39
             }
           }
         ],
@@ -742,16 +532,16 @@
       "front_end_id": "FB1075",
       "had": {
         "no_vig_prob": {
-          "away": 0.19367676,
-          "draw": 0.24143268,
-          "home": 0.56489056
+          "away": 0.19190229,
+          "draw": 0.23858123,
+          "home": 0.56951648
         },
         "odds": {
-          "away": 4.55,
-          "draw": 3.65,
-          "home": 1.56
+          "away": 4.6,
+          "draw": 3.7,
+          "home": 1.55
         },
-        "overround": 1.13477846,
+        "overround": 1.13282286,
         "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hdc": {
@@ -760,8 +550,8 @@
             "condition": "-0.5/-1.0",
             "main": true,
             "odds": {
-              "A": 1.91,
-              "H": 1.85
+              "A": 1.96,
+              "H": 1.82
             }
           }
         ],
@@ -774,24 +564,24 @@
             "condition": "2.5",
             "main": true,
             "odds": {
-              "H": 1.71,
-              "L": 2.01
+              "H": 1.67,
+              "L": 2.07
             }
           },
           {
             "condition": "2.5/3.0",
             "main": false,
             "odds": {
-              "H": 1.9,
-              "L": 1.8
+              "H": 1.85,
+              "L": 1.85
             }
           },
           {
             "condition": "3.5",
             "main": false,
             "odds": {
-              "H": 2.8,
-              "L": 1.37
+              "H": 2.7,
+              "L": 1.39
             }
           }
         ],
@@ -832,16 +622,16 @@
       "front_end_id": "FB1078",
       "had": {
         "no_vig_prob": {
-          "away": 0.17276972,
-          "draw": 0.23187515,
-          "home": 0.59535512
+          "away": 0.1761469,
+          "draw": 0.22876221,
+          "home": 0.59509089
         },
         "odds": {
-          "away": 5.1,
-          "draw": 3.8,
+          "away": 5.0,
+          "draw": 3.85,
           "home": 1.48
         },
-        "overround": 1.134912,
+        "overround": 1.13541594,
         "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hdc": null,
@@ -851,24 +641,24 @@
             "condition": "2.5",
             "main": true,
             "odds": {
-              "H": 1.72,
-              "L": 2.0
+              "H": 1.68,
+              "L": 2.05
             }
           },
           {
             "condition": "2.5/3.0",
             "main": false,
             "odds": {
-              "H": 1.9,
-              "L": 1.8
+              "H": 1.85,
+              "L": 1.85
             }
           },
           {
             "condition": "3.5",
             "main": false,
             "odds": {
-              "H": 2.8,
-              "L": 1.37
+              "H": 2.7,
+              "L": 1.39
             }
           }
         ],
@@ -915,8 +705,8 @@
             "condition": "-1.5/-2.0",
             "main": true,
             "odds": {
-              "A": 1.75,
-              "H": 2.03
+              "A": 1.69,
+              "H": 2.13
             }
           }
         ],
@@ -964,8 +754,8 @@
             "condition": "-0.5/-1.0",
             "main": true,
             "odds": {
-              "A": 1.68,
-              "H": 2.12
+              "A": 1.66,
+              "H": 2.19
             }
           }
         ],
@@ -1013,8 +803,8 @@
             "condition": "0.0/-0.5",
             "main": true,
             "odds": {
-              "A": 1.93,
-              "H": 1.83
+              "A": 1.94,
+              "H": 1.84
             }
           }
         ],
@@ -1056,16 +846,16 @@
       "front_end_id": "FB1082",
       "had": {
         "no_vig_prob": {
-          "away": 0.38213746,
-          "draw": 0.28475404,
-          "home": 0.3331085
+          "away": 0.39414675,
+          "draw": 0.28480281,
+          "home": 0.32105044
         },
         "odds": {
-          "away": 2.31,
+          "away": 2.24,
           "draw": 3.1,
-          "home": 2.65
+          "home": 2.75
         },
-        "overround": 1.13283957,
+        "overround": 1.13264558,
         "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hdc": null,
@@ -1075,24 +865,24 @@
             "condition": "2.5",
             "main": true,
             "odds": {
-              "H": 1.8,
-              "L": 1.9
+              "H": 1.7,
+              "L": 2.02
             }
           },
           {
             "condition": "2.5/3.0",
             "main": false,
             "odds": {
-              "H": 2.02,
-              "L": 1.7
+              "H": 1.88,
+              "L": 1.82
             }
           },
           {
             "condition": "3.5",
             "main": false,
             "odds": {
-              "H": 2.92,
-              "L": 1.34
+              "H": 2.65,
+              "L": 1.41
             }
           }
         ],
@@ -1287,16 +1077,16 @@
       "front_end_id": "FB1085",
       "had": {
         "no_vig_prob": {
-          "away": 0.45272525,
-          "draw": 0.23859844,
-          "home": 0.30867631
+          "away": 0.38884654,
+          "draw": 0.24183059,
+          "home": 0.36932287
         },
         "odds": {
-          "away": 1.95,
-          "draw": 3.7,
-          "home": 2.86
+          "away": 2.27,
+          "draw": 3.65,
+          "home": 2.39
         },
-        "overround": 1.13274113,
+        "overround": 1.13291128,
         "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hdc": null,
@@ -1306,24 +1096,24 @@
             "condition": "3.5",
             "main": true,
             "odds": {
-              "H": 2.25,
-              "L": 1.57
+              "H": 2.2,
+              "L": 1.59
             }
           },
           {
             "condition": "3.0/3.5",
             "main": false,
             "odds": {
-              "H": 2.01,
-              "L": 1.71
+              "H": 1.95,
+              "L": 1.75
             }
           },
           {
             "condition": "4.5",
             "main": false,
             "odds": {
-              "H": 3.8,
-              "L": 1.21
+              "H": 3.7,
+              "L": 1.22
             }
           }
         ],
@@ -1364,16 +1154,16 @@
       "front_end_id": "FB1086",
       "had": {
         "no_vig_prob": {
-          "away": 0.42736395,
-          "draw": 0.28399024,
-          "home": 0.28864581
+          "away": 0.42617926,
+          "draw": 0.28924297,
+          "home": 0.28457776
         },
         "odds": {
-          "away": 2.06,
-          "draw": 3.1,
-          "home": 3.05
+          "away": 2.07,
+          "draw": 3.05,
+          "home": 3.1
         },
-        "overround": 1.13588639,
+        "overround": 1.13354129,
         "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hdc": null,
@@ -1383,24 +1173,24 @@
             "condition": "2.5",
             "main": true,
             "odds": {
-              "H": 1.97,
-              "L": 1.74
+              "H": 2.04,
+              "L": 1.69
             }
           },
           {
             "condition": "2.5/3.0",
             "main": false,
             "odds": {
-              "H": 2.29,
-              "L": 1.55
+              "H": 2.38,
+              "L": 1.51
             }
           },
           {
             "condition": "3.5",
             "main": false,
             "odds": {
-              "H": 3.45,
-              "L": 1.25
+              "H": 3.65,
+              "L": 1.23
             }
           }
         ],
@@ -1595,16 +1385,16 @@
       "front_end_id": "FB1089",
       "had": {
         "no_vig_prob": {
-          "away": 0.27583573,
-          "draw": 0.24182858,
-          "home": 0.48233569
+          "away": 0.27160648,
+          "draw": 0.24865382,
+          "home": 0.4797397
         },
         "odds": {
-          "away": 3.2,
-          "draw": 3.65,
-          "home": 1.83
+          "away": 3.25,
+          "draw": 3.55,
+          "home": 1.84
         },
-        "overround": 1.13292069,
+        "overround": 1.13286071,
         "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hdc": null,
@@ -1614,24 +1404,24 @@
             "condition": "2.5",
             "main": true,
             "odds": {
-              "H": 1.56,
-              "L": 2.27
+              "H": 1.64,
+              "L": 2.12
             }
           },
           {
             "condition": "2.5/3.0",
             "main": false,
             "odds": {
-              "H": 1.7,
-              "L": 2.02
+              "H": 1.82,
+              "L": 1.88
             }
           },
           {
             "condition": "3.5",
             "main": false,
             "odds": {
-              "H": 2.48,
-              "L": 1.47
+              "H": 2.68,
+              "L": 1.4
             }
           }
         ],
@@ -1672,16 +1462,16 @@
       "front_end_id": "FB1090",
       "had": {
         "no_vig_prob": {
-          "away": 0.4361322,
-          "draw": 0.28418937,
-          "home": 0.27967843
+          "away": 0.43479229,
+          "draw": 0.28938635,
+          "home": 0.27582136
         },
         "odds": {
-          "away": 2.02,
-          "draw": 3.1,
-          "home": 3.15
+          "away": 2.03,
+          "draw": 3.05,
+          "home": 3.2
         },
-        "overround": 1.13509047,
+        "overround": 1.13297969,
         "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hdc": null,
@@ -1691,24 +1481,24 @@
             "condition": "2.5",
             "main": true,
             "odds": {
-              "H": 1.95,
-              "L": 1.75
+              "H": 2.02,
+              "L": 1.7
             }
           },
           {
             "condition": "2.5/3.0",
             "main": false,
             "odds": {
-              "H": 2.27,
-              "L": 1.56
+              "H": 2.35,
+              "L": 1.52
             }
           },
           {
             "condition": "3.5",
             "main": false,
             "odds": {
-              "H": 3.4,
-              "L": 1.26
+              "H": 3.55,
+              "L": 1.24
             }
           }
         ],
@@ -1749,16 +1539,16 @@
       "front_end_id": "FB1091",
       "had": {
         "no_vig_prob": {
-          "away": 0.42866652,
-          "draw": 0.2559574,
-          "home": 0.31537608
+          "away": 0.41787228,
+          "draw": 0.25556827,
+          "home": 0.32655945
         },
         "odds": {
-          "away": 2.06,
+          "away": 2.11,
           "draw": 3.45,
-          "home": 2.8
+          "home": 2.7
         },
-        "overround": 1.13243482,
+        "overround": 1.13415909,
         "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hdc": null,
@@ -1832,8 +1622,8 @@
             "condition": "-1.0/-1.5",
             "main": true,
             "odds": {
-              "A": 1.86,
-              "H": 1.9
+              "A": 1.95,
+              "H": 1.82
             }
           }
         ],
@@ -1930,8 +1720,8 @@
             "condition": "+0.5/+1.0",
             "main": true,
             "odds": {
-              "A": 2.11,
-              "H": 1.69
+              "A": 1.95,
+              "H": 1.82
             }
           }
         ],
@@ -1979,8 +1769,8 @@
             "condition": "0.0/+0.5",
             "main": true,
             "odds": {
-              "A": 2.02,
-              "H": 1.76
+              "A": 1.95,
+              "H": 1.83
             }
           }
         ],
@@ -2028,8 +1818,8 @@
             "condition": "-0.5/-1.0",
             "main": true,
             "odds": {
-              "A": 1.77,
-              "H": 2.0
+              "A": 1.8,
+              "H": 2.01
             }
           }
         ],
@@ -2175,8 +1965,8 @@
             "condition": "0.0/-0.5",
             "main": true,
             "odds": {
-              "A": 1.75,
-              "H": 1.95
+              "A": 1.65,
+              "H": 2.1
             }
           }
         ],
@@ -2273,8 +2063,8 @@
             "condition": "-0.5/-1.0",
             "main": true,
             "odds": {
-              "A": 1.85,
-              "H": 1.91
+              "A": 1.89,
+              "H": 1.87
             }
           }
         ],
@@ -2622,6 +2412,55 @@
         "name_en": "Spanish Division 1"
       },
       "updated_at": "2026-12-30T18:33:36.881+08:00"
+    },
+    {
+      "available_markets": [
+        "HDC"
+      ],
+      "away": {
+        "id": "50002611",
+        "name_ch": "皇家蘇斯達B隊",
+        "name_en": "Real Sociedad B"
+      },
+      "crs_available": false,
+      "front_end_id": "FB1159",
+      "had": {
+        "odds": {},
+        "updated_at": null
+      },
+      "hdc": {
+        "lines": [
+          {
+            "condition": "-0.5/-1.0",
+            "main": true,
+            "odds": {
+              "A": 1.88,
+              "H": 1.88
+            }
+          }
+        ],
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T19:30:01.239+08:00"
+      },
+      "hil": null,
+      "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082825",
+      "home": {
+        "id": "50001060",
+        "name_ch": "伊巴",
+        "name_en": "Eibar"
+      },
+      "id": "50082825",
+      "kickoff": "2027-01-02T21:00:00.000+08:00",
+      "match_date": "2027-01-02+08:00",
+      "status": "PREEVENT",
+      "tournament": {
+        "code": "SF2",
+        "front_end_id": "",
+        "id": "50073227",
+        "name_ch": "西班牙乙組聯賽",
+        "name_en": "Spanish Division 2"
+      },
+      "updated_at": "2026-12-31T09:49:06.584+08:00"
     },
     {
       "available_markets": [
@@ -3024,6 +2863,391 @@
     },
     {
       "available_markets": [
+        "CRS",
+        "HAD",
+        "HIL"
+      ],
+      "away": {
+        "id": "50000578",
+        "name_ch": "布里斯托流浪",
+        "name_en": "Bristol Rovers"
+      },
+      "crs_available": true,
+      "front_end_id": "FB1172",
+      "had": {
+        "no_vig_prob": {
+          "away": 0.33045068,
+          "draw": 0.2941011,
+          "home": 0.37544822
+        },
+        "odds": {
+          "away": 2.67,
+          "draw": 3.0,
+          "home": 2.35
+        },
+        "overround": 1.13339708,
+        "updated_at": "2027-01-01T19:30:01.239+08:00"
+      },
+      "hdc": null,
+      "hil": {
+        "lines": [
+          {
+            "condition": "2.5",
+            "main": true,
+            "odds": {
+              "H": 2.05,
+              "L": 1.68
+            }
+          },
+          {
+            "condition": "2.0/2.5",
+            "main": false,
+            "odds": {
+              "H": 1.8,
+              "L": 1.9
+            }
+          },
+          {
+            "condition": "3.5",
+            "main": false,
+            "odds": {
+              "H": 3.65,
+              "L": 1.23
+            }
+          }
+        ],
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T19:30:01.239+08:00"
+      },
+      "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50083138",
+      "home": {
+        "id": "50002290",
+        "name_ch": "諾咸頓",
+        "name_en": "Northampton"
+      },
+      "id": "50083138",
+      "kickoff": "2027-01-02T23:00:00.000+08:00",
+      "match_date": "2027-01-02+08:00",
+      "status": "PREEVENT",
+      "tournament": {
+        "code": "ED3",
+        "front_end_id": "",
+        "id": "50073226",
+        "name_ch": "英格蘭乙組聯賽",
+        "name_en": "English League 2"
+      },
+      "updated_at": "2026-12-27T00:25:12.618+08:00"
+    },
+    {
+      "available_markets": [
+        "CRS",
+        "HAD",
+        "HIL"
+      ],
+      "away": {
+        "id": "50001142",
+        "name_ch": "埃克塞特",
+        "name_en": "Exeter City"
+      },
+      "crs_available": true,
+      "front_end_id": "FB1173",
+      "had": {
+        "no_vig_prob": {
+          "away": 0.3004204,
+          "draw": 0.28491483,
+          "home": 0.41466477
+        },
+        "odds": {
+          "away": 2.94,
+          "draw": 3.1,
+          "home": 2.13
+        },
+        "overround": 1.13220027,
+        "updated_at": "2027-01-01T19:30:01.239+08:00"
+      },
+      "hdc": null,
+      "hil": {
+        "lines": [
+          {
+            "condition": "2.5",
+            "main": true,
+            "odds": {
+              "H": 1.94,
+              "L": 1.76
+            }
+          },
+          {
+            "condition": "2.5/3.0",
+            "main": false,
+            "odds": {
+              "H": 2.22,
+              "L": 1.58
+            }
+          },
+          {
+            "condition": "3.5",
+            "main": false,
+            "odds": {
+              "H": 3.4,
+              "L": 1.26
+            }
+          }
+        ],
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T19:30:01.239+08:00"
+      },
+      "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50083139",
+      "home": {
+        "id": "50001419",
+        "name_ch": "基寧咸",
+        "name_en": "Gillingham"
+      },
+      "id": "50083139",
+      "kickoff": "2027-01-02T23:00:00.000+08:00",
+      "match_date": "2027-01-02+08:00",
+      "status": "PREEVENT",
+      "tournament": {
+        "code": "ED3",
+        "front_end_id": "",
+        "id": "50073226",
+        "name_ch": "英格蘭乙組聯賽",
+        "name_en": "English League 2"
+      },
+      "updated_at": "2026-12-27T00:30:12.194+08:00"
+    },
+    {
+      "available_markets": [
+        "CRS",
+        "HAD",
+        "HIL"
+      ],
+      "away": {
+        "id": "50001543",
+        "name_ch": "喜伯年",
+        "name_en": "Hibernian"
+      },
+      "crs_available": true,
+      "front_end_id": "FB1155",
+      "had": {
+        "no_vig_prob": {
+          "away": 0.39732462,
+          "draw": 0.26729111,
+          "home": 0.33538428
+        },
+        "odds": {
+          "away": 2.22,
+          "draw": 3.3,
+          "home": 2.63
+        },
+        "overround": 1.13370889,
+        "updated_at": "2027-01-01T14:28:45.936+08:00"
+      },
+      "hdc": null,
+      "hil": {
+        "lines": [
+          {
+            "condition": "2.5",
+            "main": true,
+            "odds": {
+              "H": 1.7,
+              "L": 2.02
+            }
+          },
+          {
+            "condition": "2.5/3.0",
+            "main": false,
+            "odds": {
+              "H": 1.89,
+              "L": 1.81
+            }
+          },
+          {
+            "condition": "3.5",
+            "main": false,
+            "odds": {
+              "H": 2.8,
+              "L": 1.37
+            }
+          }
+        ],
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T14:28:45.936+08:00"
+      },
+      "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50083140",
+      "home": {
+        "id": "50001221",
+        "name_ch": "福爾柯克",
+        "name_en": "Falkirk"
+      },
+      "id": "50083140",
+      "kickoff": "2027-01-02T23:00:00.000+08:00",
+      "match_date": "2027-01-02+08:00",
+      "status": "PREEVENT",
+      "tournament": {
+        "code": "SPL",
+        "front_end_id": "",
+        "id": "50072147",
+        "name_ch": "蘇格蘭超級聯賽",
+        "name_en": "Scottish Premier"
+      },
+      "updated_at": "2026-12-27T00:48:49.988+08:00"
+    },
+    {
+      "available_markets": [
+        "CRS",
+        "HAD",
+        "HIL"
+      ],
+      "away": {
+        "id": "50002964",
+        "name_ch": "聖莊士東",
+        "name_en": "St. Johnstone"
+      },
+      "crs_available": true,
+      "front_end_id": "FB1156",
+      "had": {
+        "no_vig_prob": {
+          "away": 0.28492441,
+          "draw": 0.25978402,
+          "home": 0.45529158
+        },
+        "odds": {
+          "away": 3.1,
+          "draw": 3.4,
+          "home": 1.94
+        },
+        "overround": 1.13216221,
+        "updated_at": "2027-01-01T14:28:45.936+08:00"
+      },
+      "hdc": null,
+      "hil": {
+        "lines": [
+          {
+            "condition": "2.5",
+            "main": true,
+            "odds": {
+              "H": 1.68,
+              "L": 2.05
+            }
+          },
+          {
+            "condition": "2.5/3.0",
+            "main": false,
+            "odds": {
+              "H": 1.87,
+              "L": 1.83
+            }
+          },
+          {
+            "condition": "3.5",
+            "main": false,
+            "odds": {
+              "H": 2.75,
+              "L": 1.38
+            }
+          }
+        ],
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T14:28:45.936+08:00"
+      },
+      "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50083141",
+      "home": {
+        "id": "50002179",
+        "name_ch": "馬瑟韋爾",
+        "name_en": "Motherwell"
+      },
+      "id": "50083141",
+      "kickoff": "2027-01-02T23:00:00.000+08:00",
+      "match_date": "2027-01-02+08:00",
+      "status": "PREEVENT",
+      "tournament": {
+        "code": "SPL",
+        "front_end_id": "",
+        "id": "50072147",
+        "name_ch": "蘇格蘭超級聯賽",
+        "name_en": "Scottish Premier"
+      },
+      "updated_at": "2026-12-27T00:50:12.186+08:00"
+    },
+    {
+      "available_markets": [
+        "CRS",
+        "HAD",
+        "HIL"
+      ],
+      "away": {
+        "id": "50001793",
+        "name_ch": "基爾馬諾克",
+        "name_en": "Kilmarnock"
+      },
+      "crs_available": true,
+      "front_end_id": "FB1157",
+      "had": {
+        "no_vig_prob": {
+          "away": 0.09771101,
+          "draw": 0.15703555,
+          "home": 0.74525345
+        },
+        "odds": {
+          "away": 9.0,
+          "draw": 5.6,
+          "home": 1.18
+        },
+        "overround": 1.13714017,
+        "updated_at": "2027-01-01T14:28:45.936+08:00"
+      },
+      "hdc": null,
+      "hil": {
+        "lines": [
+          {
+            "condition": "3.5",
+            "main": true,
+            "odds": {
+              "H": 2.07,
+              "L": 1.67
+            }
+          },
+          {
+            "condition": "3.0/3.5",
+            "main": false,
+            "odds": {
+              "H": 1.85,
+              "L": 1.85
+            }
+          },
+          {
+            "condition": "4.5",
+            "main": false,
+            "odds": {
+              "H": 3.4,
+              "L": 1.26
+            }
+          }
+        ],
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T14:28:45.936+08:00"
+      },
+      "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50083142",
+      "home": {
+        "id": "50001529",
+        "name_ch": "赫斯",
+        "name_en": "Hearts"
+      },
+      "id": "50083142",
+      "kickoff": "2027-01-02T23:00:00.000+08:00",
+      "match_date": "2027-01-02+08:00",
+      "status": "PREEVENT",
+      "tournament": {
+        "code": "SPL",
+        "front_end_id": "",
+        "id": "50072147",
+        "name_ch": "蘇格蘭超級聯賽",
+        "name_en": "Scottish Premier"
+      },
+      "updated_at": "2026-12-27T00:51:01.408+08:00"
+    },
+    {
+      "available_markets": [
         "HDC"
       ],
       "away": {
@@ -3171,6 +3395,237 @@
     },
     {
       "available_markets": [
+        "CRS",
+        "HAD",
+        "HIL"
+      ],
+      "away": {
+        "id": "50000604",
+        "name_ch": "伯頓",
+        "name_en": "Burton Albion"
+      },
+      "crs_available": true,
+      "front_end_id": "FB1174",
+      "had": {
+        "no_vig_prob": {
+          "away": 0.0904346,
+          "draw": 0.14944701,
+          "home": 0.76011839
+        },
+        "odds": {
+          "away": 9.75,
+          "draw": 5.9,
+          "home": 1.16
+        },
+        "overround": 1.13412459,
+        "updated_at": "2027-01-01T19:30:01.239+08:00"
+      },
+      "hdc": null,
+      "hil": {
+        "lines": [
+          {
+            "condition": "3.5",
+            "main": true,
+            "odds": {
+              "H": 2.0,
+              "L": 1.72
+            }
+          },
+          {
+            "condition": "3.5/4.0",
+            "main": false,
+            "odds": {
+              "H": 2.29,
+              "L": 1.55
+            }
+          },
+          {
+            "condition": "4.5",
+            "main": false,
+            "odds": {
+              "H": 3.25,
+              "L": 1.28
+            }
+          }
+        ],
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T19:30:01.239+08:00"
+      },
+      "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50083153",
+      "home": {
+        "id": "50002985",
+        "name_ch": "史托港",
+        "name_en": "Stockport"
+      },
+      "id": "50083153",
+      "kickoff": "2027-01-02T23:00:00.000+08:00",
+      "match_date": "2027-01-02+08:00",
+      "status": "PREEVENT",
+      "tournament": {
+        "code": "ED2",
+        "front_end_id": "",
+        "id": "50073225",
+        "name_ch": "英格蘭甲組聯賽",
+        "name_en": "English League 1"
+      },
+      "updated_at": "2026-12-27T02:02:25.307+08:00"
+    },
+    {
+      "available_markets": [
+        "CRS",
+        "HAD",
+        "HIL"
+      ],
+      "away": {
+        "id": "50001970",
+        "name_ch": "盧頓",
+        "name_en": "Luton"
+      },
+      "crs_available": true,
+      "front_end_id": "FB1175",
+      "had": {
+        "no_vig_prob": {
+          "away": 0.48959608,
+          "draw": 0.23500612,
+          "home": 0.2753978
+        },
+        "odds": {
+          "away": 1.8,
+          "draw": 3.75,
+          "home": 3.2
+        },
+        "overround": 1.13472222,
+        "updated_at": "2027-01-01T19:30:01.239+08:00"
+      },
+      "hdc": null,
+      "hil": {
+        "lines": [
+          {
+            "condition": "3.5",
+            "main": true,
+            "odds": {
+              "H": 2.22,
+              "L": 1.58
+            }
+          },
+          {
+            "condition": "3.0/3.5",
+            "main": false,
+            "odds": {
+              "H": 1.98,
+              "L": 1.73
+            }
+          },
+          {
+            "condition": "4.5",
+            "main": false,
+            "odds": {
+              "H": 3.7,
+              "L": 1.22
+            }
+          }
+        ],
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T19:30:01.239+08:00"
+      },
+      "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50083154",
+      "home": {
+        "id": "50002466",
+        "name_ch": "普利茅夫",
+        "name_en": "Plymouth"
+      },
+      "id": "50083154",
+      "kickoff": "2027-01-02T23:00:00.000+08:00",
+      "match_date": "2027-01-02+08:00",
+      "status": "PREEVENT",
+      "tournament": {
+        "code": "ED2",
+        "front_end_id": "",
+        "id": "50073225",
+        "name_ch": "英格蘭甲組聯賽",
+        "name_en": "English League 1"
+      },
+      "updated_at": "2026-12-27T02:05:26.863+08:00"
+    },
+    {
+      "available_markets": [
+        "CRS",
+        "HAD",
+        "HIL"
+      ],
+      "away": {
+        "id": "50002045",
+        "name_ch": "曼斯菲",
+        "name_en": "Mansfield"
+      },
+      "crs_available": true,
+      "front_end_id": "FB1176",
+      "had": {
+        "no_vig_prob": {
+          "away": 0.294039,
+          "draw": 0.27142061,
+          "home": 0.43454039
+        },
+        "odds": {
+          "away": 3.0,
+          "draw": 3.25,
+          "home": 2.03
+        },
+        "overround": 1.13363648,
+        "updated_at": "2027-01-01T19:30:01.239+08:00"
+      },
+      "hdc": null,
+      "hil": {
+        "lines": [
+          {
+            "condition": "2.5",
+            "main": true,
+            "odds": {
+              "H": 1.8,
+              "L": 1.9
+            }
+          },
+          {
+            "condition": "2.5/3.0",
+            "main": false,
+            "odds": {
+              "H": 2.02,
+              "L": 1.7
+            }
+          },
+          {
+            "condition": "3.5",
+            "main": false,
+            "odds": {
+              "H": 3.05,
+              "L": 1.32
+            }
+          }
+        ],
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T19:30:01.239+08:00"
+      },
+      "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50083155",
+      "home": {
+        "id": "50000654",
+        "name_ch": "劍橋聯",
+        "name_en": "Cambridge Utd"
+      },
+      "id": "50083155",
+      "kickoff": "2027-01-02T23:00:00.000+08:00",
+      "match_date": "2027-01-02+08:00",
+      "status": "PREEVENT",
+      "tournament": {
+        "code": "ED2",
+        "front_end_id": "",
+        "id": "50073225",
+        "name_ch": "英格蘭甲組聯賽",
+        "name_en": "English League 1"
+      },
+      "updated_at": "2026-12-27T02:05:59.360+08:00"
+    },
+    {
+      "available_markets": [
         "HDC"
       ],
       "away": {
@@ -3217,6 +3672,83 @@
         "name_en": "Spanish Division 1"
       },
       "updated_at": "2026-12-30T18:33:37.011+08:00"
+    },
+    {
+      "available_markets": [
+        "CRS",
+        "HAD",
+        "HIL"
+      ],
+      "away": {
+        "id": "50002691",
+        "name_ch": "沙巴度爾",
+        "name_en": "Sabadell"
+      },
+      "crs_available": true,
+      "front_end_id": "FB1160",
+      "had": {
+        "no_vig_prob": {
+          "away": 0.21031208,
+          "draw": 0.28493894,
+          "home": 0.50474898
+        },
+        "odds": {
+          "away": 4.2,
+          "draw": 3.1,
+          "home": 1.75
+        },
+        "overround": 1.13210445,
+        "updated_at": "2027-01-01T19:30:01.239+08:00"
+      },
+      "hdc": null,
+      "hil": {
+        "lines": [
+          {
+            "condition": "2.5",
+            "main": true,
+            "odds": {
+              "H": 2.22,
+              "L": 1.58
+            }
+          },
+          {
+            "condition": "2.0/2.5",
+            "main": false,
+            "odds": {
+              "H": 1.94,
+              "L": 1.76
+            }
+          },
+          {
+            "condition": "3.5",
+            "main": false,
+            "odds": {
+              "H": 4.05,
+              "L": 1.18
+            }
+          }
+        ],
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T19:30:01.239+08:00"
+      },
+      "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082831",
+      "home": {
+        "id": "50001424",
+        "name_ch": "基羅納",
+        "name_en": "Girona"
+      },
+      "id": "50082831",
+      "kickoff": "2027-01-02T23:15:00.000+08:00",
+      "match_date": "2027-01-02+08:00",
+      "status": "PREEVENT",
+      "tournament": {
+        "code": "SF2",
+        "front_end_id": "",
+        "id": "50073227",
+        "name_ch": "西班牙乙組聯賽",
+        "name_en": "Spanish Division 2"
+      },
+      "updated_at": "2026-12-19T23:19:36.154+08:00"
     },
     {
       "available_markets": [
@@ -3512,8 +4044,8 @@
             "condition": "-1.0",
             "main": true,
             "odds": {
-              "A": 1.85,
-              "H": 1.91
+              "A": 1.79,
+              "H": 1.98
             }
           }
         ],
@@ -3588,6 +4120,83 @@
         "name_en": "English Premier League"
       },
       "updated_at": "2026-12-30T11:59:49.817+08:00"
+    },
+    {
+      "available_markets": [
+        "CRS",
+        "HAD",
+        "HIL"
+      ],
+      "away": {
+        "id": "50000597",
+        "name_ch": "貝高斯",
+        "name_en": "Burgos"
+      },
+      "crs_available": true,
+      "front_end_id": "FB1161",
+      "had": {
+        "no_vig_prob": {
+          "away": 0.18969539,
+          "draw": 0.25202387,
+          "home": 0.55828074
+        },
+        "odds": {
+          "away": 4.65,
+          "draw": 3.5,
+          "home": 1.58
+        },
+        "overround": 1.13367944,
+        "updated_at": "2027-01-01T19:30:01.239+08:00"
+      },
+      "hdc": null,
+      "hil": {
+        "lines": [
+          {
+            "condition": "2.5",
+            "main": true,
+            "odds": {
+              "H": 1.87,
+              "L": 1.83
+            }
+          },
+          {
+            "condition": "2.5/3.0",
+            "main": false,
+            "odds": {
+              "H": 2.13,
+              "L": 1.63
+            }
+          },
+          {
+            "condition": "3.5",
+            "main": false,
+            "odds": {
+              "H": 3.25,
+              "L": 1.28
+            }
+          }
+        ],
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T19:30:01.239+08:00"
+      },
+      "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082863",
+      "home": {
+        "id": "50003261",
+        "name_ch": "華拉度列",
+        "name_en": "Valladolid"
+      },
+      "id": "50082863",
+      "kickoff": "2027-01-03T01:30:00.000+08:00",
+      "match_date": "2027-01-03+08:00",
+      "status": "PREEVENT",
+      "tournament": {
+        "code": "SF2",
+        "front_end_id": "",
+        "id": "50073227",
+        "name_ch": "西班牙乙組聯賽",
+        "name_en": "Spanish Division 2"
+      },
+      "updated_at": "2026-12-20T01:34:43.972+08:00"
     },
     {
       "available_markets": [
@@ -4604,8 +5213,8 @@
             "condition": "0.0/+0.5",
             "main": true,
             "odds": {
-              "A": 1.92,
-              "H": 1.84
+              "A": 1.88,
+              "H": 1.88
             }
           }
         ],
@@ -4680,6 +5289,83 @@
         "name_en": "Spanish Division 1"
       },
       "updated_at": "2026-12-30T18:33:36.929+08:00"
+    },
+    {
+      "available_markets": [
+        "CRS",
+        "HAD",
+        "HIL"
+      ],
+      "away": {
+        "id": "50001144",
+        "name_ch": "FC安道爾",
+        "name_en": "FC Andorra"
+      },
+      "crs_available": true,
+      "front_end_id": "FB1162",
+      "had": {
+        "no_vig_prob": {
+          "away": 0.27996963,
+          "draw": 0.24842376,
+          "home": 0.4716066
+        },
+        "odds": {
+          "away": 3.15,
+          "draw": 3.55,
+          "home": 1.87
+        },
+        "overround": 1.13390982,
+        "updated_at": "2027-01-01T19:30:01.239+08:00"
+      },
+      "hdc": null,
+      "hil": {
+        "lines": [
+          {
+            "condition": "2.5",
+            "main": true,
+            "odds": {
+              "H": 1.57,
+              "L": 2.25
+            }
+          },
+          {
+            "condition": "2.5/3.0",
+            "main": false,
+            "odds": {
+              "H": 1.72,
+              "L": 2.0
+            }
+          },
+          {
+            "condition": "3.5",
+            "main": false,
+            "odds": {
+              "H": 2.48,
+              "L": 1.47
+            }
+          }
+        ],
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T19:30:01.239+08:00"
+      },
+      "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082897",
+      "home": {
+        "id": "50000837",
+        "name_ch": "科爾多瓦",
+        "name_en": "Cordoba"
+      },
+      "id": "50082897",
+      "kickoff": "2027-01-03T21:00:00.000+08:00",
+      "match_date": "2027-01-03+08:00",
+      "status": "PREEVENT",
+      "tournament": {
+        "code": "SF2",
+        "front_end_id": "",
+        "id": "50073227",
+        "name_ch": "西班牙乙組聯賽",
+        "name_en": "Spanish Division 2"
+      },
+      "updated_at": "2026-12-20T21:00:47.248+08:00"
     },
     {
       "available_markets": [
@@ -4879,6 +5565,97 @@
     },
     {
       "available_markets": [
+        "CRS",
+        "HAD",
+        "HDC",
+        "HIL"
+      ],
+      "away": {
+        "id": "50000044",
+        "name_ch": "鴨巴甸",
+        "name_en": "Aberdeen"
+      },
+      "crs_available": true,
+      "front_end_id": "FB1158",
+      "had": {
+        "no_vig_prob": {
+          "away": 0.34883721,
+          "draw": 0.26744186,
+          "home": 0.38372093
+        },
+        "odds": {
+          "away": 2.53,
+          "draw": 3.3,
+          "home": 2.3
+        },
+        "overround": 1.13306983,
+        "updated_at": "2027-01-01T14:28:45.936+08:00"
+      },
+      "hdc": {
+        "lines": [
+          {
+            "condition": "0.0",
+            "main": true,
+            "odds": {
+              "A": 1.97,
+              "H": 1.8
+            }
+          }
+        ],
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T14:28:45.936+08:00"
+      },
+      "hil": {
+        "lines": [
+          {
+            "condition": "2.5",
+            "main": true,
+            "odds": {
+              "H": 1.67,
+              "L": 2.07
+            }
+          },
+          {
+            "condition": "2.5/3.0",
+            "main": false,
+            "odds": {
+              "H": 1.85,
+              "L": 1.85
+            }
+          },
+          {
+            "condition": "3.5",
+            "main": false,
+            "odds": {
+              "H": 2.7,
+              "L": 1.39
+            }
+          }
+        ],
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T14:28:45.936+08:00"
+      },
+      "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50083150",
+      "home": {
+        "id": "50002966",
+        "name_ch": "聖美倫",
+        "name_en": "St. Mirren"
+      },
+      "id": "50083150",
+      "kickoff": "2027-01-03T22:30:00.000+08:00",
+      "match_date": "2027-01-03+08:00",
+      "status": "PREEVENT",
+      "tournament": {
+        "code": "SPL",
+        "front_end_id": "",
+        "id": "50072147",
+        "name_ch": "蘇格蘭超級聯賽",
+        "name_en": "Scottish Premier"
+      },
+      "updated_at": "2026-12-27T01:46:03.361+08:00"
+    },
+    {
+      "available_markets": [
         "HDC"
       ],
       "away": {
@@ -4925,6 +5702,160 @@
         "name_en": "Spanish Division 1"
       },
       "updated_at": "2026-12-30T18:33:36.752+08:00"
+    },
+    {
+      "available_markets": [
+        "CRS",
+        "HAD",
+        "HIL"
+      ],
+      "away": {
+        "id": "50000121",
+        "name_ch": "阿爾巴塞特",
+        "name_en": "Albacete"
+      },
+      "crs_available": true,
+      "front_end_id": "FB1163",
+      "had": {
+        "no_vig_prob": {
+          "away": 0.37387419,
+          "draw": 0.28010892,
+          "home": 0.3460169
+        },
+        "odds": {
+          "away": 2.36,
+          "draw": 3.15,
+          "home": 2.55
+        },
+        "overround": 1.13334599,
+        "updated_at": "2027-01-01T19:30:01.239+08:00"
+      },
+      "hdc": null,
+      "hil": {
+        "lines": [
+          {
+            "condition": "2.5",
+            "main": true,
+            "odds": {
+              "H": 1.85,
+              "L": 1.85
+            }
+          },
+          {
+            "condition": "2.5/3.0",
+            "main": false,
+            "odds": {
+              "H": 2.1,
+              "L": 1.65
+            }
+          },
+          {
+            "condition": "3.5",
+            "main": false,
+            "odds": {
+              "H": 3.15,
+              "L": 1.3
+            }
+          }
+        ],
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T19:30:01.239+08:00"
+      },
+      "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082905",
+      "home": {
+        "id": "50000644",
+        "name_ch": "卡迪斯",
+        "name_en": "Cadiz"
+      },
+      "id": "50082905",
+      "kickoff": "2027-01-03T23:15:00.000+08:00",
+      "match_date": "2027-01-03+08:00",
+      "status": "PREEVENT",
+      "tournament": {
+        "code": "SF2",
+        "front_end_id": "",
+        "id": "50073227",
+        "name_ch": "西班牙乙組聯賽",
+        "name_en": "Spanish Division 2"
+      },
+      "updated_at": "2026-12-20T23:15:54.859+08:00"
+    },
+    {
+      "available_markets": [
+        "CRS",
+        "HAD",
+        "HIL"
+      ],
+      "away": {
+        "id": "50000048",
+        "name_ch": "科英布拉大學",
+        "name_en": "Academica Coimbra"
+      },
+      "crs_available": true,
+      "front_end_id": "FB1164",
+      "had": {
+        "no_vig_prob": {
+          "away": 0.29397444,
+          "draw": 0.27997565,
+          "home": 0.42604991
+        },
+        "odds": {
+          "away": 3.0,
+          "draw": 3.15,
+          "home": 2.07
+        },
+        "overround": 1.13388544,
+        "updated_at": "2027-01-01T19:30:01.239+08:00"
+      },
+      "hdc": null,
+      "hil": {
+        "lines": [
+          {
+            "condition": "2.5",
+            "main": true,
+            "odds": {
+              "H": 1.85,
+              "L": 1.85
+            }
+          },
+          {
+            "condition": "2.5/3.0",
+            "main": false,
+            "odds": {
+              "H": 2.1,
+              "L": 1.65
+            }
+          },
+          {
+            "condition": "3.5",
+            "main": false,
+            "odds": {
+              "H": 3.15,
+              "L": 1.3
+            }
+          }
+        ],
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T19:30:01.239+08:00"
+      },
+      "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082907",
+      "home": {
+        "id": "50001223",
+        "name_ch": "法倫斯",
+        "name_en": "Farense"
+      },
+      "id": "50082907",
+      "kickoff": "2027-01-03T23:30:00.000+08:00",
+      "match_date": "2027-01-03+08:00",
+      "status": "PREEVENT",
+      "tournament": {
+        "code": "PFC",
+        "front_end_id": "FB9200",
+        "id": "50078330",
+        "name_ch": "葡萄牙盃",
+        "name_en": "Portuguese Cup"
+      },
+      "updated_at": "2026-12-28T11:02:19.590+08:00"
     },
     {
       "available_markets": [
@@ -5271,6 +6202,209 @@
     },
     {
       "available_markets": [
+        "CRS",
+        "HAD",
+        "HIL"
+      ],
+      "away": {
+        "id": "50003058",
+        "name_ch": "特內里費",
+        "name_en": "Tenerife"
+      },
+      "crs_available": true,
+      "front_end_id": "FB1165",
+      "had": {
+        "no_vig_prob": {
+          "away": 0.2849439,
+          "draw": 0.29641815,
+          "home": 0.41863795
+        },
+        "odds": {
+          "away": 3.1,
+          "draw": 2.98,
+          "home": 2.11
+        },
+        "overround": 1.13208476,
+        "updated_at": "2027-01-01T19:30:01.239+08:00"
+      },
+      "hdc": null,
+      "hil": {
+        "lines": [
+          {
+            "condition": "2.5",
+            "main": true,
+            "odds": {
+              "H": 2.17,
+              "L": 1.61
+            }
+          },
+          {
+            "condition": "2.0/2.5",
+            "main": false,
+            "odds": {
+              "H": 1.88,
+              "L": 1.82
+            }
+          },
+          {
+            "condition": "3.5",
+            "main": false,
+            "odds": {
+              "H": 3.9,
+              "L": 1.2
+            }
+          }
+        ],
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T19:30:01.239+08:00"
+      },
+      "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082909",
+      "home": {
+        "id": "50001872",
+        "name_ch": "拉斯彭馬斯",
+        "name_en": "Las Palmas"
+      },
+      "id": "50082909",
+      "kickoff": "2027-01-04T01:30:00.000+08:00",
+      "match_date": "2027-01-04+08:00",
+      "status": "PREEVENT",
+      "tournament": {
+        "code": "SF2",
+        "front_end_id": "",
+        "id": "50073227",
+        "name_ch": "西班牙乙組聯賽",
+        "name_en": "Spanish Division 2"
+      },
+      "updated_at": "2026-12-21T01:31:01.532+08:00"
+    },
+    {
+      "available_markets": [
+        "CRS",
+        "HAD",
+        "HIL"
+      ],
+      "away": {
+        "id": "50000687",
+        "name_ch": "卡斯迪隆",
+        "name_en": "Castellon"
+      },
+      "crs_available": true,
+      "front_end_id": "FB1166",
+      "had": {
+        "no_vig_prob": {
+          "away": 0.49832151,
+          "draw": 0.26329226,
+          "home": 0.23838623
+        },
+        "odds": {
+          "away": 1.77,
+          "draw": 3.35,
+          "home": 3.7
+        },
+        "overround": 1.13374948,
+        "updated_at": "2027-01-01T19:30:01.239+08:00"
+      },
+      "hdc": null,
+      "hil": {
+        "lines": [
+          {
+            "condition": "2.5",
+            "main": true,
+            "odds": {
+              "H": 1.83,
+              "L": 1.87
+            }
+          },
+          {
+            "condition": "2.5/3.0",
+            "main": false,
+            "odds": {
+              "H": 2.07,
+              "L": 1.67
+            }
+          },
+          {
+            "condition": "3.5",
+            "main": false,
+            "odds": {
+              "H": 3.15,
+              "L": 1.3
+            }
+          }
+        ],
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T19:30:01.239+08:00"
+      },
+      "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082910",
+      "home": {
+        "id": "50002367",
+        "name_ch": "奧維多",
+        "name_en": "Oviedo"
+      },
+      "id": "50082910",
+      "kickoff": "2027-01-04T01:30:00.000+08:00",
+      "match_date": "2027-01-04+08:00",
+      "status": "PREEVENT",
+      "tournament": {
+        "code": "SF2",
+        "front_end_id": "",
+        "id": "50073227",
+        "name_ch": "西班牙乙組聯賽",
+        "name_en": "Spanish Division 2"
+      },
+      "updated_at": "2026-12-21T01:31:01.620+08:00"
+    },
+    {
+      "available_markets": [
+        "HDC"
+      ],
+      "away": {
+        "id": "50000515",
+        "name_ch": "布拉加",
+        "name_en": "Braga"
+      },
+      "crs_available": false,
+      "front_end_id": "FB1167",
+      "had": {
+        "odds": {},
+        "updated_at": null
+      },
+      "hdc": {
+        "lines": [
+          {
+            "condition": "0.0/+0.5",
+            "main": true,
+            "odds": {
+              "A": 1.68,
+              "H": 2.12
+            }
+          }
+        ],
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T19:30:01.239+08:00"
+      },
+      "hil": null,
+      "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082911",
+      "home": {
+        "id": "50001418",
+        "name_ch": "基維辛迪",
+        "name_en": "Gil Vicente"
+      },
+      "id": "50082911",
+      "kickoff": "2027-01-04T02:00:00.000+08:00",
+      "match_date": "2027-01-04+08:00",
+      "status": "PREEVENT",
+      "tournament": {
+        "code": "PFC",
+        "front_end_id": "FB9200",
+        "id": "50078330",
+        "name_ch": "葡萄牙盃",
+        "name_en": "Portuguese Cup"
+      },
+      "updated_at": "2026-12-31T10:31:50.443+08:00"
+    },
+    {
+      "available_markets": [
         "HDC"
       ],
       "away": {
@@ -5418,6 +6552,83 @@
     },
     {
       "available_markets": [
+        "CRS",
+        "HAD",
+        "HIL"
+      ],
+      "away": {
+        "id": "50001417",
+        "name_ch": "希杭",
+        "name_en": "Gijon"
+      },
+      "crs_available": true,
+      "front_end_id": "FB1168",
+      "had": {
+        "no_vig_prob": {
+          "away": 0.18941327,
+          "draw": 0.26690051,
+          "home": 0.54368622
+        },
+        "odds": {
+          "away": 4.65,
+          "draw": 3.3,
+          "home": 1.62
+        },
+        "overround": 1.13536802,
+        "updated_at": "2027-01-01T19:30:01.239+08:00"
+      },
+      "hdc": null,
+      "hil": {
+        "lines": [
+          {
+            "condition": "2.5",
+            "main": true,
+            "odds": {
+              "H": 2.1,
+              "L": 1.65
+            }
+          },
+          {
+            "condition": "2.0/2.5",
+            "main": false,
+            "odds": {
+              "H": 1.84,
+              "L": 1.86
+            }
+          },
+          {
+            "condition": "3.5",
+            "main": false,
+            "odds": {
+              "H": 3.8,
+              "L": 1.21
+            }
+          }
+        ],
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T19:30:01.239+08:00"
+      },
+      "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082921",
+      "home": {
+        "id": "50002016",
+        "name_ch": "馬略卡",
+        "name_en": "Mallorca"
+      },
+      "id": "50082921",
+      "kickoff": "2027-01-04T04:00:00.000+08:00",
+      "match_date": "2027-01-04+08:00",
+      "status": "PREEVENT",
+      "tournament": {
+        "code": "SF2",
+        "front_end_id": "",
+        "id": "50073227",
+        "name_ch": "西班牙乙組聯賽",
+        "name_en": "Spanish Division 2"
+      },
+      "updated_at": "2026-12-21T04:01:09.004+08:00"
+    },
+    {
+      "available_markets": [
         "HDC"
       ],
       "away": {
@@ -5470,6 +6681,132 @@
         "HDC"
       ],
       "away": {
+        "id": "50645186",
+        "name_ch": "阿拉伯建築",
+        "name_en": "Al Mokawloon Al Arab"
+      },
+      "crs_available": false,
+      "front_end_id": "FB1179",
+      "had": {
+        "odds": {},
+        "updated_at": null
+      },
+      "hdc": {
+        "lines": [
+          {
+            "condition": "-1.0/-1.5",
+            "main": true,
+            "odds": {
+              "A": 1.74,
+              "H": 2.05
+            }
+          }
+        ],
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T19:30:01.239+08:00"
+      },
+      "hil": null,
+      "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50083222",
+      "home": {
+        "id": "50645198",
+        "name_ch": "金字塔FC",
+        "name_en": "Pyramids FC"
+      },
+      "id": "50083222",
+      "kickoff": "2027-01-04T23:00:00.000+08:00",
+      "match_date": "2027-01-04+08:00",
+      "status": "PREEVENT",
+      "tournament": {
+        "code": "EYP",
+        "front_end_id": "",
+        "id": "50081129",
+        "name_ch": "埃及超級聯賽",
+        "name_en": "Egyptian Premier League"
+      },
+      "updated_at": "2026-12-31T16:25:22.158+08:00"
+    },
+    {
+      "available_markets": [
+        "CRS",
+        "HAD",
+        "HIL"
+      ],
+      "away": {
+        "id": "50602800",
+        "name_ch": "幸運切爾達",
+        "name_en": "Celta Fortuna"
+      },
+      "crs_available": true,
+      "front_end_id": "FB1169",
+      "had": {
+        "no_vig_prob": {
+          "away": 0.20292033,
+          "draw": 0.25220099,
+          "home": 0.54487868
+        },
+        "odds": {
+          "away": 4.35,
+          "draw": 3.5,
+          "home": 1.62
+        },
+        "overround": 1.13288329,
+        "updated_at": "2027-01-01T19:30:01.239+08:00"
+      },
+      "hdc": null,
+      "hil": {
+        "lines": [
+          {
+            "condition": "2.5",
+            "main": true,
+            "odds": {
+              "H": 1.79,
+              "L": 1.91
+            }
+          },
+          {
+            "condition": "2.5/3.0",
+            "main": false,
+            "odds": {
+              "H": 2.02,
+              "L": 1.7
+            }
+          },
+          {
+            "condition": "3.5",
+            "main": false,
+            "odds": {
+              "H": 3.05,
+              "L": 1.32
+            }
+          }
+        ],
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T19:30:01.239+08:00"
+      },
+      "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082945",
+      "home": {
+        "id": "50001888",
+        "name_ch": "雷加利斯",
+        "name_en": "Leganes"
+      },
+      "id": "50082945",
+      "kickoff": "2027-01-05T02:00:00.000+08:00",
+      "match_date": "2027-01-05+08:00",
+      "status": "PREEVENT",
+      "tournament": {
+        "code": "SF2",
+        "front_end_id": "",
+        "id": "50073227",
+        "name_ch": "西班牙乙組聯賽",
+        "name_en": "Spanish Division 2"
+      },
+      "updated_at": "2026-12-21T22:51:41.563+08:00"
+    },
+    {
+      "available_markets": [
+        "HDC"
+      ],
+      "away": {
         "id": "50645195",
         "name_ch": "現代體育",
         "name_en": "Modern Sport FC"
@@ -5513,6 +6850,307 @@
         "name_en": "Egyptian Premier League"
       },
       "updated_at": "2026-12-31T09:59:08.743+08:00"
+    },
+    {
+      "available_markets": [
+        "HDC"
+      ],
+      "away": {
+        "id": "50645201",
+        "name_ch": "華迪戴加",
+        "name_en": "Wadi Degla"
+      },
+      "crs_available": false,
+      "front_end_id": "FB1180",
+      "had": {
+        "odds": {},
+        "updated_at": null
+      },
+      "hdc": {
+        "lines": [
+          {
+            "condition": "0.0/-0.5",
+            "main": true,
+            "odds": {
+              "A": 2.06,
+              "H": 1.73
+            }
+          }
+        ],
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T19:30:01.239+08:00"
+      },
+      "hil": null,
+      "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50083223",
+      "home": {
+        "id": "50645202",
+        "name_ch": "扎馬雷克",
+        "name_en": "Zamalek"
+      },
+      "id": "50083223",
+      "kickoff": "2027-01-05T02:00:00.000+08:00",
+      "match_date": "2027-01-05+08:00",
+      "status": "PREEVENT",
+      "tournament": {
+        "code": "EYP",
+        "front_end_id": "",
+        "id": "50081129",
+        "name_ch": "埃及超級聯賽",
+        "name_en": "Egyptian Premier League"
+      },
+      "updated_at": "2026-12-31T09:59:35.962+08:00"
+    },
+    {
+      "available_markets": [
+        "CRS",
+        "HAD",
+        "HIL"
+      ],
+      "away": {
+        "id": "50001876",
+        "name_ch": "拉瓦勒",
+        "name_en": "Laval"
+      },
+      "crs_available": true,
+      "front_end_id": "FB1171",
+      "had": {
+        "no_vig_prob": {
+          "away": 0.18533292,
+          "draw": 0.23166616,
+          "home": 0.58300092
+        },
+        "odds": {
+          "away": 4.75,
+          "draw": 3.8,
+          "home": 1.51
+        },
+        "overround": 1.13593587,
+        "updated_at": "2027-01-01T19:30:01.239+08:00"
+      },
+      "hdc": null,
+      "hil": {
+        "lines": [
+          {
+            "condition": "2.5",
+            "main": true,
+            "odds": {
+              "H": 1.71,
+              "L": 2.01
+            }
+          },
+          {
+            "condition": "2.5/3.0",
+            "main": false,
+            "odds": {
+              "H": 1.91,
+              "L": 1.79
+            }
+          },
+          {
+            "condition": "3.5",
+            "main": false,
+            "odds": {
+              "H": 2.8,
+              "L": 1.37
+            }
+          }
+        ],
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T19:30:01.239+08:00"
+      },
+      "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082963",
+      "home": {
+        "id": "50002619",
+        "name_ch": "蘭斯",
+        "name_en": "Reims"
+      },
+      "id": "50082963",
+      "kickoff": "2027-01-05T03:45:00.000+08:00",
+      "match_date": "2027-01-05+08:00",
+      "status": "PREEVENT",
+      "tournament": {
+        "code": "FF2",
+        "front_end_id": "",
+        "id": "50072775",
+        "name_ch": "法國乙組聯賽",
+        "name_en": "French Division 2"
+      },
+      "updated_at": "2026-12-22T00:25:39.798+08:00"
+    },
+    {
+      "available_markets": [
+        "HDC"
+      ],
+      "away": {
+        "id": "50002208",
+        "name_ch": "南錫",
+        "name_en": "Nancy"
+      },
+      "crs_available": false,
+      "front_end_id": "FB1177",
+      "had": {
+        "odds": {},
+        "updated_at": null
+      },
+      "hdc": {
+        "lines": [
+          {
+            "condition": "0.0/+0.5",
+            "main": true,
+            "odds": {
+              "A": 1.89,
+              "H": 1.87
+            }
+          }
+        ],
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T19:30:01.239+08:00"
+      },
+      "hil": null,
+      "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50083199",
+      "home": {
+        "id": "50002083",
+        "name_ch": "梅斯",
+        "name_en": "Metz"
+      },
+      "id": "50083199",
+      "kickoff": "2027-01-05T03:45:00.000+08:00",
+      "match_date": "2027-01-05+08:00",
+      "status": "PREEVENT",
+      "tournament": {
+        "code": "FF2",
+        "front_end_id": "",
+        "id": "50072775",
+        "name_ch": "法國乙組聯賽",
+        "name_en": "French Division 2"
+      },
+      "updated_at": "2026-12-31T09:45:09.521+08:00"
+    },
+    {
+      "available_markets": [
+        "HDC"
+      ],
+      "away": {
+        "id": "50002962",
+        "name_ch": "聖伊天",
+        "name_en": "St. Etienne"
+      },
+      "crs_available": false,
+      "front_end_id": "FB1178",
+      "had": {
+        "odds": {},
+        "updated_at": null
+      },
+      "hdc": {
+        "lines": [
+          {
+            "condition": "+0.5/+1.0",
+            "main": true,
+            "odds": {
+              "A": 1.77,
+              "H": 2.0
+            }
+          }
+        ],
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T19:30:01.239+08:00"
+      },
+      "hil": null,
+      "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50083201",
+      "home": {
+        "id": "50000182",
+        "name_ch": "FC安納西",
+        "name_en": "Annecy FC"
+      },
+      "id": "50083201",
+      "kickoff": "2027-01-05T03:45:00.000+08:00",
+      "match_date": "2027-01-05+08:00",
+      "status": "PREEVENT",
+      "tournament": {
+        "code": "FF2",
+        "front_end_id": "",
+        "id": "50072775",
+        "name_ch": "法國乙組聯賽",
+        "name_en": "French Division 2"
+      },
+      "updated_at": "2026-12-31T09:44:37.638+08:00"
+    },
+    {
+      "available_markets": [
+        "CRS",
+        "HAD",
+        "HIL"
+      ],
+      "away": {
+        "id": "50000705",
+        "name_ch": "施奧達",
+        "name_en": "Ceuta"
+      },
+      "crs_available": true,
+      "front_end_id": "FB1170",
+      "had": {
+        "no_vig_prob": {
+          "away": 0.18961039,
+          "draw": 0.24155844,
+          "home": 0.56883117
+        },
+        "odds": {
+          "away": 4.65,
+          "draw": 3.65,
+          "home": 1.55
+        },
+        "overround": 1.13418766,
+        "updated_at": "2027-01-01T19:30:01.239+08:00"
+      },
+      "hdc": null,
+      "hil": {
+        "lines": [
+          {
+            "condition": "2.5",
+            "main": true,
+            "odds": {
+              "H": 1.74,
+              "L": 1.97
+            }
+          },
+          {
+            "condition": "2.5/3.0",
+            "main": false,
+            "odds": {
+              "H": 1.95,
+              "L": 1.75
+            }
+          },
+          {
+            "condition": "3.5",
+            "main": false,
+            "odds": {
+              "H": 2.92,
+              "L": 1.34
+            }
+          }
+        ],
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T19:30:01.239+08:00"
+      },
+      "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082946",
+      "home": {
+        "id": "50267252",
+        "name_ch": "CD艾丹斯",
+        "name_en": "CD Eldense"
+      },
+      "id": "50082946",
+      "kickoff": "2027-01-05T04:00:00.000+08:00",
+      "match_date": "2027-01-05+08:00",
+      "status": "PREEVENT",
+      "tournament": {
+        "code": "SF2",
+        "front_end_id": "",
+        "id": "50073227",
+        "name_ch": "西班牙乙組聯賽",
+        "name_en": "Spanish Division 2"
+      },
+      "updated_at": "2026-12-21T22:57:22.762+08:00"
     },
     {
       "available_markets": [
