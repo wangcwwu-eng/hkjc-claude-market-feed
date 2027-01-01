@@ -1,6 +1,6 @@
 {
-  "frozen_at_hkt": "2027-01-01T07:28:06.838299+08:00",
-  "frozen_at_utc": "2026-12-31T23:28:06.838299+00:00",
+  "frozen_at_hkt": "2027-01-01T11:54:41.880540+08:00",
+  "frozen_at_utc": "2027-01-01T03:54:41.880540+00:00",
   "independence_contract": {
     "contains_betting_selections": false,
     "contains_c2": false,
@@ -9,62 +9,11 @@
     "contains_model_predictions": false,
     "contains_pps": false
   },
-  "market_payload_sha256": "3f30251a192b87280efecc727605a9a3bdaa795995f23a622de9570697600cb3",
-  "match_count": 99,
+  "market_payload_sha256": "bfcd0ec203202c7db47a12f513c9a9ca752202d555a1094017be77ae8d78c339",
+  "match_count": 98,
   "matches": [
     {
-      "available_markets": [
-        "HDC"
-      ],
-      "away": {
-        "id": "50355585",
-        "name_ch": "新潟天鵝女足",
-        "name_en": "Albirex Niigata Women"
-      },
-      "crs_available": false,
-      "front_end_id": "FB1060",
-      "had": {
-        "odds": {},
-        "updated_at": null
-      },
-      "hdc": {
-        "lines": [
-          {
-            "condition": "0.0/+0.5",
-            "main": true,
-            "odds": {
-              "A": 2.02,
-              "H": 1.7
-            }
-          }
-        ],
-        "status": "SELLINGSTOPPED",
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
-      },
-      "hil": null,
-      "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50083031",
-      "home": {
-        "id": "50355590",
-        "name_ch": "仙台邁那比女足",
-        "name_en": "Mynavi Sendai Women"
-      },
-      "id": "50083031",
-      "kickoff": "2027-01-01T09:05:00.000+08:00",
-      "match_date": "2027-01-01+08:00",
-      "status": "PREEVENT",
-      "tournament": {
-        "code": "JECW",
-        "front_end_id": "FB0573",
-        "id": "50082008",
-        "name_ch": "日本皇后盃",
-        "name_en": "Empress's Cup"
-      },
-      "updated_at": "2026-12-30T12:00:06.244+08:00"
-    },
-    {
-      "available_markets": [
-        "HDC"
-      ],
+      "available_markets": [],
       "away": {
         "id": "50000054",
         "name_ch": "阿德萊德聯",
@@ -76,20 +25,7 @@
         "odds": {},
         "updated_at": null
       },
-      "hdc": {
-        "lines": [
-          {
-            "condition": "0.0/-0.5",
-            "main": true,
-            "odds": {
-              "A": 1.95,
-              "H": 1.82
-            }
-          }
-        ],
-        "status": "SELLINGSTOPPED",
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
-      },
+      "hdc": null,
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082802",
       "home": {
@@ -99,6 +35,27 @@
       },
       "id": "50082802",
       "kickoff": "2027-01-01T12:00:00.000+08:00",
+      "last_seen_markets": {
+        "HDC": {
+          "age_minutes_at_freeze": 266.6,
+          "observed_at_hkt": "2027-01-01T07:28:06.838299+08:00",
+          "payload": {
+            "lines": [
+              {
+                "condition": "0.0/-0.5",
+                "main": true,
+                "odds": {
+                  "A": 1.95,
+                  "H": 1.82
+                }
+              }
+            ],
+            "status": "SELLINGSTOPPED",
+            "updated_at": "2027-01-01T04:00:02.148+08:00"
+          },
+          "status": "STALE_LAST_SEEN"
+        }
+      },
       "match_date": "2027-01-01+08:00",
       "status": "PREEVENT",
       "tournament": {
@@ -108,7 +65,7 @@
         "name_ch": "澳洲職業聯賽",
         "name_en": "A-League Men"
       },
-      "updated_at": "2026-12-30T18:16:21.903+08:00"
+      "updated_at": "2026-12-30T18:16:21.882+08:00"
     },
     {
       "available_markets": [
@@ -131,13 +88,13 @@
             "condition": "0.0/-0.5",
             "main": true,
             "odds": {
-              "A": 1.98,
-              "H": 1.79
+              "A": 1.9,
+              "H": 1.88
             }
           }
         ],
-        "status": "SELLINGSTOPPED",
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50083195",
@@ -157,7 +114,7 @@
         "name_ch": "日本天皇盃",
         "name_en": "Emperor's Cup"
       },
-      "updated_at": "2026-12-30T18:23:50.875+08:00"
+      "updated_at": "2026-12-30T18:23:50.854+08:00"
     },
     {
       "available_markets": [
@@ -177,16 +134,24 @@
       "hdc": {
         "lines": [
           {
-            "condition": "+1.0",
+            "condition": "+1.0/+1.5",
             "main": true,
             "odds": {
-              "A": 1.87,
-              "H": 1.83
+              "A": 2.02,
+              "H": 1.7
+            }
+          },
+          {
+            "condition": "+1.0",
+            "main": false,
+            "odds": {
+              "A": 1.78,
+              "H": 1.92
             }
           }
         ],
-        "status": "SELLINGSTOPPED",
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082803",
@@ -206,7 +171,7 @@
         "name_ch": "女子澳洲職業聯賽",
         "name_en": "A-League Women"
       },
-      "updated_at": "2026-12-30T18:33:06.415+08:00"
+      "updated_at": "2026-12-30T18:33:06.266+08:00"
     },
     {
       "available_markets": [
@@ -234,8 +199,8 @@
             }
           }
         ],
-        "status": "SELLINGSTOPPED",
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082806",
@@ -255,7 +220,7 @@
         "name_ch": "澳洲職業聯賽",
         "name_en": "A-League Men"
       },
-      "updated_at": "2026-12-30T18:30:06.964+08:00"
+      "updated_at": "2026-12-30T18:30:06.937+08:00"
     },
     {
       "available_markets": [
@@ -283,8 +248,8 @@
             }
           }
         ],
-        "status": "SELLINGSTOPPED",
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50083104",
@@ -304,7 +269,7 @@
         "name_ch": "英格蘭冠軍聯賽",
         "name_en": "English Championship"
       },
-      "updated_at": "2026-12-31T12:00:07.266+08:00"
+      "updated_at": "2026-12-31T09:41:47.668+08:00"
     },
     {
       "available_markets": [
@@ -332,8 +297,8 @@
             }
           }
         ],
-        "status": "SELLINGSTOPPED",
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082977",
@@ -353,7 +318,7 @@
         "name_ch": "沙特職業聯賽",
         "name_en": "Saudi Pro League"
       },
-      "updated_at": "2026-12-29T12:02:10.286+08:00"
+      "updated_at": "2026-12-29T12:02:10.255+08:00"
     },
     {
       "available_markets": [
@@ -381,8 +346,8 @@
             }
           }
         ],
-        "status": "SELLINGSTOPPED",
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50083165",
@@ -402,7 +367,7 @@
         "name_ch": "卡塔爾王子盃",
         "name_en": "Qatar Amir Cup"
       },
-      "updated_at": "2026-12-31T12:00:07.266+08:00"
+      "updated_at": "2026-12-31T09:47:07.585+08:00"
     },
     {
       "available_markets": [
@@ -430,8 +395,8 @@
             }
           }
         ],
-        "status": "SELLINGSTOPPED",
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082976",
@@ -451,7 +416,7 @@
         "name_ch": "沙特職業聯賽",
         "name_en": "Saudi Pro League"
       },
-      "updated_at": "2026-12-29T12:02:29.218+08:00"
+      "updated_at": "2026-12-29T12:02:29.188+08:00"
     },
     {
       "available_markets": [
@@ -479,7 +444,7 @@
           "home": 1.59
         },
         "overround": 1.13203641,
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hdc": {
         "lines": [
@@ -492,8 +457,8 @@
             }
           }
         ],
-        "status": "SELLINGSTOPPED",
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hil": {
         "lines": [
@@ -522,8 +487,8 @@
             }
           }
         ],
-        "status": "SELLINGSTOPPED",
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50083099",
       "home": {
@@ -542,7 +507,7 @@
         "name_ch": "英格蘭冠軍聯賽",
         "name_en": "English Championship"
       },
-      "updated_at": "2026-12-31T12:00:07.266+08:00"
+      "updated_at": "2026-12-26T08:08:04.911+08:00"
     },
     {
       "available_markets": [
@@ -570,8 +535,8 @@
             }
           }
         ],
-        "status": "SELLINGSTOPPED",
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50083100",
@@ -591,7 +556,7 @@
         "name_ch": "英格蘭冠軍聯賽",
         "name_en": "English Championship"
       },
-      "updated_at": "2026-12-31T12:00:07.266+08:00"
+      "updated_at": "2026-12-31T09:42:02.608+08:00"
     },
     {
       "available_markets": [
@@ -618,7 +583,7 @@
           "home": 2.16
         },
         "overround": 1.13329757,
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hdc": null,
       "hil": {
@@ -648,8 +613,8 @@
             }
           }
         ],
-        "status": "SELLINGSTOPPED",
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50083101",
       "home": {
@@ -668,7 +633,7 @@
         "name_ch": "英格蘭冠軍聯賽",
         "name_en": "English Championship"
       },
-      "updated_at": "2026-12-31T12:00:07.266+08:00"
+      "updated_at": "2026-12-26T08:08:05.246+08:00"
     },
     {
       "available_markets": [
@@ -696,7 +661,7 @@
           "home": 1.73
         },
         "overround": 1.13422954,
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hdc": {
         "lines": [
@@ -709,8 +674,8 @@
             }
           }
         ],
-        "status": "SELLINGSTOPPED",
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hil": {
         "lines": [
@@ -739,8 +704,8 @@
             }
           }
         ],
-        "status": "SELLINGSTOPPED",
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50083102",
       "home": {
@@ -759,7 +724,7 @@
         "name_ch": "英格蘭冠軍聯賽",
         "name_en": "English Championship"
       },
-      "updated_at": "2026-12-31T12:00:07.266+08:00"
+      "updated_at": "2026-12-26T08:08:05.278+08:00"
     },
     {
       "available_markets": [
@@ -787,7 +752,7 @@
           "home": 1.56
         },
         "overround": 1.13477846,
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hdc": {
         "lines": [
@@ -800,8 +765,8 @@
             }
           }
         ],
-        "status": "SELLINGSTOPPED",
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hil": {
         "lines": [
@@ -830,8 +795,8 @@
             }
           }
         ],
-        "status": "SELLINGSTOPPED",
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50083103",
       "home": {
@@ -850,7 +815,7 @@
         "name_ch": "英格蘭冠軍聯賽",
         "name_en": "English Championship"
       },
-      "updated_at": "2026-12-31T12:00:07.266+08:00"
+      "updated_at": "2026-12-26T08:08:05.343+08:00"
     },
     {
       "available_markets": [
@@ -877,7 +842,7 @@
           "home": 1.48
         },
         "overround": 1.134912,
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hdc": null,
       "hil": {
@@ -907,8 +872,8 @@
             }
           }
         ],
-        "status": "SELLINGSTOPPED",
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50083106",
       "home": {
@@ -927,7 +892,7 @@
         "name_ch": "英格蘭冠軍聯賽",
         "name_en": "English Championship"
       },
-      "updated_at": "2026-12-31T12:00:07.266+08:00"
+      "updated_at": "2026-12-26T08:08:05.565+08:00"
     },
     {
       "available_markets": [
@@ -955,8 +920,8 @@
             }
           }
         ],
-        "status": "SELLINGSTOPPED",
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50083108",
@@ -976,7 +941,7 @@
         "name_ch": "英格蘭冠軍聯賽",
         "name_en": "English Championship"
       },
-      "updated_at": "2026-12-31T12:00:07.266+08:00"
+      "updated_at": "2026-12-31T09:42:31.652+08:00"
     },
     {
       "available_markets": [
@@ -1004,8 +969,8 @@
             }
           }
         ],
-        "status": "SELLINGSTOPPED",
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50083109",
@@ -1025,7 +990,7 @@
         "name_ch": "英格蘭冠軍聯賽",
         "name_en": "English Championship"
       },
-      "updated_at": "2026-12-31T12:24:07.187+08:00"
+      "updated_at": "2026-12-31T12:00:08.585+08:00"
     },
     {
       "available_markets": [
@@ -1053,8 +1018,8 @@
             }
           }
         ],
-        "status": "SELLINGSTOPPED",
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50083111",
@@ -1074,7 +1039,7 @@
         "name_ch": "英格蘭冠軍聯賽",
         "name_en": "English Championship"
       },
-      "updated_at": "2026-12-31T12:00:07.266+08:00"
+      "updated_at": "2026-12-31T09:42:18.153+08:00"
     },
     {
       "available_markets": [
@@ -1101,7 +1066,7 @@
           "home": 2.65
         },
         "overround": 1.13283957,
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hdc": null,
       "hil": {
@@ -1131,8 +1096,8 @@
             }
           }
         ],
-        "status": "SELLINGSTOPPED",
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50083114",
       "home": {
@@ -1151,7 +1116,7 @@
         "name_ch": "英格蘭冠軍聯賽",
         "name_en": "English Championship"
       },
-      "updated_at": "2026-12-31T12:00:07.266+08:00"
+      "updated_at": "2026-12-26T08:08:06.396+08:00"
     },
     {
       "available_markets": [
@@ -1178,7 +1143,7 @@
           "home": 2.72
         },
         "overround": 1.13242899,
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hdc": null,
       "hil": {
@@ -1208,8 +1173,8 @@
             }
           }
         ],
-        "status": "SELLINGSTOPPED",
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50083115",
       "home": {
@@ -1228,7 +1193,7 @@
         "name_ch": "英格蘭甲組聯賽",
         "name_en": "English League 1"
       },
-      "updated_at": "2026-12-31T12:00:07.266+08:00"
+      "updated_at": "2026-12-26T08:08:06.341+08:00"
     },
     {
       "available_markets": [
@@ -1255,7 +1220,7 @@
           "home": 2.65
         },
         "overround": 1.13232984,
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hdc": null,
       "hil": {
@@ -1285,8 +1250,8 @@
             }
           }
         ],
-        "status": "SELLINGSTOPPED",
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50083118",
       "home": {
@@ -1305,7 +1270,7 @@
         "name_ch": "英格蘭甲組聯賽",
         "name_en": "English League 1"
       },
-      "updated_at": "2026-12-31T12:00:07.266+08:00"
+      "updated_at": "2026-12-26T08:08:06.704+08:00"
     },
     {
       "available_markets": [
@@ -1332,7 +1297,7 @@
           "home": 2.86
         },
         "overround": 1.13274113,
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hdc": null,
       "hil": {
@@ -1362,8 +1327,8 @@
             }
           }
         ],
-        "status": "SELLINGSTOPPED",
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50083119",
       "home": {
@@ -1382,7 +1347,7 @@
         "name_ch": "英格蘭甲組聯賽",
         "name_en": "English League 1"
       },
-      "updated_at": "2026-12-31T12:00:07.266+08:00"
+      "updated_at": "2026-12-26T08:08:06.888+08:00"
     },
     {
       "available_markets": [
@@ -1409,7 +1374,7 @@
           "home": 3.05
         },
         "overround": 1.13588639,
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hdc": null,
       "hil": {
@@ -1439,8 +1404,8 @@
             }
           }
         ],
-        "status": "SELLINGSTOPPED",
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50083121",
       "home": {
@@ -1459,7 +1424,7 @@
         "name_ch": "英格蘭甲組聯賽",
         "name_en": "English League 1"
       },
-      "updated_at": "2026-12-31T12:00:07.266+08:00"
+      "updated_at": "2026-12-26T08:08:06.981+08:00"
     },
     {
       "available_markets": [
@@ -1486,7 +1451,7 @@
           "home": 3.2
         },
         "overround": 1.13297364,
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hdc": null,
       "hil": {
@@ -1516,8 +1481,8 @@
             }
           }
         ],
-        "status": "SELLINGSTOPPED",
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50083124",
       "home": {
@@ -1536,7 +1501,7 @@
         "name_ch": "英格蘭甲組聯賽",
         "name_en": "English League 1"
       },
-      "updated_at": "2026-12-31T12:00:07.266+08:00"
+      "updated_at": "2026-12-26T08:08:07.291+08:00"
     },
     {
       "available_markets": [
@@ -1563,7 +1528,7 @@
           "home": 2.6
         },
         "overround": 1.13318605,
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hdc": null,
       "hil": {
@@ -1593,8 +1558,8 @@
             }
           }
         ],
-        "status": "SELLINGSTOPPED",
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50083126",
       "home": {
@@ -1613,7 +1578,7 @@
         "name_ch": "英格蘭甲組聯賽",
         "name_en": "English League 1"
       },
-      "updated_at": "2026-12-31T12:00:07.266+08:00"
+      "updated_at": "2026-12-26T08:08:07.464+08:00"
     },
     {
       "available_markets": [
@@ -1640,7 +1605,7 @@
           "home": 1.83
         },
         "overround": 1.13292069,
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hdc": null,
       "hil": {
@@ -1670,8 +1635,8 @@
             }
           }
         ],
-        "status": "SELLINGSTOPPED",
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50083127",
       "home": {
@@ -1690,7 +1655,7 @@
         "name_ch": "英格蘭甲組聯賽",
         "name_en": "English League 1"
       },
-      "updated_at": "2026-12-31T12:00:07.266+08:00"
+      "updated_at": "2026-12-26T08:08:07.545+08:00"
     },
     {
       "available_markets": [
@@ -1717,7 +1682,7 @@
           "home": 3.15
         },
         "overround": 1.13509047,
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hdc": null,
       "hil": {
@@ -1747,8 +1712,8 @@
             }
           }
         ],
-        "status": "SELLINGSTOPPED",
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50083128",
       "home": {
@@ -1767,7 +1732,7 @@
         "name_ch": "英格蘭甲組聯賽",
         "name_en": "English League 1"
       },
-      "updated_at": "2026-12-31T12:00:07.266+08:00"
+      "updated_at": "2026-12-26T08:08:07.631+08:00"
     },
     {
       "available_markets": [
@@ -1794,7 +1759,7 @@
           "home": 2.8
         },
         "overround": 1.13243482,
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hdc": null,
       "hil": {
@@ -1824,8 +1789,8 @@
             }
           }
         ],
-        "status": "SELLINGSTOPPED",
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50083129",
       "home": {
@@ -1844,7 +1809,7 @@
         "name_ch": "英格蘭甲組聯賽",
         "name_en": "English League 1"
       },
-      "updated_at": "2026-12-31T12:00:07.266+08:00"
+      "updated_at": "2026-12-26T08:08:07.736+08:00"
     },
     {
       "available_markets": [
@@ -1872,8 +1837,8 @@
             }
           }
         ],
-        "status": "SELLINGSTOPPED",
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50083194",
@@ -1893,7 +1858,7 @@
         "name_ch": "盃賽",
         "name_en": "Cup Competition"
       },
-      "updated_at": "2026-12-31T09:39:44.581+08:00"
+      "updated_at": "2026-12-31T09:39:44.565+08:00"
     },
     {
       "available_markets": [
@@ -1921,8 +1886,8 @@
             }
           }
         ],
-        "status": "SELLINGSTOPPED",
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50083200",
@@ -1942,7 +1907,7 @@
         "name_ch": "卡塔爾王子盃",
         "name_en": "Qatar Amir Cup"
       },
-      "updated_at": "2026-12-31T12:00:07.266+08:00"
+      "updated_at": "2026-12-31T09:48:08.808+08:00"
     },
     {
       "available_markets": [
@@ -1970,8 +1935,8 @@
             }
           }
         ],
-        "status": "SELLINGSTOPPED",
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082980",
@@ -1991,7 +1956,7 @@
         "name_ch": "沙特職業聯賽",
         "name_en": "Saudi Pro League"
       },
-      "updated_at": "2026-12-29T12:02:39.249+08:00"
+      "updated_at": "2026-12-29T12:02:39.217+08:00"
     },
     {
       "available_markets": [
@@ -2019,8 +1984,8 @@
             }
           }
         ],
-        "status": "SELLINGSTOPPED",
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50083105",
@@ -2040,7 +2005,7 @@
         "name_ch": "英格蘭冠軍聯賽",
         "name_en": "English Championship"
       },
-      "updated_at": "2026-12-31T12:00:07.266+08:00"
+      "updated_at": "2026-12-31T09:41:47.709+08:00"
     },
     {
       "available_markets": [
@@ -2063,13 +2028,13 @@
             "condition": "-0.5/-1.0",
             "main": true,
             "odds": {
-              "A": 1.72,
-              "H": 2.07
+              "A": 1.77,
+              "H": 2.0
             }
           }
         ],
-        "status": "SELLINGSTOPPED",
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50083123",
@@ -2089,7 +2054,7 @@
         "name_ch": "英格蘭超級聯賽",
         "name_en": "English Premier League"
       },
-      "updated_at": "2026-12-30T19:30:00.767+08:00"
+      "updated_at": "2026-12-30T11:59:49.854+08:00"
     },
     {
       "available_markets": [
@@ -2117,8 +2082,8 @@
             }
           }
         ],
-        "status": "SELLINGSTOPPED",
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082820",
@@ -2138,7 +2103,7 @@
         "name_ch": "澳洲職業聯賽",
         "name_en": "A-League Men"
       },
-      "updated_at": "2026-12-30T12:03:57.279+08:00"
+      "updated_at": "2026-12-30T12:03:57.209+08:00"
     },
     {
       "available_markets": [
@@ -2166,8 +2131,8 @@
             }
           }
         ],
-        "status": "SELLINGSTOPPED",
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082821",
@@ -2187,7 +2152,7 @@
         "name_ch": "女子澳洲職業聯賽",
         "name_en": "A-League Women"
       },
-      "updated_at": "2026-12-31T12:00:07.266+08:00"
+      "updated_at": "2026-12-30T18:33:06.154+08:00"
     },
     {
       "available_markets": [
@@ -2215,8 +2180,8 @@
             }
           }
         ],
-        "status": "SELLINGSTOPPED",
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082822",
@@ -2236,7 +2201,7 @@
         "name_ch": "女子澳洲職業聯賽",
         "name_en": "A-League Women"
       },
-      "updated_at": "2026-12-31T22:54:27.185+08:00"
+      "updated_at": "2026-12-30T18:33:06.192+08:00"
     },
     {
       "available_markets": [
@@ -2264,8 +2229,8 @@
             }
           }
         ],
-        "status": "SELLINGSTOPPED",
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082823",
@@ -2285,7 +2250,7 @@
         "name_ch": "女子澳洲職業聯賽",
         "name_en": "A-League Women"
       },
-      "updated_at": "2026-12-31T22:54:27.185+08:00"
+      "updated_at": "2026-12-30T18:33:06.227+08:00"
     },
     {
       "available_markets": [
@@ -2313,8 +2278,8 @@
             }
           }
         ],
-        "status": "SELLINGSTOPPED",
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082824",
@@ -2334,7 +2299,7 @@
         "name_ch": "澳洲職業聯賽",
         "name_en": "A-League Men"
       },
-      "updated_at": "2026-12-31T19:30:00.923+08:00"
+      "updated_at": "2026-12-30T12:03:57.144+08:00"
     },
     {
       "available_markets": [
@@ -2362,8 +2327,8 @@
             }
           }
         ],
-        "status": "SELLINGSTOPPED",
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082553",
@@ -2383,7 +2348,7 @@
         "name_ch": "意大利甲組聯賽",
         "name_en": "Italian Division 1"
       },
-      "updated_at": "2026-12-31T19:30:00.923+08:00"
+      "updated_at": "2026-12-31T09:37:40.602+08:00"
     },
     {
       "available_markets": [
@@ -2411,8 +2376,8 @@
             }
           }
         ],
-        "status": "SELLINGSTOPPED",
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082811",
@@ -2432,7 +2397,7 @@
         "name_ch": "英格蘭超級聯賽",
         "name_en": "English Premier League"
       },
-      "updated_at": "2026-12-31T19:30:00.923+08:00"
+      "updated_at": "2026-12-30T11:59:49.648+08:00"
     },
     {
       "available_markets": [
@@ -2460,8 +2425,8 @@
             }
           }
         ],
-        "status": "SELLINGSTOPPED",
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50083143",
@@ -2481,7 +2446,7 @@
         "name_ch": "蘇格蘭超級聯賽",
         "name_en": "Scottish Premier"
       },
-      "updated_at": "2026-12-31T19:30:00.923+08:00"
+      "updated_at": "2026-12-31T09:58:06.258+08:00"
     },
     {
       "available_markets": [
@@ -2509,8 +2474,8 @@
             }
           }
         ],
-        "status": "SELLINGSTOPPED",
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50083157",
@@ -2530,7 +2495,7 @@
         "name_ch": "阿聯酋職業聯賽",
         "name_en": "UAE Pro League"
       },
-      "updated_at": "2026-12-31T22:51:44.831+08:00"
+      "updated_at": "2026-12-31T09:54:34.902+08:00"
     },
     {
       "available_markets": [
@@ -2557,7 +2522,7 @@
           "home": 3.55
         },
         "overround": 1.13418056,
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hdc": null,
       "hil": {
@@ -2587,8 +2552,8 @@
             }
           }
         ],
-        "status": "SELLINGSTOPPED",
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50083159",
       "home": {
@@ -2607,7 +2572,7 @@
         "name_ch": "阿聯酋職業聯賽",
         "name_en": "UAE Pro League"
       },
-      "updated_at": "2026-12-31T22:51:44.831+08:00"
+      "updated_at": "2026-12-28T15:52:59.856+08:00"
     },
     {
       "available_markets": [
@@ -2635,8 +2600,8 @@
             }
           }
         ],
-        "status": "SELLINGSTOPPED",
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082596",
@@ -2656,7 +2621,7 @@
         "name_ch": "西班牙甲組聯賽",
         "name_en": "Spanish Division 1"
       },
-      "updated_at": "2026-12-31T19:30:00.923+08:00"
+      "updated_at": "2026-12-30T18:33:36.881+08:00"
     },
     {
       "available_markets": [
@@ -2683,7 +2648,7 @@
           "home": 1.58
         },
         "overround": 1.13322409,
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hdc": null,
       "hil": {
@@ -2713,8 +2678,8 @@
             }
           }
         ],
-        "status": "SELLINGSTOPPED",
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50083164",
       "home": {
@@ -2733,7 +2698,7 @@
         "name_ch": "卡塔爾王子盃",
         "name_en": "Qatar Amir Cup"
       },
-      "updated_at": "2026-12-31T19:30:00.923+08:00"
+      "updated_at": "2026-12-30T09:34:16.221+08:00"
     },
     {
       "available_markets": [
@@ -2761,8 +2726,8 @@
             }
           }
         ],
-        "status": "SELLINGSTOPPED",
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50083136",
@@ -2782,7 +2747,7 @@
         "name_ch": "沙特職業聯賽",
         "name_en": "Saudi Pro League"
       },
-      "updated_at": "2026-12-30T19:50:35.954+08:00"
+      "updated_at": "2026-12-30T11:53:39.246+08:00"
     },
     {
       "available_markets": [
@@ -2810,8 +2775,8 @@
             }
           }
         ],
-        "status": "SELLINGSTOPPED",
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082554",
@@ -2831,7 +2796,7 @@
         "name_ch": "意大利甲組聯賽",
         "name_en": "Italian Division 1"
       },
-      "updated_at": "2026-12-31T19:30:00.923+08:00"
+      "updated_at": "2026-12-31T09:37:40.695+08:00"
     },
     {
       "available_markets": [
@@ -2859,8 +2824,8 @@
             }
           }
         ],
-        "status": "SELLINGSTOPPED",
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082559",
@@ -2880,7 +2845,7 @@
         "name_ch": "意大利甲組聯賽",
         "name_en": "Italian Division 1"
       },
-      "updated_at": "2026-12-31T19:30:00.923+08:00"
+      "updated_at": "2026-12-31T09:37:40.477+08:00"
     },
     {
       "available_markets": [
@@ -2907,7 +2872,7 @@
           "home": 2.9
         },
         "overround": 1.13305443,
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hdc": null,
       "hil": {
@@ -2937,8 +2902,8 @@
             }
           }
         ],
-        "status": "SELLINGSTOPPED",
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50083137",
       "home": {
@@ -2957,7 +2922,7 @@
         "name_ch": "沙特職業聯賽",
         "name_en": "Saudi Pro League"
       },
-      "updated_at": "2026-12-30T19:50:35.954+08:00"
+      "updated_at": "2026-12-26T23:48:35.170+08:00"
     },
     {
       "available_markets": [
@@ -2985,8 +2950,8 @@
             }
           }
         ],
-        "status": "SELLINGSTOPPED",
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082810",
@@ -3006,7 +2971,7 @@
         "name_ch": "英格蘭超級聯賽",
         "name_en": "English Premier League"
       },
-      "updated_at": "2026-12-31T19:30:00.923+08:00"
+      "updated_at": "2026-12-30T11:59:49.606+08:00"
     },
     {
       "available_markets": [
@@ -3034,8 +2999,8 @@
             }
           }
         ],
-        "status": "SELLINGSTOPPED",
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082817",
@@ -3055,7 +3020,7 @@
         "name_ch": "英格蘭超級聯賽",
         "name_en": "English Premier League"
       },
-      "updated_at": "2026-12-31T19:30:00.923+08:00"
+      "updated_at": "2026-12-30T11:59:49.780+08:00"
     },
     {
       "available_markets": [
@@ -3083,8 +3048,8 @@
             }
           }
         ],
-        "status": "SELLINGSTOPPED",
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50083147",
@@ -3104,7 +3069,7 @@
         "name_ch": "英格蘭超級聯賽",
         "name_en": "English Premier League"
       },
-      "updated_at": "2026-12-31T19:30:00.923+08:00"
+      "updated_at": "2026-12-30T11:59:49.698+08:00"
     },
     {
       "available_markets": [
@@ -3132,8 +3097,8 @@
             }
           }
         ],
-        "status": "SELLINGSTOPPED",
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50083148",
@@ -3153,7 +3118,7 @@
         "name_ch": "英格蘭超級聯賽",
         "name_en": "English Premier League"
       },
-      "updated_at": "2026-12-31T19:30:00.923+08:00"
+      "updated_at": "2026-12-30T11:59:49.467+08:00"
     },
     {
       "available_markets": [
@@ -3181,8 +3146,8 @@
             }
           }
         ],
-        "status": "SELLINGSTOPPED",
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50083152",
@@ -3202,7 +3167,7 @@
         "name_ch": "英格蘭超級聯賽",
         "name_en": "English Premier League"
       },
-      "updated_at": "2026-12-31T19:30:00.923+08:00"
+      "updated_at": "2026-12-30T11:59:49.741+08:00"
     },
     {
       "available_markets": [
@@ -3225,13 +3190,13 @@
             "condition": "0.0",
             "main": true,
             "odds": {
-              "A": 2.05,
-              "H": 1.74
+              "A": 1.99,
+              "H": 1.78
             }
           }
         ],
-        "status": "SELLINGSTOPPED",
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082599",
@@ -3251,7 +3216,7 @@
         "name_ch": "西班牙甲組聯賽",
         "name_en": "Spanish Division 1"
       },
-      "updated_at": "2026-12-31T19:30:00.923+08:00"
+      "updated_at": "2026-12-30T18:33:37.011+08:00"
     },
     {
       "available_markets": [
@@ -3279,8 +3244,8 @@
             }
           }
         ],
-        "status": "SELLINGSTOPPED",
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082328",
@@ -3300,7 +3265,7 @@
         "name_ch": "法國甲組聯賽",
         "name_en": "French Division 1"
       },
-      "updated_at": "2026-12-31T12:00:35.447+08:00"
+      "updated_at": "2026-12-31T09:37:40.521+08:00"
     },
     {
       "available_markets": [
@@ -3328,8 +3293,8 @@
             }
           }
         ],
-        "status": "SELLINGSTOPPED",
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50083158",
@@ -3349,7 +3314,7 @@
         "name_ch": "阿聯酋職業聯賽",
         "name_en": "UAE Pro League"
       },
-      "updated_at": "2026-12-31T22:51:44.831+08:00"
+      "updated_at": "2026-12-31T09:55:13.710+08:00"
     },
     {
       "available_markets": [
@@ -3376,7 +3341,7 @@
           "home": 1.91
         },
         "overround": 1.13467132,
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hdc": null,
       "hil": {
@@ -3406,8 +3371,8 @@
             }
           }
         ],
-        "status": "SELLINGSTOPPED",
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50083163",
       "home": {
@@ -3426,7 +3391,7 @@
         "name_ch": "卡塔爾王子盃",
         "name_en": "Qatar Amir Cup"
       },
-      "updated_at": "2026-12-31T19:30:00.923+08:00"
+      "updated_at": "2026-12-30T09:34:37.982+08:00"
     },
     {
       "available_markets": [
@@ -3454,8 +3419,8 @@
             }
           }
         ],
-        "status": "SELLINGSTOPPED",
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50083145",
@@ -3475,7 +3440,7 @@
         "name_ch": "沙特職業聯賽",
         "name_en": "Saudi Pro League"
       },
-      "updated_at": "2026-12-30T19:50:35.954+08:00"
+      "updated_at": "2026-12-30T11:54:00.687+08:00"
     },
     {
       "available_markets": [
@@ -3503,8 +3468,8 @@
             }
           }
         ],
-        "status": "SELLINGSTOPPED",
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082558",
@@ -3524,7 +3489,7 @@
         "name_ch": "意大利甲組聯賽",
         "name_en": "Italian Division 1"
       },
-      "updated_at": "2026-12-31T19:30:00.923+08:00"
+      "updated_at": "2026-12-31T09:37:40.430+08:00"
     },
     {
       "available_markets": [
@@ -3552,8 +3517,8 @@
             }
           }
         ],
-        "status": "SELLINGSTOPPED",
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082598",
@@ -3573,7 +3538,7 @@
         "name_ch": "西班牙甲組聯賽",
         "name_en": "Spanish Division 1"
       },
-      "updated_at": "2026-12-31T19:30:00.923+08:00"
+      "updated_at": "2026-12-30T18:33:36.970+08:00"
     },
     {
       "available_markets": [
@@ -3601,8 +3566,8 @@
             }
           }
         ],
-        "status": "SELLINGSTOPPED",
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082818",
@@ -3622,7 +3587,7 @@
         "name_ch": "英格蘭超級聯賽",
         "name_en": "English Premier League"
       },
-      "updated_at": "2026-12-31T19:30:00.923+08:00"
+      "updated_at": "2026-12-30T11:59:49.817+08:00"
     },
     {
       "available_markets": [
@@ -3650,7 +3615,7 @@
           "home": 2.25
         },
         "overround": 1.13227513,
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hdc": {
         "lines": [
@@ -3663,8 +3628,8 @@
             }
           }
         ],
-        "status": "SELLINGSTOPPED",
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hil": {
         "lines": [
@@ -3693,8 +3658,8 @@
             }
           }
         ],
-        "status": "SELLINGSTOPPED",
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082870",
       "home": {
@@ -3713,7 +3678,7 @@
         "name_ch": "法國乙組聯賽",
         "name_en": "French Division 2"
       },
-      "updated_at": "2026-12-31T19:30:00.923+08:00"
+      "updated_at": "2026-12-20T02:04:45.754+08:00"
     },
     {
       "available_markets": [
@@ -3740,7 +3705,7 @@
           "home": 2.42
         },
         "overround": 1.13292011,
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hdc": null,
       "hil": {
@@ -3770,8 +3735,8 @@
             }
           }
         ],
-        "status": "SELLINGSTOPPED",
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082871",
       "home": {
@@ -3790,7 +3755,7 @@
         "name_ch": "法國乙組聯賽",
         "name_en": "French Division 2"
       },
-      "updated_at": "2026-12-31T19:30:00.923+08:00"
+      "updated_at": "2026-12-20T02:04:45.900+08:00"
     },
     {
       "available_markets": [
@@ -3817,7 +3782,7 @@
           "home": 2.52
         },
         "overround": 1.13262918,
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hdc": null,
       "hil": {
@@ -3847,8 +3812,8 @@
             }
           }
         ],
-        "status": "SELLINGSTOPPED",
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082872",
       "home": {
@@ -3867,7 +3832,7 @@
         "name_ch": "法國乙組聯賽",
         "name_en": "French Division 2"
       },
-      "updated_at": "2026-12-31T19:30:00.923+08:00"
+      "updated_at": "2026-12-20T02:04:45.943+08:00"
     },
     {
       "available_markets": [
@@ -3894,7 +3859,7 @@
           "home": 2.44
         },
         "overround": 1.13202214,
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hdc": null,
       "hil": {
@@ -3924,8 +3889,8 @@
             }
           }
         ],
-        "status": "SELLINGSTOPPED",
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082873",
       "home": {
@@ -3944,7 +3909,7 @@
         "name_ch": "法國乙組聯賽",
         "name_en": "French Division 2"
       },
-      "updated_at": "2026-12-31T19:30:00.923+08:00"
+      "updated_at": "2026-12-20T02:04:46.079+08:00"
     },
     {
       "available_markets": [
@@ -3972,8 +3937,8 @@
             }
           }
         ],
-        "status": "SELLINGSTOPPED",
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082874",
@@ -3993,7 +3958,7 @@
         "name_ch": "法國乙組聯賽",
         "name_en": "French Division 2"
       },
-      "updated_at": "2026-12-31T19:30:00.923+08:00"
+      "updated_at": "2026-12-31T09:44:11.552+08:00"
     },
     {
       "available_markets": [
@@ -4020,7 +3985,7 @@
           "home": 2.76
         },
         "overround": 1.13266557,
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hdc": null,
       "hil": {
@@ -4050,8 +4015,8 @@
             }
           }
         ],
-        "status": "SELLINGSTOPPED",
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082875",
       "home": {
@@ -4070,7 +4035,7 @@
         "name_ch": "法國乙組聯賽",
         "name_en": "French Division 2"
       },
-      "updated_at": "2026-12-31T19:30:00.923+08:00"
+      "updated_at": "2026-12-20T02:04:46.255+08:00"
     },
     {
       "available_markets": [
@@ -4098,8 +4063,8 @@
             }
           }
         ],
-        "status": "SELLINGSTOPPED",
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082551",
@@ -4119,7 +4084,7 @@
         "name_ch": "意大利甲組聯賽",
         "name_en": "Italian Division 1"
       },
-      "updated_at": "2026-12-31T19:30:00.923+08:00"
+      "updated_at": "2026-12-31T09:37:40.824+08:00"
     },
     {
       "available_markets": [
@@ -4146,7 +4111,7 @@
           "home": 1.35
         },
         "overround": 1.1345892,
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hdc": null,
       "hil": {
@@ -4176,8 +4141,8 @@
             }
           }
         ],
-        "status": "SELLINGSTOPPED",
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082323",
       "home": {
@@ -4196,7 +4161,7 @@
         "name_ch": "法國甲組聯賽",
         "name_en": "French Division 1"
       },
-      "updated_at": "2026-12-31T12:00:35.447+08:00"
+      "updated_at": "2026-12-07T20:05:29.583+08:00"
     },
     {
       "available_markets": [
@@ -4223,7 +4188,7 @@
           "home": 1.65
         },
         "overround": 1.13273639,
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hdc": null,
       "hil": {
@@ -4253,8 +4218,8 @@
             }
           }
         ],
-        "status": "SELLINGSTOPPED",
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082324",
       "home": {
@@ -4273,7 +4238,7 @@
         "name_ch": "法國甲組聯賽",
         "name_en": "French Division 1"
       },
-      "updated_at": "2026-12-31T12:00:35.447+08:00"
+      "updated_at": "2026-12-07T20:06:10.799+08:00"
     },
     {
       "available_markets": [
@@ -4301,8 +4266,8 @@
             }
           }
         ],
-        "status": "SELLINGSTOPPED",
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082325",
@@ -4322,7 +4287,7 @@
         "name_ch": "法國甲組聯賽",
         "name_en": "French Division 1"
       },
-      "updated_at": "2026-12-31T12:00:35.447+08:00"
+      "updated_at": "2026-12-31T09:37:40.739+08:00"
     },
     {
       "available_markets": [
@@ -4350,8 +4315,8 @@
             }
           }
         ],
-        "status": "SELLINGSTOPPED",
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082326",
@@ -4371,7 +4336,7 @@
         "name_ch": "法國甲組聯賽",
         "name_en": "French Division 1"
       },
-      "updated_at": "2026-12-31T12:00:35.447+08:00"
+      "updated_at": "2026-12-31T09:37:40.780+08:00"
     },
     {
       "available_markets": [
@@ -4399,8 +4364,8 @@
             }
           }
         ],
-        "status": "SELLINGSTOPPED",
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082600",
@@ -4420,7 +4385,7 @@
         "name_ch": "西班牙甲組聯賽",
         "name_en": "Spanish Division 1"
       },
-      "updated_at": "2026-12-31T19:30:00.923+08:00"
+      "updated_at": "2026-12-30T18:33:36.794+08:00"
     },
     {
       "available_markets": [
@@ -4448,8 +4413,8 @@
             }
           }
         ],
-        "status": "SELLINGSTOPPED",
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082947",
@@ -4469,7 +4434,7 @@
         "name_ch": "葡萄牙超級聯賽",
         "name_en": "Portuguese Premier"
       },
-      "updated_at": "2026-12-31T19:30:00.923+08:00"
+      "updated_at": "2026-12-31T10:33:44.235+08:00"
     },
     {
       "available_markets": [
@@ -4497,8 +4462,8 @@
             }
           }
         ],
-        "status": "SELLINGSTOPPED",
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082887",
@@ -4518,7 +4483,7 @@
         "name_ch": "澳洲職業聯賽",
         "name_en": "A-League Men"
       },
-      "updated_at": "2026-12-31T19:30:00.923+08:00"
+      "updated_at": "2026-12-30T12:03:57.318+08:00"
     },
     {
       "available_markets": [
@@ -4546,8 +4511,8 @@
             }
           }
         ],
-        "status": "SELLINGSTOPPED",
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082557",
@@ -4567,7 +4532,7 @@
         "name_ch": "意大利甲組聯賽",
         "name_en": "Italian Division 1"
       },
-      "updated_at": "2026-12-31T19:30:00.923+08:00"
+      "updated_at": "2026-12-31T09:37:40.381+08:00"
     },
     {
       "available_markets": [
@@ -4595,8 +4560,8 @@
             }
           }
         ],
-        "status": "SELLINGSTOPPED",
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50083146",
@@ -4616,7 +4581,7 @@
         "name_ch": "蘇格蘭超級聯賽",
         "name_en": "Scottish Premier"
       },
-      "updated_at": "2026-12-31T19:30:00.923+08:00"
+      "updated_at": "2026-12-31T09:58:33.146+08:00"
     },
     {
       "available_markets": [
@@ -4644,8 +4609,8 @@
             }
           }
         ],
-        "status": "SELLINGSTOPPED",
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50083192",
@@ -4665,7 +4630,7 @@
         "name_ch": "泰國甲組聯賽",
         "name_en": "Thai League 1"
       },
-      "updated_at": "2026-12-31T19:30:00.923+08:00"
+      "updated_at": "2026-12-31T09:52:27.522+08:00"
     },
     {
       "available_markets": [
@@ -4693,8 +4658,8 @@
             }
           }
         ],
-        "status": "SELLINGSTOPPED",
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082597",
@@ -4714,7 +4679,7 @@
         "name_ch": "西班牙甲組聯賽",
         "name_en": "Spanish Division 1"
       },
-      "updated_at": "2026-12-31T19:30:00.923+08:00"
+      "updated_at": "2026-12-30T18:33:36.929+08:00"
     },
     {
       "available_markets": [
@@ -4742,8 +4707,8 @@
             }
           }
         ],
-        "status": "SELLINGSTOPPED",
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082364",
@@ -4763,7 +4728,7 @@
         "name_ch": "法國甲組聯賽",
         "name_en": "French Division 1"
       },
-      "updated_at": "2026-12-31T12:00:35.447+08:00"
+      "updated_at": "2026-12-31T09:37:40.286+08:00"
     },
     {
       "available_markets": [
@@ -4791,8 +4756,8 @@
             }
           }
         ],
-        "status": "SELLINGSTOPPED",
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082556",
@@ -4812,7 +4777,7 @@
         "name_ch": "意大利甲組聯賽",
         "name_en": "Italian Division 1"
       },
-      "updated_at": "2026-12-31T19:30:00.923+08:00"
+      "updated_at": "2026-12-31T09:37:40.333+08:00"
     },
     {
       "available_markets": [
@@ -4840,8 +4805,8 @@
             }
           }
         ],
-        "status": "SELLINGSTOPPED",
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082898",
@@ -4861,7 +4826,7 @@
         "name_ch": "意大利甲組聯賽",
         "name_en": "Italian Division 1"
       },
-      "updated_at": "2026-12-31T19:30:00.923+08:00"
+      "updated_at": "2026-12-31T09:37:40.911+08:00"
     },
     {
       "available_markets": [
@@ -4889,8 +4854,8 @@
             }
           }
         ],
-        "status": "SELLINGSTOPPED",
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50083151",
@@ -4910,7 +4875,7 @@
         "name_ch": "英格蘭超級聯賽",
         "name_en": "English Premier League"
       },
-      "updated_at": "2026-12-31T19:30:00.923+08:00"
+      "updated_at": "2026-12-30T11:59:49.564+08:00"
     },
     {
       "available_markets": [
@@ -4938,8 +4903,8 @@
             }
           }
         ],
-        "status": "SELLINGSTOPPED",
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082607",
@@ -4959,7 +4924,7 @@
         "name_ch": "西班牙甲組聯賽",
         "name_en": "Spanish Division 1"
       },
-      "updated_at": "2026-12-31T19:30:00.923+08:00"
+      "updated_at": "2026-12-30T18:33:36.752+08:00"
     },
     {
       "available_markets": [
@@ -4987,8 +4952,8 @@
             }
           }
         ],
-        "status": "SELLINGSTOPPED",
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082908",
@@ -5008,7 +4973,7 @@
         "name_ch": "葡萄牙超級聯賽",
         "name_en": "Portuguese Premier"
       },
-      "updated_at": "2026-12-31T19:30:00.923+08:00"
+      "updated_at": "2026-12-31T10:36:15.905+08:00"
     },
     {
       "available_markets": [
@@ -5036,8 +5001,8 @@
             }
           }
         ],
-        "status": "SELLINGSTOPPED",
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082329",
@@ -5057,7 +5022,7 @@
         "name_ch": "法國甲組聯賽",
         "name_en": "French Division 1"
       },
-      "updated_at": "2026-12-31T12:00:35.447+08:00"
+      "updated_at": "2026-12-31T09:37:40.561+08:00"
     },
     {
       "available_markets": [
@@ -5085,8 +5050,8 @@
             }
           }
         ],
-        "status": "SELLINGSTOPPED",
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082330",
@@ -5106,7 +5071,7 @@
         "name_ch": "法國甲組聯賽",
         "name_en": "French Division 1"
       },
-      "updated_at": "2026-12-31T12:00:35.447+08:00"
+      "updated_at": "2026-12-31T09:37:40.650+08:00"
     },
     {
       "available_markets": [
@@ -5134,8 +5099,8 @@
             }
           }
         ],
-        "status": "SELLINGSTOPPED",
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50083149",
@@ -5155,7 +5120,7 @@
         "name_ch": "英格蘭超級聯賽",
         "name_en": "English Premier League"
       },
-      "updated_at": "2026-12-30T19:30:00.767+08:00"
+      "updated_at": "2026-12-30T11:59:49.516+08:00"
     },
     {
       "available_markets": [
@@ -5183,8 +5148,8 @@
             }
           }
         ],
-        "status": "SELLINGSTOPPED",
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082567",
@@ -5204,7 +5169,7 @@
         "name_ch": "意大利甲組聯賽",
         "name_en": "Italian Division 1"
       },
-      "updated_at": "2026-12-31T19:30:00.923+08:00"
+      "updated_at": "2026-12-31T09:37:41.000+08:00"
     },
     {
       "available_markets": [
@@ -5232,8 +5197,8 @@
             }
           }
         ],
-        "status": "SELLINGSTOPPED",
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082604",
@@ -5253,7 +5218,7 @@
         "name_ch": "西班牙甲組聯賽",
         "name_en": "Spanish Division 1"
       },
-      "updated_at": "2026-12-31T19:30:00.923+08:00"
+      "updated_at": "2026-12-30T18:33:36.710+08:00"
     },
     {
       "available_markets": [
@@ -5281,8 +5246,8 @@
             }
           }
         ],
-        "status": "SELLINGSTOPPED",
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082605",
@@ -5302,7 +5267,7 @@
         "name_ch": "西班牙甲組聯賽",
         "name_en": "Spanish Division 1"
       },
-      "updated_at": "2026-12-31T19:30:00.923+08:00"
+      "updated_at": "2026-12-30T18:36:35.122+08:00"
     },
     {
       "available_markets": [
@@ -5330,8 +5295,8 @@
             }
           }
         ],
-        "status": "SELLINGSTOPPED",
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082327",
@@ -5351,7 +5316,7 @@
         "name_ch": "法國甲組聯賽",
         "name_en": "French Division 1"
       },
-      "updated_at": "2026-12-31T12:00:35.447+08:00"
+      "updated_at": "2026-12-31T09:37:40.869+08:00"
     },
     {
       "available_markets": [
@@ -5379,8 +5344,8 @@
             }
           }
         ],
-        "status": "SELLINGSTOPPED",
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082564",
@@ -5400,7 +5365,7 @@
         "name_ch": "意大利甲組聯賽",
         "name_en": "Italian Division 1"
       },
-      "updated_at": "2026-12-31T19:30:00.923+08:00"
+      "updated_at": "2026-12-31T09:37:40.953+08:00"
     },
     {
       "available_markets": [
@@ -5428,8 +5393,8 @@
             }
           }
         ],
-        "status": "SELLINGSTOPPED",
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082601",
@@ -5449,7 +5414,7 @@
         "name_ch": "西班牙甲組聯賽",
         "name_en": "Spanish Division 1"
       },
-      "updated_at": "2026-12-31T19:30:00.923+08:00"
+      "updated_at": "2026-12-30T18:33:36.835+08:00"
     },
     {
       "available_markets": [
@@ -5477,8 +5442,8 @@
             }
           }
         ],
-        "status": "SELLINGSTOPPED",
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082922",
@@ -5498,7 +5463,7 @@
         "name_ch": "葡萄牙超級聯賽",
         "name_en": "Portuguese Premier"
       },
-      "updated_at": "2026-12-31T19:30:00.923+08:00"
+      "updated_at": "2026-12-31T10:36:30.215+08:00"
     },
     {
       "available_markets": [
@@ -5526,8 +5491,8 @@
             }
           }
         ],
-        "status": "SELLINGSTOPPED",
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50083221",
@@ -5547,7 +5512,7 @@
         "name_ch": "埃及超級聯賽",
         "name_en": "Egyptian Premier League"
       },
-      "updated_at": "2026-12-31T19:30:00.923+08:00"
+      "updated_at": "2026-12-31T09:59:08.743+08:00"
     },
     {
       "available_markets": [
@@ -5575,8 +5540,8 @@
             }
           }
         ],
-        "status": "SELLINGSTOPPED",
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50083202",
@@ -5596,7 +5561,7 @@
         "name_ch": "西班牙甲組聯賽",
         "name_en": "Spanish Division 1"
       },
-      "updated_at": "2026-12-31T19:30:00.923+08:00"
+      "updated_at": "2026-12-30T18:33:37.057+08:00"
     },
     {
       "available_markets": [
@@ -5624,8 +5589,8 @@
             }
           }
         ],
-        "status": "SELLINGSTOPPED",
-        "updated_at": "2027-01-01T04:00:02.148+08:00"
+        "status": "SELLINGSTARTED",
+        "updated_at": "2027-01-01T08:00:02.637+08:00"
       },
       "hil": null,
       "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50082966",
@@ -5645,7 +5610,7 @@
         "name_ch": "葡萄牙超級聯賽",
         "name_en": "Portuguese Premier"
       },
-      "updated_at": "2026-12-31T19:30:00.923+08:00"
+      "updated_at": "2026-12-31T10:36:45.706+08:00"
     }
   ],
   "odds_types": [
