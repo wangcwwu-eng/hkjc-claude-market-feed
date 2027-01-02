@@ -1,6 +1,6 @@
 {
-  "frozen_at_hkt": "2027-01-02T03:18:38.487082+08:00",
-  "frozen_at_utc": "2027-01-01T19:18:38.487082+00:00",
+  "frozen_at_hkt": "2027-01-02T08:47:48.131410+08:00",
+  "frozen_at_utc": "2027-01-02T00:47:48.131410+00:00",
   "independence_contract": {
     "contains_betting_selections": false,
     "contains_c2": false,
@@ -9,58 +9,9 @@
     "contains_model_predictions": false,
     "contains_pps": false
   },
-  "market_payload_sha256": "611eafce9916873fa940ad6170b587affa1885cdd44097367d96765e4d14d06f",
-  "match_count": 93,
+  "market_payload_sha256": "3e4a27473f03531d4421c4b13448dfd4eda02b26f7b10b247599a55c23994a94",
+  "match_count": 92,
   "matches": [
-    {
-      "available_markets": [
-        "HDC"
-      ],
-      "away": {
-        "id": "50001138",
-        "name_ch": "愛華頓",
-        "name_en": "Everton"
-      },
-      "crs_available": false,
-      "front_end_id": "FB1063",
-      "had": {
-        "odds": {},
-        "updated_at": null
-      },
-      "hdc": {
-        "lines": [
-          {
-            "condition": "-0.5/-1.0",
-            "main": true,
-            "odds": {
-              "A": 1.78,
-              "H": 2.02
-            }
-          }
-        ],
-        "status": "SELLINGSTARTED",
-        "updated_at": "2027-01-01T08:00:02.637+08:00"
-      },
-      "hil": null,
-      "hkjc_all_odds_url": "https://bet.hkjc.com/ch/football/allodds/50083123",
-      "home": {
-        "id": "50001887",
-        "name_ch": "列斯聯",
-        "name_en": "Leeds"
-      },
-      "id": "50083123",
-      "kickoff": "2027-01-02T04:00:00.000+08:00",
-      "match_date": "2027-01-02+08:00",
-      "status": "PREEVENT",
-      "tournament": {
-        "code": "EPL",
-        "front_end_id": "FB1589",
-        "id": "50071337",
-        "name_ch": "英格蘭超級聯賽",
-        "name_en": "English Premier League"
-      },
-      "updated_at": "2026-12-30T11:59:49.854+08:00"
-    },
     {
       "available_markets": [
         "HDC"
@@ -82,8 +33,8 @@
             "condition": "-0.5/-1.0",
             "main": true,
             "odds": {
-              "A": 1.74,
-              "H": 2.05
+              "A": 1.81,
+              "H": 1.96
             }
           }
         ],
@@ -108,7 +59,7 @@
         "name_ch": "澳洲職業聯賽",
         "name_en": "A-League Men"
       },
-      "updated_at": "2026-12-30T12:03:57.209+08:00"
+      "updated_at": "2026-12-30T12:03:57.279+08:00"
     },
     {
       "available_markets": [
@@ -157,7 +108,7 @@
         "name_ch": "女子澳洲職業聯賽",
         "name_en": "A-League Women"
       },
-      "updated_at": "2026-12-30T18:33:06.154+08:00"
+      "updated_at": "2026-12-31T12:00:07.266+08:00"
     },
     {
       "available_markets": [
@@ -177,8 +128,16 @@
       "hdc": {
         "lines": [
           {
-            "condition": "0.0/-0.5",
+            "condition": "0.0",
             "main": true,
+            "odds": {
+              "A": 1.98,
+              "H": 1.73
+            }
+          },
+          {
+            "condition": "0.0/-0.5",
+            "main": false,
             "odds": {
               "A": 1.65,
               "H": 2.1
@@ -206,7 +165,7 @@
         "name_ch": "女子澳洲職業聯賽",
         "name_en": "A-League Women"
       },
-      "updated_at": "2026-12-30T18:33:06.192+08:00"
+      "updated_at": "2026-12-31T22:54:27.185+08:00"
     },
     {
       "available_markets": [
@@ -255,7 +214,7 @@
         "name_ch": "女子澳洲職業聯賽",
         "name_en": "A-League Women"
       },
-      "updated_at": "2026-12-30T18:33:06.227+08:00"
+      "updated_at": "2026-12-31T22:54:27.185+08:00"
     },
     {
       "available_markets": [
@@ -278,8 +237,8 @@
             "condition": "-0.5/-1.0",
             "main": true,
             "odds": {
-              "A": 1.89,
-              "H": 1.87
+              "A": 1.93,
+              "H": 1.83
             }
           }
         ],
@@ -304,7 +263,7 @@
         "name_ch": "澳洲職業聯賽",
         "name_en": "A-League Men"
       },
-      "updated_at": "2026-12-30T12:03:57.144+08:00"
+      "updated_at": "2026-12-31T19:30:00.923+08:00"
     },
     {
       "available_markets": [
@@ -353,7 +312,7 @@
         "name_ch": "意大利甲組聯賽",
         "name_en": "Italian Division 1"
       },
-      "updated_at": "2026-12-31T09:37:40.602+08:00"
+      "updated_at": "2026-12-31T19:30:00.923+08:00"
     },
     {
       "available_markets": [
@@ -376,8 +335,8 @@
             "condition": "-0.5/-1.0",
             "main": true,
             "odds": {
-              "A": 1.74,
-              "H": 2.05
+              "A": 1.77,
+              "H": 2.0
             }
           }
         ],
@@ -402,7 +361,7 @@
         "name_ch": "英格蘭超級聯賽",
         "name_en": "English Premier League"
       },
-      "updated_at": "2026-12-30T11:59:49.648+08:00"
+      "updated_at": "2026-12-31T19:30:00.923+08:00"
     },
     {
       "available_markets": [
@@ -425,8 +384,8 @@
             "condition": "0.0/+0.5",
             "main": true,
             "odds": {
-              "A": 1.9,
-              "H": 1.86
+              "A": 1.92,
+              "H": 1.84
             }
           }
         ],
@@ -451,7 +410,7 @@
         "name_ch": "蘇格蘭超級聯賽",
         "name_en": "Scottish Premier"
       },
-      "updated_at": "2026-12-31T09:58:06.258+08:00"
+      "updated_at": "2026-12-31T19:30:00.923+08:00"
     },
     {
       "available_markets": [
@@ -500,7 +459,7 @@
         "name_ch": "阿聯酋職業聯賽",
         "name_en": "UAE Pro League"
       },
-      "updated_at": "2026-12-31T09:54:34.902+08:00"
+      "updated_at": "2026-12-31T22:51:44.831+08:00"
     },
     {
       "available_markets": [
@@ -577,7 +536,7 @@
         "name_ch": "阿聯酋職業聯賽",
         "name_en": "UAE Pro League"
       },
-      "updated_at": "2026-12-28T15:52:59.856+08:00"
+      "updated_at": "2026-12-31T22:51:44.831+08:00"
     },
     {
       "available_markets": [
@@ -600,8 +559,8 @@
             "condition": "+0.5/+1.0",
             "main": true,
             "odds": {
-              "A": 1.8,
-              "H": 1.97
+              "A": 1.78,
+              "H": 1.99
             }
           }
         ],
@@ -626,7 +585,7 @@
         "name_ch": "西班牙甲組聯賽",
         "name_en": "Spanish Division 1"
       },
-      "updated_at": "2026-12-30T18:33:36.881+08:00"
+      "updated_at": "2026-12-31T19:30:00.923+08:00"
     },
     {
       "available_markets": [
@@ -675,7 +634,7 @@
         "name_ch": "西班牙乙組聯賽",
         "name_en": "Spanish Division 2"
       },
-      "updated_at": "2026-12-31T09:49:06.584+08:00"
+      "updated_at": "2027-01-01T19:30:01.239+08:00"
     },
     {
       "available_markets": [
@@ -752,7 +711,7 @@
         "name_ch": "卡塔爾王子盃",
         "name_en": "Qatar Amir Cup"
       },
-      "updated_at": "2026-12-30T09:34:16.221+08:00"
+      "updated_at": "2026-12-31T19:30:00.923+08:00"
     },
     {
       "available_markets": [
@@ -801,7 +760,7 @@
         "name_ch": "沙特職業聯賽",
         "name_en": "Saudi Pro League"
       },
-      "updated_at": "2026-12-30T11:53:39.246+08:00"
+      "updated_at": "2026-12-30T19:50:35.954+08:00"
     },
     {
       "available_markets": [
@@ -850,7 +809,7 @@
         "name_ch": "意大利甲組聯賽",
         "name_en": "Italian Division 1"
       },
-      "updated_at": "2026-12-31T09:37:40.695+08:00"
+      "updated_at": "2026-12-31T19:30:00.923+08:00"
     },
     {
       "available_markets": [
@@ -899,7 +858,7 @@
         "name_ch": "意大利甲組聯賽",
         "name_en": "Italian Division 1"
       },
-      "updated_at": "2026-12-31T09:37:40.477+08:00"
+      "updated_at": "2026-12-31T19:30:00.923+08:00"
     },
     {
       "available_markets": [
@@ -976,7 +935,7 @@
         "name_ch": "沙特職業聯賽",
         "name_en": "Saudi Pro League"
       },
-      "updated_at": "2026-12-26T23:48:35.170+08:00"
+      "updated_at": "2026-12-30T19:50:35.954+08:00"
     },
     {
       "available_markets": [
@@ -999,8 +958,8 @@
             "condition": "-2.0",
             "main": true,
             "odds": {
-              "A": 1.79,
-              "H": 1.98
+              "A": 1.84,
+              "H": 1.92
             }
           }
         ],
@@ -1025,7 +984,7 @@
         "name_ch": "英格蘭超級聯賽",
         "name_en": "English Premier League"
       },
-      "updated_at": "2026-12-30T11:59:49.606+08:00"
+      "updated_at": "2026-12-31T19:30:00.923+08:00"
     },
     {
       "available_markets": [
@@ -1074,7 +1033,7 @@
         "name_ch": "英格蘭超級聯賽",
         "name_en": "English Premier League"
       },
-      "updated_at": "2026-12-30T11:59:49.780+08:00"
+      "updated_at": "2026-12-31T19:30:00.923+08:00"
     },
     {
       "available_markets": [
@@ -1151,7 +1110,7 @@
         "name_ch": "英格蘭乙組聯賽",
         "name_en": "English League 2"
       },
-      "updated_at": "2026-12-27T00:25:12.618+08:00"
+      "updated_at": "2027-01-01T19:30:01.239+08:00"
     },
     {
       "available_markets": [
@@ -1228,7 +1187,7 @@
         "name_ch": "英格蘭乙組聯賽",
         "name_en": "English League 2"
       },
-      "updated_at": "2026-12-27T00:30:12.194+08:00"
+      "updated_at": "2027-01-01T19:30:01.239+08:00"
     },
     {
       "available_markets": [
@@ -1305,7 +1264,7 @@
         "name_ch": "蘇格蘭超級聯賽",
         "name_en": "Scottish Premier"
       },
-      "updated_at": "2026-12-27T00:48:49.988+08:00"
+      "updated_at": "2027-01-01T14:28:45.936+08:00"
     },
     {
       "available_markets": [
@@ -1382,7 +1341,7 @@
         "name_ch": "蘇格蘭超級聯賽",
         "name_en": "Scottish Premier"
       },
-      "updated_at": "2026-12-27T00:50:12.186+08:00"
+      "updated_at": "2027-01-01T14:28:45.936+08:00"
     },
     {
       "available_markets": [
@@ -1459,7 +1418,7 @@
         "name_ch": "蘇格蘭超級聯賽",
         "name_en": "Scottish Premier"
       },
-      "updated_at": "2026-12-27T00:51:01.408+08:00"
+      "updated_at": "2027-01-01T14:28:45.936+08:00"
     },
     {
       "available_markets": [
@@ -1479,8 +1438,16 @@
       "hdc": {
         "lines": [
           {
-            "condition": "-0.5/-1.0",
+            "condition": "-1.0",
             "main": true,
+            "odds": {
+              "A": 1.85,
+              "H": 1.91
+            }
+          },
+          {
+            "condition": "-0.5/-1.0",
+            "main": false,
             "odds": {
               "A": 2.02,
               "H": 1.76
@@ -1508,7 +1475,7 @@
         "name_ch": "英格蘭超級聯賽",
         "name_en": "English Premier League"
       },
-      "updated_at": "2026-12-30T11:59:49.698+08:00"
+      "updated_at": "2026-12-31T19:30:00.923+08:00"
     },
     {
       "available_markets": [
@@ -1531,8 +1498,8 @@
             "condition": "-2.0/-2.5",
             "main": true,
             "odds": {
-              "A": 1.77,
-              "H": 2.0
+              "A": 1.82,
+              "H": 1.95
             }
           }
         ],
@@ -1557,7 +1524,7 @@
         "name_ch": "英格蘭超級聯賽",
         "name_en": "English Premier League"
       },
-      "updated_at": "2026-12-30T11:59:49.467+08:00"
+      "updated_at": "2026-12-31T19:30:00.923+08:00"
     },
     {
       "available_markets": [
@@ -1606,7 +1573,7 @@
         "name_ch": "英格蘭超級聯賽",
         "name_en": "English Premier League"
       },
-      "updated_at": "2026-12-30T11:59:49.741+08:00"
+      "updated_at": "2026-12-31T19:30:00.923+08:00"
     },
     {
       "available_markets": [
@@ -1683,7 +1650,7 @@
         "name_ch": "英格蘭甲組聯賽",
         "name_en": "English League 1"
       },
-      "updated_at": "2026-12-27T02:02:25.307+08:00"
+      "updated_at": "2027-01-01T19:30:01.239+08:00"
     },
     {
       "available_markets": [
@@ -1760,7 +1727,7 @@
         "name_ch": "英格蘭甲組聯賽",
         "name_en": "English League 1"
       },
-      "updated_at": "2026-12-27T02:05:26.863+08:00"
+      "updated_at": "2027-01-01T19:30:01.239+08:00"
     },
     {
       "available_markets": [
@@ -1837,7 +1804,7 @@
         "name_ch": "英格蘭甲組聯賽",
         "name_en": "English League 1"
       },
-      "updated_at": "2026-12-27T02:05:59.360+08:00"
+      "updated_at": "2027-01-01T19:30:01.239+08:00"
     },
     {
       "available_markets": [
@@ -1886,7 +1853,7 @@
         "name_ch": "西班牙甲組聯賽",
         "name_en": "Spanish Division 1"
       },
-      "updated_at": "2026-12-30T18:33:37.011+08:00"
+      "updated_at": "2026-12-31T19:30:00.923+08:00"
     },
     {
       "available_markets": [
@@ -1963,7 +1930,7 @@
         "name_ch": "西班牙乙組聯賽",
         "name_en": "Spanish Division 2"
       },
-      "updated_at": "2026-12-19T23:19:36.154+08:00"
+      "updated_at": "2027-01-01T19:30:01.239+08:00"
     },
     {
       "available_markets": [
@@ -2012,7 +1979,7 @@
         "name_ch": "法國甲組聯賽",
         "name_en": "French Division 1"
       },
-      "updated_at": "2026-12-31T09:37:40.521+08:00"
+      "updated_at": "2026-12-31T12:00:35.447+08:00"
     },
     {
       "available_markets": [
@@ -2061,7 +2028,7 @@
         "name_ch": "阿聯酋職業聯賽",
         "name_en": "UAE Pro League"
       },
-      "updated_at": "2026-12-31T09:55:13.710+08:00"
+      "updated_at": "2026-12-31T22:51:44.831+08:00"
     },
     {
       "available_markets": [
@@ -2138,7 +2105,7 @@
         "name_ch": "卡塔爾王子盃",
         "name_en": "Qatar Amir Cup"
       },
-      "updated_at": "2026-12-30T09:34:37.982+08:00"
+      "updated_at": "2026-12-31T19:30:00.923+08:00"
     },
     {
       "available_markets": [
@@ -2187,7 +2154,7 @@
         "name_ch": "沙特職業聯賽",
         "name_en": "Saudi Pro League"
       },
-      "updated_at": "2026-12-30T11:54:00.687+08:00"
+      "updated_at": "2026-12-30T19:50:35.954+08:00"
     },
     {
       "available_markets": [
@@ -2236,7 +2203,7 @@
         "name_ch": "意大利甲組聯賽",
         "name_en": "Italian Division 1"
       },
-      "updated_at": "2026-12-31T09:37:40.430+08:00"
+      "updated_at": "2026-12-31T19:30:00.923+08:00"
     },
     {
       "available_markets": [
@@ -2285,7 +2252,7 @@
         "name_ch": "西班牙甲組聯賽",
         "name_en": "Spanish Division 1"
       },
-      "updated_at": "2026-12-30T18:33:36.970+08:00"
+      "updated_at": "2026-12-31T19:30:00.923+08:00"
     },
     {
       "available_markets": [
@@ -2334,7 +2301,7 @@
         "name_ch": "英格蘭超級聯賽",
         "name_en": "English Premier League"
       },
-      "updated_at": "2026-12-30T11:59:49.817+08:00"
+      "updated_at": "2026-12-31T19:30:00.923+08:00"
     },
     {
       "available_markets": [
@@ -2411,7 +2378,7 @@
         "name_ch": "西班牙乙組聯賽",
         "name_en": "Spanish Division 2"
       },
-      "updated_at": "2026-12-20T01:34:43.972+08:00"
+      "updated_at": "2027-01-01T19:30:01.239+08:00"
     },
     {
       "available_markets": [
@@ -2502,7 +2469,7 @@
         "name_ch": "法國乙組聯賽",
         "name_en": "French Division 2"
       },
-      "updated_at": "2026-12-20T02:04:45.754+08:00"
+      "updated_at": "2026-12-31T19:30:00.923+08:00"
     },
     {
       "available_markets": [
@@ -2579,7 +2546,7 @@
         "name_ch": "法國乙組聯賽",
         "name_en": "French Division 2"
       },
-      "updated_at": "2026-12-20T02:04:45.900+08:00"
+      "updated_at": "2026-12-31T19:30:00.923+08:00"
     },
     {
       "available_markets": [
@@ -2656,7 +2623,7 @@
         "name_ch": "法國乙組聯賽",
         "name_en": "French Division 2"
       },
-      "updated_at": "2026-12-20T02:04:45.943+08:00"
+      "updated_at": "2026-12-31T19:30:00.923+08:00"
     },
     {
       "available_markets": [
@@ -2733,7 +2700,7 @@
         "name_ch": "法國乙組聯賽",
         "name_en": "French Division 2"
       },
-      "updated_at": "2026-12-20T02:04:46.079+08:00"
+      "updated_at": "2026-12-31T19:30:00.923+08:00"
     },
     {
       "available_markets": [
@@ -2782,7 +2749,7 @@
         "name_ch": "法國乙組聯賽",
         "name_en": "French Division 2"
       },
-      "updated_at": "2026-12-31T09:44:11.552+08:00"
+      "updated_at": "2026-12-31T19:30:00.923+08:00"
     },
     {
       "available_markets": [
@@ -2859,7 +2826,7 @@
         "name_ch": "法國乙組聯賽",
         "name_en": "French Division 2"
       },
-      "updated_at": "2026-12-20T02:04:46.255+08:00"
+      "updated_at": "2026-12-31T19:30:00.923+08:00"
     },
     {
       "available_markets": [
@@ -2908,7 +2875,7 @@
         "name_ch": "意大利甲組聯賽",
         "name_en": "Italian Division 1"
       },
-      "updated_at": "2026-12-31T09:37:40.824+08:00"
+      "updated_at": "2026-12-31T19:30:00.923+08:00"
     },
     {
       "available_markets": [
@@ -2985,7 +2952,7 @@
         "name_ch": "法國甲組聯賽",
         "name_en": "French Division 1"
       },
-      "updated_at": "2026-12-07T20:05:29.583+08:00"
+      "updated_at": "2026-12-31T12:00:35.447+08:00"
     },
     {
       "available_markets": [
@@ -3062,7 +3029,7 @@
         "name_ch": "法國甲組聯賽",
         "name_en": "French Division 1"
       },
-      "updated_at": "2026-12-07T20:06:10.799+08:00"
+      "updated_at": "2026-12-31T12:00:35.447+08:00"
     },
     {
       "available_markets": [
@@ -3111,7 +3078,7 @@
         "name_ch": "法國甲組聯賽",
         "name_en": "French Division 1"
       },
-      "updated_at": "2026-12-31T09:37:40.739+08:00"
+      "updated_at": "2026-12-31T12:00:35.447+08:00"
     },
     {
       "available_markets": [
@@ -3160,7 +3127,7 @@
         "name_ch": "法國甲組聯賽",
         "name_en": "French Division 1"
       },
-      "updated_at": "2026-12-31T09:37:40.780+08:00"
+      "updated_at": "2026-12-31T12:00:35.447+08:00"
     },
     {
       "available_markets": [
@@ -3209,7 +3176,7 @@
         "name_ch": "西班牙甲組聯賽",
         "name_en": "Spanish Division 1"
       },
-      "updated_at": "2026-12-30T18:33:36.794+08:00"
+      "updated_at": "2026-12-31T19:30:00.923+08:00"
     },
     {
       "available_markets": [
@@ -3258,7 +3225,7 @@
         "name_ch": "葡萄牙超級聯賽",
         "name_en": "Portuguese Premier"
       },
-      "updated_at": "2026-12-31T10:33:44.235+08:00"
+      "updated_at": "2026-12-31T19:30:00.923+08:00"
     },
     {
       "available_markets": [
@@ -3307,7 +3274,7 @@
         "name_ch": "澳洲職業聯賽",
         "name_en": "A-League Men"
       },
-      "updated_at": "2026-12-30T12:03:57.318+08:00"
+      "updated_at": "2026-12-31T19:30:00.923+08:00"
     },
     {
       "available_markets": [
@@ -3356,7 +3323,7 @@
         "name_ch": "意大利甲組聯賽",
         "name_en": "Italian Division 1"
       },
-      "updated_at": "2026-12-31T09:37:40.381+08:00"
+      "updated_at": "2026-12-31T19:30:00.923+08:00"
     },
     {
       "available_markets": [
@@ -3405,7 +3372,7 @@
         "name_ch": "蘇格蘭超級聯賽",
         "name_en": "Scottish Premier"
       },
-      "updated_at": "2026-12-31T09:58:33.146+08:00"
+      "updated_at": "2026-12-31T19:30:00.923+08:00"
     },
     {
       "available_markets": [
@@ -3454,7 +3421,7 @@
         "name_ch": "泰國甲組聯賽",
         "name_en": "Thai League 1"
       },
-      "updated_at": "2026-12-31T09:52:27.522+08:00"
+      "updated_at": "2026-12-31T19:30:00.923+08:00"
     },
     {
       "available_markets": [
@@ -3503,7 +3470,7 @@
         "name_ch": "西班牙甲組聯賽",
         "name_en": "Spanish Division 1"
       },
-      "updated_at": "2026-12-30T18:33:36.929+08:00"
+      "updated_at": "2026-12-31T19:30:00.923+08:00"
     },
     {
       "available_markets": [
@@ -3580,7 +3547,7 @@
         "name_ch": "西班牙乙組聯賽",
         "name_en": "Spanish Division 2"
       },
-      "updated_at": "2026-12-20T21:00:47.248+08:00"
+      "updated_at": "2027-01-01T19:30:01.239+08:00"
     },
     {
       "available_markets": [
@@ -3629,7 +3596,7 @@
         "name_ch": "法國甲組聯賽",
         "name_en": "French Division 1"
       },
-      "updated_at": "2026-12-31T09:37:40.286+08:00"
+      "updated_at": "2026-12-31T12:00:35.447+08:00"
     },
     {
       "available_markets": [
@@ -3678,7 +3645,7 @@
         "name_ch": "意大利甲組聯賽",
         "name_en": "Italian Division 1"
       },
-      "updated_at": "2026-12-31T09:37:40.333+08:00"
+      "updated_at": "2026-12-31T19:30:00.923+08:00"
     },
     {
       "available_markets": [
@@ -3727,7 +3694,7 @@
         "name_ch": "意大利甲組聯賽",
         "name_en": "Italian Division 1"
       },
-      "updated_at": "2026-12-31T09:37:40.911+08:00"
+      "updated_at": "2026-12-31T19:30:00.923+08:00"
     },
     {
       "available_markets": [
@@ -3776,7 +3743,7 @@
         "name_ch": "英格蘭超級聯賽",
         "name_en": "English Premier League"
       },
-      "updated_at": "2026-12-30T11:59:49.564+08:00"
+      "updated_at": "2026-12-31T19:30:00.923+08:00"
     },
     {
       "available_markets": [
@@ -3867,7 +3834,7 @@
         "name_ch": "蘇格蘭超級聯賽",
         "name_en": "Scottish Premier"
       },
-      "updated_at": "2026-12-27T01:46:03.361+08:00"
+      "updated_at": "2027-01-01T14:28:45.936+08:00"
     },
     {
       "available_markets": [
@@ -3916,7 +3883,7 @@
         "name_ch": "西班牙甲組聯賽",
         "name_en": "Spanish Division 1"
       },
-      "updated_at": "2026-12-30T18:33:36.752+08:00"
+      "updated_at": "2026-12-31T19:30:00.923+08:00"
     },
     {
       "available_markets": [
@@ -3993,7 +3960,7 @@
         "name_ch": "西班牙乙組聯賽",
         "name_en": "Spanish Division 2"
       },
-      "updated_at": "2026-12-20T23:15:54.859+08:00"
+      "updated_at": "2027-01-01T19:30:01.239+08:00"
     },
     {
       "available_markets": [
@@ -4010,16 +3977,16 @@
       "front_end_id": "FB1164",
       "had": {
         "no_vig_prob": {
-          "away": 0.29604613,
-          "draw": 0.27569296,
-          "home": 0.42826091
+          "away": 0.29738657,
+          "draw": 0.27176557,
+          "home": 0.43084786
         },
         "odds": {
-          "away": 2.98,
-          "draw": 3.2,
-          "home": 2.06
+          "away": 2.97,
+          "draw": 3.25,
+          "home": 2.05
         },
-        "overround": 1.13350736,
+        "overround": 1.13219752,
         "updated_at": "2027-01-01T19:30:01.239+08:00"
       },
       "hdc": null,
@@ -4029,24 +3996,24 @@
             "condition": "2.5",
             "main": true,
             "odds": {
-              "H": 1.81,
-              "L": 1.89
+              "H": 1.76,
+              "L": 1.94
             }
           },
           {
             "condition": "2.5/3.0",
             "main": false,
             "odds": {
-              "H": 2.0,
-              "L": 1.72
+              "H": 1.93,
+              "L": 1.77
             }
           },
           {
             "condition": "3.5",
             "main": false,
             "odds": {
-              "H": 2.98,
-              "L": 1.33
+              "H": 2.85,
+              "L": 1.36
             }
           }
         ],
@@ -4070,7 +4037,7 @@
         "name_ch": "葡萄牙盃",
         "name_en": "Portuguese Cup"
       },
-      "updated_at": "2026-12-28T11:02:19.590+08:00"
+      "updated_at": "2027-01-01T19:30:01.239+08:00"
     },
     {
       "available_markets": [
@@ -4119,7 +4086,7 @@
         "name_ch": "葡萄牙超級聯賽",
         "name_en": "Portuguese Premier"
       },
-      "updated_at": "2026-12-31T10:36:15.905+08:00"
+      "updated_at": "2026-12-31T19:30:00.923+08:00"
     },
     {
       "available_markets": [
@@ -4168,7 +4135,7 @@
         "name_ch": "法國甲組聯賽",
         "name_en": "French Division 1"
       },
-      "updated_at": "2026-12-31T09:37:40.561+08:00"
+      "updated_at": "2026-12-31T12:00:35.447+08:00"
     },
     {
       "available_markets": [
@@ -4217,7 +4184,7 @@
         "name_ch": "法國甲組聯賽",
         "name_en": "French Division 1"
       },
-      "updated_at": "2026-12-31T09:37:40.650+08:00"
+      "updated_at": "2026-12-31T12:00:35.447+08:00"
     },
     {
       "available_markets": [
@@ -4266,7 +4233,7 @@
         "name_ch": "英格蘭超級聯賽",
         "name_en": "English Premier League"
       },
-      "updated_at": "2026-12-30T11:59:49.516+08:00"
+      "updated_at": "2026-12-30T19:30:00.767+08:00"
     },
     {
       "available_markets": [
@@ -4315,7 +4282,7 @@
         "name_ch": "意大利甲組聯賽",
         "name_en": "Italian Division 1"
       },
-      "updated_at": "2026-12-31T09:37:41.000+08:00"
+      "updated_at": "2026-12-31T19:30:00.923+08:00"
     },
     {
       "available_markets": [
@@ -4364,7 +4331,7 @@
         "name_ch": "西班牙甲組聯賽",
         "name_en": "Spanish Division 1"
       },
-      "updated_at": "2026-12-30T18:33:36.710+08:00"
+      "updated_at": "2026-12-31T19:30:00.923+08:00"
     },
     {
       "available_markets": [
@@ -4413,7 +4380,7 @@
         "name_ch": "西班牙甲組聯賽",
         "name_en": "Spanish Division 1"
       },
-      "updated_at": "2026-12-30T18:36:35.122+08:00"
+      "updated_at": "2026-12-31T19:30:00.923+08:00"
     },
     {
       "available_markets": [
@@ -4490,7 +4457,7 @@
         "name_ch": "西班牙乙組聯賽",
         "name_en": "Spanish Division 2"
       },
-      "updated_at": "2026-12-21T01:31:01.532+08:00"
+      "updated_at": "2027-01-01T19:30:01.239+08:00"
     },
     {
       "available_markets": [
@@ -4567,7 +4534,7 @@
         "name_ch": "西班牙乙組聯賽",
         "name_en": "Spanish Division 2"
       },
-      "updated_at": "2026-12-21T01:31:01.620+08:00"
+      "updated_at": "2027-01-01T19:30:01.239+08:00"
     },
     {
       "available_markets": [
@@ -4590,8 +4557,8 @@
             "condition": "0.0/+0.5",
             "main": true,
             "odds": {
-              "A": 1.68,
-              "H": 2.12
+              "A": 1.78,
+              "H": 1.99
             }
           }
         ],
@@ -4616,7 +4583,7 @@
         "name_ch": "葡萄牙盃",
         "name_en": "Portuguese Cup"
       },
-      "updated_at": "2026-12-31T10:31:50.443+08:00"
+      "updated_at": "2027-01-01T19:30:01.239+08:00"
     },
     {
       "available_markets": [
@@ -4665,7 +4632,7 @@
         "name_ch": "法國甲組聯賽",
         "name_en": "French Division 1"
       },
-      "updated_at": "2026-12-31T09:37:40.869+08:00"
+      "updated_at": "2026-12-31T12:00:35.447+08:00"
     },
     {
       "available_markets": [
@@ -4714,7 +4681,7 @@
         "name_ch": "意大利甲組聯賽",
         "name_en": "Italian Division 1"
       },
-      "updated_at": "2026-12-31T09:37:40.953+08:00"
+      "updated_at": "2026-12-31T19:30:00.923+08:00"
     },
     {
       "available_markets": [
@@ -4763,7 +4730,7 @@
         "name_ch": "西班牙甲組聯賽",
         "name_en": "Spanish Division 1"
       },
-      "updated_at": "2026-12-30T18:33:36.835+08:00"
+      "updated_at": "2026-12-31T19:30:00.923+08:00"
     },
     {
       "available_markets": [
@@ -4840,7 +4807,7 @@
         "name_ch": "西班牙乙組聯賽",
         "name_en": "Spanish Division 2"
       },
-      "updated_at": "2026-12-21T04:01:09.004+08:00"
+      "updated_at": "2027-01-01T19:30:01.239+08:00"
     },
     {
       "available_markets": [
@@ -4889,7 +4856,7 @@
         "name_ch": "葡萄牙超級聯賽",
         "name_en": "Portuguese Premier"
       },
-      "updated_at": "2026-12-31T10:36:30.215+08:00"
+      "updated_at": "2026-12-31T19:30:00.923+08:00"
     },
     {
       "available_markets": [
@@ -4946,7 +4913,7 @@
         "name_ch": "埃及超級聯賽",
         "name_en": "Egyptian Premier League"
       },
-      "updated_at": "2026-12-31T16:25:22.158+08:00"
+      "updated_at": "2027-01-01T19:30:01.239+08:00"
     },
     {
       "available_markets": [
@@ -5023,7 +4990,7 @@
         "name_ch": "西班牙乙組聯賽",
         "name_en": "Spanish Division 2"
       },
-      "updated_at": "2026-12-21T22:51:41.563+08:00"
+      "updated_at": "2027-01-01T19:30:01.239+08:00"
     },
     {
       "available_markets": [
@@ -5072,7 +5039,7 @@
         "name_ch": "埃及超級聯賽",
         "name_en": "Egyptian Premier League"
       },
-      "updated_at": "2026-12-31T09:59:08.743+08:00"
+      "updated_at": "2026-12-31T19:30:00.923+08:00"
     },
     {
       "available_markets": [
@@ -5121,7 +5088,7 @@
         "name_ch": "埃及超級聯賽",
         "name_en": "Egyptian Premier League"
       },
-      "updated_at": "2026-12-31T09:59:35.962+08:00"
+      "updated_at": "2027-01-01T19:30:01.239+08:00"
     },
     {
       "available_markets": [
@@ -5198,7 +5165,7 @@
         "name_ch": "法國乙組聯賽",
         "name_en": "French Division 2"
       },
-      "updated_at": "2026-12-22T00:25:39.798+08:00"
+      "updated_at": "2027-01-01T19:30:01.239+08:00"
     },
     {
       "available_markets": [
@@ -5247,7 +5214,7 @@
         "name_ch": "法國乙組聯賽",
         "name_en": "French Division 2"
       },
-      "updated_at": "2026-12-31T09:45:09.521+08:00"
+      "updated_at": "2027-01-01T19:30:01.239+08:00"
     },
     {
       "available_markets": [
@@ -5296,7 +5263,7 @@
         "name_ch": "法國乙組聯賽",
         "name_en": "French Division 2"
       },
-      "updated_at": "2026-12-31T09:44:37.638+08:00"
+      "updated_at": "2027-01-01T19:30:01.239+08:00"
     },
     {
       "available_markets": [
@@ -5373,7 +5340,7 @@
         "name_ch": "西班牙乙組聯賽",
         "name_en": "Spanish Division 2"
       },
-      "updated_at": "2026-12-21T22:57:22.762+08:00"
+      "updated_at": "2027-01-01T19:30:01.239+08:00"
     },
     {
       "available_markets": [
@@ -5422,7 +5389,7 @@
         "name_ch": "西班牙甲組聯賽",
         "name_en": "Spanish Division 1"
       },
-      "updated_at": "2026-12-30T18:33:37.057+08:00"
+      "updated_at": "2026-12-31T19:30:00.923+08:00"
     },
     {
       "available_markets": [
@@ -5471,7 +5438,7 @@
         "name_ch": "葡萄牙超級聯賽",
         "name_en": "Portuguese Premier"
       },
-      "updated_at": "2026-12-31T10:36:45.706+08:00"
+      "updated_at": "2026-12-31T19:30:00.923+08:00"
     }
   ],
   "odds_types": [
